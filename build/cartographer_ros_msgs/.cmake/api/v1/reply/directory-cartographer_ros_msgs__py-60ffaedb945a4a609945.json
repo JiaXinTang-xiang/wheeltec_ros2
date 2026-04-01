@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "cartographer_ros_msgs__py",
+		"source" : "/home/jiaxintang/wheeltec_ros2/build/cartographer_ros_msgs/cartographer_ros_msgs__py"
+	}
+}

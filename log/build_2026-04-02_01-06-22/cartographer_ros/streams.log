@@ -1,0 +1,129 @@
+[0.009s] Invoking command in '/home/jiaxintang/wheeltec_ros2/build/cartographer_ros': CMAKE_PREFIX_PATH=/opt/ros/humble:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs:/home/jiaxintang/wheeltec_ros2/install/lslidar_driver:/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs:/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros LD_LIBRARY_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/lib:/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/lib:/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/lib:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 /usr/bin/cmake --build /home/jiaxintang/wheeltec_ros2/build/cartographer_ros -- -j16 -l16
+[0.071s] [35m[1mConsolidate compiler generated dependencies of target cartographer_ros[0m
+[0.175s] [  2%] [32mBuilding CXX object CMakeFiles/cartographer_ros.dir/src/offline_node.cpp.o[0m
+[9.761s] [  5%] [32m[1mLinking CXX shared library libcartographer_ros.so[0m
+[13.154s] [ 60%] Built target cartographer_ros
+[13.166s] [35m[1mConsolidate compiler generated dependencies of target cartographer_offline_node[0m
+[13.166s] [35m[1mConsolidate compiler generated dependencies of target cartographer_occupancy_grid_node[0m
+[13.166s] [35m[1mConsolidate compiler generated dependencies of target cartographer_rosbag_validate[0m
+[13.166s] [35m[1mConsolidate compiler generated dependencies of target cartographer_node[0m
+[13.166s] [35m[1mConsolidate compiler generated dependencies of target cartographer_pbstream_to_ros_map[0m
+[13.166s] [35m[1mConsolidate compiler generated dependencies of target cartographer_assets_writer[0m
+[13.166s] [35m[1mConsolidate compiler generated dependencies of target cartographer_pbstream_map_publisher[0m
+[13.194s] [ 68%] [32m[1mLinking CXX executable cartographer_assets_writer[0m
+[13.194s] [ 68%] [32m[1mLinking CXX executable cartographer_offline_node[0m
+[13.194s] [ 68%] [32m[1mLinking CXX executable cartographer_occupancy_grid_node[0m
+[13.194s] [ 71%] [32m[1mLinking CXX executable cartographer_pbstream_to_ros_map[0m
+[13.195s] [ 77%] [32m[1mLinking CXX executable cartographer_pbstream_map_publisher[0m
+[13.195s] [ 77%] [32m[1mLinking CXX executable cartographer_rosbag_validate[0m
+[13.199s] [ 80%] [32m[1mLinking CXX executable cartographer_node[0m
+[18.361s] [ 82%] Built target cartographer_assets_writer
+[18.417s] [ 85%] Built target cartographer_pbstream_to_ros_map
+[18.456s] [ 88%] Built target cartographer_node
+[18.483s] [ 91%] Built target cartographer_pbstream_map_publisher
+[18.514s] [ 94%] Built target cartographer_rosbag_validate
+[18.557s] [ 97%] Built target cartographer_offline_node
+[18.716s] [100%] Built target cartographer_occupancy_grid_node
+[18.728s] Invoked command in '/home/jiaxintang/wheeltec_ros2/build/cartographer_ros' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs:/home/jiaxintang/wheeltec_ros2/install/lslidar_driver:/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs:/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros LD_LIBRARY_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/lib:/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/lib:/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/lib:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 /usr/bin/cmake --build /home/jiaxintang/wheeltec_ros2/build/cartographer_ros -- -j16 -l16
+[18.730s] Invoking command in '/home/jiaxintang/wheeltec_ros2/build/cartographer_ros': CMAKE_PREFIX_PATH=/opt/ros/humble:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs:/home/jiaxintang/wheeltec_ros2/install/lslidar_driver:/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs:/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros LD_LIBRARY_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/lib:/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/lib:/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/lib:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 /usr/bin/cmake --install /home/jiaxintang/wheeltec_ros2/build/cartographer_ros
+[18.737s] -- Install configuration: ""
+[18.738s] -- Execute custom install script
+[18.738s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/lib/cartographer_ros/cartographer_node
+[18.747s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/lib/cartographer_ros/cartographer_occupancy_grid_node
+[18.758s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/lib/cartographer_ros/cartographer_offline_node
+[18.768s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/lib/cartographer_ros/cartographer_assets_writer
+[18.777s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/lib/cartographer_ros/cartographer_pbstream_map_publisher
+[18.786s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/lib/cartographer_ros/cartographer_pbstream_to_ros_map
+[18.797s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/lib/cartographer_ros/cartographer_rosbag_validate
+[18.807s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/include/cartographer_ros/cartographer_ros/assets_writer.h
+[18.816s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/include/cartographer_ros/cartographer_ros/map_builder_bridge.h
+[18.827s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/include/cartographer_ros/cartographer_ros/metrics/family_factory.h
+[18.837s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/include/cartographer_ros/cartographer_ros/metrics/internal/counter.h
+[18.846s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/include/cartographer_ros/cartographer_ros/metrics/internal/family.h
+[18.856s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/include/cartographer_ros/cartographer_ros/metrics/internal/gauge.h
+[18.865s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/include/cartographer_ros/cartographer_ros/metrics/internal/histogram.h
+[18.875s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/include/cartographer_ros/cartographer_ros/msg_conversion.h
+[18.884s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/include/cartographer_ros/cartographer_ros/node.h
+[18.894s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/include/cartographer_ros/cartographer_ros/node_constants.h
+[18.903s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/include/cartographer_ros/cartographer_ros/node_options.h
+[18.913s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/include/cartographer_ros/cartographer_ros/offline_node.h
+[18.921s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/include/cartographer_ros/cartographer_ros/playable_bag.h
+[18.931s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/include/cartographer_ros/cartographer_ros/ros_log_sink.h
+[18.941s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/include/cartographer_ros/cartographer_ros/ros_map.h
+[18.950s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/include/cartographer_ros/cartographer_ros/ros_map_writing_points_processor.h
+[18.960s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/include/cartographer_ros/cartographer_ros/sensor_bridge.h
+[18.971s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/include/cartographer_ros/cartographer_ros/submap.h
+[18.980s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/include/cartographer_ros/cartographer_ros/tf_bridge.h
+[18.989s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/include/cartographer_ros/cartographer_ros/time_conversion.h
+[18.998s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/include/cartographer_ros/cartographer_ros/trajectory_options.h
+[19.008s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/include/cartographer_ros/cartographer_ros/urdf_reader.h
+[19.017s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//configuration_files/assets_writer_backpack_2d.lua
+[19.026s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//configuration_files/assets_writer_backpack_2d_ci.lua
+[19.035s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//configuration_files/assets_writer_backpack_3d.lua
+[19.044s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//configuration_files/assets_writer_ros_map.lua
+[19.055s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//configuration_files/backpack_2d.lua
+[19.064s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//configuration_files/backpack_2d_localization.lua
+[19.073s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//configuration_files/backpack_2d_localization_evaluation.lua
+[19.083s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//configuration_files/backpack_2d_server.lua
+[19.091s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//configuration_files/backpack_3d.lua
+[19.100s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//configuration_files/backpack_3d_localization.lua
+[19.109s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//configuration_files/demo_2d.rviz
+[19.120s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//configuration_files/demo_3d.rviz
+[19.128s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//configuration_files/lslidar_2d.lua
+[19.138s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//configuration_files/mir-100-mapping.lua
+[19.148s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//configuration_files/pr2.lua
+[19.156s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//configuration_files/revo_lds.lua
+[19.166s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//configuration_files/taurob_tracker.lua
+[19.175s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//configuration_files/transform.lua
+[19.187s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//configuration_files/visualize_pbstream.lua
+[19.196s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//urdf/backpack_2d.urdf
+[19.205s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//urdf/backpack_3d.urdf
+[19.215s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//urdf/mir-100.urdf
+[19.224s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//launch/assets_writer_backpack_2d.launch.py
+[19.233s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//launch/assets_writer_backpack_3d.launch.py
+[19.241s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//launch/assets_writer_ros_map.launch.py
+[19.251s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//launch/backpack_2d.launch.py
+[19.260s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//launch/backpack_3d.launch.py
+[19.270s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//launch/demo_backpack_2d.launch.py
+[19.280s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//launch/demo_backpack_2d_localization.launch.py
+[19.289s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//launch/demo_backpack_3d.launch.py
+[19.299s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//launch/demo_backpack_3d_localization.launch.py
+[19.308s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//launch/demo_pr2.launch
+[19.318s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//launch/demo_revo_lds.launch.py
+[19.327s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//launch/demo_taurob_tracker.launch.py
+[19.335s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//launch/grpc_demo_backpack_2d.launch
+[19.344s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//launch/grpc_demo_backpack_2d_localization.launch
+[19.352s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//launch/lidar_cartographer.launch.py
+[19.362s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//launch/lslidar_2d.launch.py
+[19.371s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//launch/offline_backpack_2d.launch.py
+[19.380s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//launch/offline_backpack_3d.launch.py
+[19.389s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//launch/offline_mir_100_rviz.launch.py
+[19.398s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//launch/offline_node.launch.py
+[19.406s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//launch/taurob_tracker.launch.py
+[19.415s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros//launch/visualize_pbstream.launch.py
+[19.424s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/environment/library_path.sh
+[19.433s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/environment/library_path.dsv
+[19.442s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/ament_index/resource_index/package_run_dependencies/cartographer_ros
+[19.451s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/ament_index/resource_index/parent_prefix_path/cartographer_ros
+[19.462s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/environment/ament_prefix_path.sh
+[19.471s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/environment/ament_prefix_path.dsv
+[19.481s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/environment/path.sh
+[19.490s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/environment/path.dsv
+[19.498s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/local_setup.bash
+[19.506s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/local_setup.sh
+[19.515s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/local_setup.zsh
+[19.524s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/local_setup.dsv
+[19.533s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/package.dsv
+[19.542s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/ament_index/resource_index/packages/cartographer_ros
+[19.552s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/cmake/ament_cmake_export_targets-extras.cmake
+[19.561s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/cmake/ament_cmake_export_include_directories-extras.cmake
+[19.569s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/cmake/ament_cmake_export_libraries-extras.cmake
+[19.578s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/cmake/ament_cmake_export_dependencies-extras.cmake
+[19.587s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/cmake/cartographer_rosConfig.cmake
+[19.595s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/cmake/cartographer_rosConfig-version.cmake
+[19.604s] -- Symlinking: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/package.xml
+[19.612s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/lib/libcartographer_ros.so
+[19.665s] -- Set runtime path of "/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/lib/libcartographer_ros.so" to ""
+[19.666s] -- Up-to-date: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/cmake/cartographer_rosExport.cmake
+[19.666s] -- Up-to-date: /home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/cmake/cartographer_rosExport-noconfig.cmake
+[19.668s] Invoked command in '/home/jiaxintang/wheeltec_ros2/build/cartographer_ros' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs:/home/jiaxintang/wheeltec_ros2/install/lslidar_driver:/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs:/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros LD_LIBRARY_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/lib:/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/lib:/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/lib:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 /usr/bin/cmake --install /home/jiaxintang/wheeltec_ros2/build/cartographer_ros

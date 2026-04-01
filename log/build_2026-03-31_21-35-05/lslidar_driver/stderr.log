@@ -1,0 +1,18 @@
+[0m** WARNING ** io features related to pcap will be disabled[0m
+[31mCMake Error at CMakeLists.txt:23 (find_package):
+  By not providing "Findlslidar_msgs.cmake" in CMAKE_MODULE_PATH this project
+  has asked CMake to find a package configuration file provided by
+  "lslidar_msgs", but CMake did not find one.
+
+  Could not find a package configuration file provided by "lslidar_msgs" with
+  any of the following names:
+
+    lslidar_msgsConfig.cmake
+    lslidar_msgs-config.cmake
+
+  Add the installation prefix of "lslidar_msgs" to CMAKE_PREFIX_PATH or set
+  "lslidar_msgs_DIR" to a directory containing one of the above files.  If
+  "lslidar_msgs" provides a separate development package or SDK, be sure it
+  has been installed.
+
+[0m

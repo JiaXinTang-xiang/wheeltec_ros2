@@ -1,0 +1,2 @@
+Invoking command in '/home/jiaxintang/wheeltec_ros2/build/lslidar_driver': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/jiaxintang/wheeltec_ros2/src/LSLIDAR_M10_ROS2/src/lslidar_driver -DCMAKE_INSTALL_PREFIX=/home/jiaxintang/wheeltec_ros2/install/lslidar_driver
+Invoked command in '/home/jiaxintang/wheeltec_ros2/build/lslidar_driver' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/jiaxintang/wheeltec_ros2/src/LSLIDAR_M10_ROS2/src/lslidar_driver -DCMAKE_INSTALL_PREFIX=/home/jiaxintang/wheeltec_ros2/install/lslidar_driver

@@ -1,0 +1,491 @@
+[0.123s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.123s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x70d00af1f580>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x70d00af1f070>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x70d00af1f070>>)
+[0.301s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.301s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.301s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.301s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.301s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.301s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.301s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/jiaxintang/wheeltec_ros2'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2) by extensions ['ignore', 'ignore_ament_install']
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2) by extension 'ignore'
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2) by extension 'ignore_ament_install'
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2) by extensions ['colcon_pkg']
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2) by extension 'colcon_pkg'
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2) by extensions ['colcon_meta']
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2) by extension 'colcon_meta'
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2) by extensions ['ros']
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2) by extension 'ros'
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2) by extensions ['cmake', 'python']
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2) by extension 'cmake'
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2) by extension 'python'
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2) by extensions ['python_setup_py']
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2) by extension 'python_setup_py'
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2/src) by extensions ['ignore', 'ignore_ament_install']
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2/src) by extension 'ignore'
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2/src) by extension 'ignore_ament_install'
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2/src) by extensions ['colcon_pkg']
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2/src) by extension 'colcon_pkg'
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2/src) by extensions ['colcon_meta']
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2/src) by extension 'colcon_meta'
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2/src) by extensions ['ros']
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2/src) by extension 'ros'
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2/src) by extensions ['cmake', 'python']
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2/src) by extension 'cmake'
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2/src) by extension 'python'
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2/src) by extensions ['python_setup_py']
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2/src) by extension 'python_setup_py'
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2/src/lslidar_driver) by extensions ['ignore', 'ignore_ament_install']
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2/src/lslidar_driver) by extension 'ignore'
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2/src/lslidar_driver) by extension 'ignore_ament_install'
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2/src/lslidar_driver) by extensions ['colcon_pkg']
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2/src/lslidar_driver) by extension 'colcon_pkg'
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2/src/lslidar_driver) by extensions ['colcon_meta']
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2/src/lslidar_driver) by extension 'colcon_meta'
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2/src/lslidar_driver) by extensions ['ros']
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2/src/lslidar_driver) by extension 'ros'
+[0.320s] DEBUG:colcon.colcon_core.package_identification:Package 'src/LSLIDAR_X_ROS2/src/lslidar_driver' with type 'ros.ament_cmake' and name 'lslidar_driver'
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2/src/lslidar_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2/src/lslidar_msgs) by extension 'ignore'
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2/src/lslidar_msgs) by extension 'ignore_ament_install'
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2/src/lslidar_msgs) by extensions ['colcon_pkg']
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2/src/lslidar_msgs) by extension 'colcon_pkg'
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2/src/lslidar_msgs) by extensions ['colcon_meta']
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2/src/lslidar_msgs) by extension 'colcon_meta'
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2/src/lslidar_msgs) by extensions ['ros']
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(src/LSLIDAR_X_ROS2/src/lslidar_msgs) by extension 'ros'
+[0.321s] DEBUG:colcon.colcon_core.package_identification:Package 'src/LSLIDAR_X_ROS2/src/lslidar_msgs' with type 'ros.ament_cmake' and name 'lslidar_msgs'
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros) by extensions ['ignore', 'ignore_ament_install']
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros) by extension 'ignore'
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros) by extension 'ignore_ament_install'
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros) by extensions ['colcon_pkg']
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros) by extension 'colcon_pkg'
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros) by extensions ['colcon_meta']
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros) by extension 'colcon_meta'
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros) by extensions ['ros']
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros) by extension 'ros'
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros) by extensions ['cmake', 'python']
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros) by extension 'cmake'
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros) by extension 'python'
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros) by extensions ['python_setup_py']
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros) by extension 'python_setup_py'
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros) by extensions ['ignore', 'ignore_ament_install']
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros) by extension 'ignore'
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros) by extension 'ignore_ament_install'
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros) by extensions ['colcon_pkg']
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros) by extension 'colcon_pkg'
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros) by extensions ['colcon_meta']
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros) by extension 'colcon_meta'
+[0.323s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros) by extensions ['ros']
+[0.323s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros) by extension 'ros'
+[0.325s] DEBUG:colcon.colcon_core.package_identification:Package 'src/cartographer_ros/cartographer_ros' with type 'ros.ament_cmake' and name 'cartographer_ros'
+[0.325s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.325s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros_msgs) by extension 'ignore'
+[0.325s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros_msgs) by extension 'ignore_ament_install'
+[0.325s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros_msgs) by extensions ['colcon_pkg']
+[0.325s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros_msgs) by extension 'colcon_pkg'
+[0.325s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros_msgs) by extensions ['colcon_meta']
+[0.325s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros_msgs) by extension 'colcon_meta'
+[0.326s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros_msgs) by extensions ['ros']
+[0.326s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros_msgs) by extension 'ros'
+[0.326s] DEBUG:colcon.colcon_core.package_identification:Package 'src/cartographer_ros/cartographer_ros_msgs' with type 'ros.ament_cmake' and name 'cartographer_ros_msgs'
+[0.327s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_rviz) by extensions ['ignore', 'ignore_ament_install']
+[0.327s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_rviz) by extension 'ignore'
+[0.327s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_rviz) by extension 'ignore_ament_install'
+[0.327s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_rviz) by extensions ['colcon_pkg']
+[0.327s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_rviz) by extension 'colcon_pkg'
+[0.327s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_rviz) by extensions ['colcon_meta']
+[0.327s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_rviz) by extension 'colcon_meta'
+[0.327s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_rviz) by extensions ['ros']
+[0.327s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_rviz) by extension 'ros'
+[0.328s] DEBUG:colcon.colcon_core.package_identification:Package 'src/cartographer_ros/cartographer_rviz' with type 'ros.ament_cmake' and name 'cartographer_rviz'
+[0.328s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/docs) by extensions ['ignore', 'ignore_ament_install']
+[0.328s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/docs) by extension 'ignore'
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/docs) ignored
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/scripts) by extensions ['ignore', 'ignore_ament_install']
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/scripts) by extension 'ignore'
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/scripts) by extension 'ignore_ament_install'
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/scripts) by extensions ['colcon_pkg']
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/scripts) by extension 'colcon_pkg'
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/scripts) by extensions ['colcon_meta']
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/scripts) by extension 'colcon_meta'
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/scripts) by extensions ['ros']
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/scripts) by extension 'ros'
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/scripts) by extensions ['cmake', 'python']
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/scripts) by extension 'cmake'
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/scripts) by extension 'python'
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/scripts) by extensions ['python_setup_py']
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/scripts) by extension 'python_setup_py'
+[0.329s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.329s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.329s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.329s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.329s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.351s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.351s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.354s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 285 installed packages in /opt/ros/humble
+[0.364s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.402s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros_msgs' build argument 'cmake_args' from command line to 'None'
+[0.402s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros_msgs' build argument 'cmake_target' from command line to 'None'
+[0.402s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.402s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.402s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.402s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.402s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.402s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.402s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.402s] DEBUG:colcon.colcon_core.verb:Building package 'cartographer_ros_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jiaxintang/wheeltec_ros2/build/cartographer_ros_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs', 'merge_install': False, 'path': '/home/jiaxintang/wheeltec_ros2/src/cartographer_ros/cartographer_ros_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.403s] Level 5:colcon.colcon_core.verb:set package 'lslidar_msgs' build argument 'cmake_args' from command line to 'None'
+[0.403s] Level 5:colcon.colcon_core.verb:set package 'lslidar_msgs' build argument 'cmake_target' from command line to 'None'
+[0.403s] Level 5:colcon.colcon_core.verb:set package 'lslidar_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.403s] Level 5:colcon.colcon_core.verb:set package 'lslidar_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.403s] Level 5:colcon.colcon_core.verb:set package 'lslidar_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.403s] Level 5:colcon.colcon_core.verb:set package 'lslidar_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.403s] Level 5:colcon.colcon_core.verb:set package 'lslidar_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.403s] Level 5:colcon.colcon_core.verb:set package 'lslidar_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.403s] Level 5:colcon.colcon_core.verb:set package 'lslidar_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.403s] DEBUG:colcon.colcon_core.verb:Building package 'lslidar_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jiaxintang/wheeltec_ros2/build/lslidar_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs', 'merge_install': False, 'path': '/home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.403s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros' build argument 'cmake_args' from command line to 'None'
+[0.403s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros' build argument 'cmake_target' from command line to 'None'
+[0.403s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.403s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros' build argument 'cmake_clean_cache' from command line to 'False'
+[0.403s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros' build argument 'cmake_clean_first' from command line to 'False'
+[0.403s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros' build argument 'cmake_force_configure' from command line to 'False'
+[0.403s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros' build argument 'ament_cmake_args' from command line to 'None'
+[0.403s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros' build argument 'catkin_cmake_args' from command line to 'None'
+[0.403s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.403s] DEBUG:colcon.colcon_core.verb:Building package 'cartographer_ros' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jiaxintang/wheeltec_ros2/build/cartographer_ros', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros', 'merge_install': False, 'path': '/home/jiaxintang/wheeltec_ros2/src/cartographer_ros/cartographer_ros', 'symlink_install': False, 'test_result_base': None}
+[0.404s] Level 5:colcon.colcon_core.verb:set package 'lslidar_driver' build argument 'cmake_args' from command line to 'None'
+[0.404s] Level 5:colcon.colcon_core.verb:set package 'lslidar_driver' build argument 'cmake_target' from command line to 'None'
+[0.404s] Level 5:colcon.colcon_core.verb:set package 'lslidar_driver' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.404s] Level 5:colcon.colcon_core.verb:set package 'lslidar_driver' build argument 'cmake_clean_cache' from command line to 'False'
+[0.404s] Level 5:colcon.colcon_core.verb:set package 'lslidar_driver' build argument 'cmake_clean_first' from command line to 'False'
+[0.404s] Level 5:colcon.colcon_core.verb:set package 'lslidar_driver' build argument 'cmake_force_configure' from command line to 'False'
+[0.404s] Level 5:colcon.colcon_core.verb:set package 'lslidar_driver' build argument 'ament_cmake_args' from command line to 'None'
+[0.404s] Level 5:colcon.colcon_core.verb:set package 'lslidar_driver' build argument 'catkin_cmake_args' from command line to 'None'
+[0.404s] Level 5:colcon.colcon_core.verb:set package 'lslidar_driver' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.404s] DEBUG:colcon.colcon_core.verb:Building package 'lslidar_driver' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jiaxintang/wheeltec_ros2/build/lslidar_driver', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jiaxintang/wheeltec_ros2/install/lslidar_driver', 'merge_install': False, 'path': '/home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_driver', 'symlink_install': False, 'test_result_base': None}
+[0.404s] Level 5:colcon.colcon_core.verb:set package 'cartographer_rviz' build argument 'cmake_args' from command line to 'None'
+[0.404s] Level 5:colcon.colcon_core.verb:set package 'cartographer_rviz' build argument 'cmake_target' from command line to 'None'
+[0.404s] Level 5:colcon.colcon_core.verb:set package 'cartographer_rviz' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.404s] Level 5:colcon.colcon_core.verb:set package 'cartographer_rviz' build argument 'cmake_clean_cache' from command line to 'False'
+[0.404s] Level 5:colcon.colcon_core.verb:set package 'cartographer_rviz' build argument 'cmake_clean_first' from command line to 'False'
+[0.405s] Level 5:colcon.colcon_core.verb:set package 'cartographer_rviz' build argument 'cmake_force_configure' from command line to 'False'
+[0.405s] Level 5:colcon.colcon_core.verb:set package 'cartographer_rviz' build argument 'ament_cmake_args' from command line to 'None'
+[0.405s] Level 5:colcon.colcon_core.verb:set package 'cartographer_rviz' build argument 'catkin_cmake_args' from command line to 'None'
+[0.405s] Level 5:colcon.colcon_core.verb:set package 'cartographer_rviz' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.405s] DEBUG:colcon.colcon_core.verb:Building package 'cartographer_rviz' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jiaxintang/wheeltec_ros2/build/cartographer_rviz', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz', 'merge_install': False, 'path': '/home/jiaxintang/wheeltec_ros2/src/cartographer_ros/cartographer_rviz', 'symlink_install': False, 'test_result_base': None}
+[0.405s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.406s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.406s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/jiaxintang/wheeltec_ros2/src/cartographer_ros/cartographer_ros_msgs' with build type 'ament_cmake'
+[0.406s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/jiaxintang/wheeltec_ros2/src/cartographer_ros/cartographer_ros_msgs'
+[0.409s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.409s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.409s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.412s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_msgs' with build type 'ament_cmake'
+[0.412s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_msgs'
+[0.412s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.413s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.421s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jiaxintang/wheeltec_ros2/build/cartographer_ros_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/jiaxintang/wheeltec_ros2/build/cartographer_ros_msgs -- -j16 -l16
+[0.427s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jiaxintang/wheeltec_ros2/build/lslidar_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/jiaxintang/wheeltec_ros2/build/lslidar_msgs -- -j16 -l16
+[0.765s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jiaxintang/wheeltec_ros2/build/cartographer_ros_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/jiaxintang/wheeltec_ros2/build/cartographer_ros_msgs -- -j16 -l16
+[0.775s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jiaxintang/wheeltec_ros2/build/cartographer_ros_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/jiaxintang/wheeltec_ros2/build/cartographer_ros_msgs
+[0.776s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jiaxintang/wheeltec_ros2/build/lslidar_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/jiaxintang/wheeltec_ros2/build/lslidar_msgs -- -j16 -l16
+[0.778s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jiaxintang/wheeltec_ros2/build/lslidar_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/jiaxintang/wheeltec_ros2/build/lslidar_msgs
+[0.833s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(lslidar_msgs)
+[0.836s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jiaxintang/wheeltec_ros2/build/lslidar_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/jiaxintang/wheeltec_ros2/build/lslidar_msgs
+[0.837s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs' for CMake module files
+[0.837s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs' for CMake config files
+[0.837s] Level 1:colcon.colcon_core.shell:create_environment_hook('lslidar_msgs', 'cmake_prefix_path')
+[0.838s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/hook/cmake_prefix_path.ps1'
+[0.838s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/hook/cmake_prefix_path.dsv'
+[0.838s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/hook/cmake_prefix_path.sh'
+[0.839s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/lib'
+[0.840s] Level 1:colcon.colcon_core.shell:create_environment_hook('lslidar_msgs', 'ld_library_path_lib')
+[0.840s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/hook/ld_library_path_lib.ps1'
+[0.840s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/hook/ld_library_path_lib.dsv'
+[0.840s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/hook/ld_library_path_lib.sh'
+[0.841s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/bin'
+[0.841s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/lib/pkgconfig/lslidar_msgs.pc'
+[0.841s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/lib/python3.10/site-packages'
+[0.841s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/bin'
+[0.842s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/package.ps1'
+[0.842s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/package.dsv'
+[0.843s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/package.sh'
+[0.843s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/package.bash'
+[0.844s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/package.zsh'
+[0.844s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/share/colcon-core/packages/lslidar_msgs)
+[0.845s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(lslidar_msgs)
+[0.845s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs' for CMake module files
+[0.845s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs' for CMake config files
+[0.845s] Level 1:colcon.colcon_core.shell:create_environment_hook('lslidar_msgs', 'cmake_prefix_path')
+[0.846s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/hook/cmake_prefix_path.ps1'
+[0.846s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/hook/cmake_prefix_path.dsv'
+[0.846s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/hook/cmake_prefix_path.sh'
+[0.847s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/lib'
+[0.847s] Level 1:colcon.colcon_core.shell:create_environment_hook('lslidar_msgs', 'ld_library_path_lib')
+[0.847s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/hook/ld_library_path_lib.ps1'
+[0.847s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/hook/ld_library_path_lib.dsv'
+[0.847s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/hook/ld_library_path_lib.sh'
+[0.848s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/bin'
+[0.848s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/lib/pkgconfig/lslidar_msgs.pc'
+[0.848s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/lib/python3.10/site-packages'
+[0.848s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/bin'
+[0.848s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/package.ps1'
+[0.849s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/package.dsv'
+[0.849s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/package.sh'
+[0.849s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/package.bash'
+[0.850s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/package.zsh'
+[0.850s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/share/colcon-core/packages/lslidar_msgs)
+[0.850s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_driver' with build type 'ament_cmake'
+[0.850s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_driver'
+[0.850s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.850s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.853s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(cartographer_ros_msgs)
+[0.854s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs' for CMake module files
+[0.854s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jiaxintang/wheeltec_ros2/build/cartographer_ros_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/jiaxintang/wheeltec_ros2/build/cartographer_ros_msgs
+[0.855s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs' for CMake config files
+[0.855s] Level 1:colcon.colcon_core.shell:create_environment_hook('cartographer_ros_msgs', 'cmake_prefix_path')
+[0.855s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/share/cartographer_ros_msgs/hook/cmake_prefix_path.ps1'
+[0.855s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/share/cartographer_ros_msgs/hook/cmake_prefix_path.dsv'
+[0.856s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/share/cartographer_ros_msgs/hook/cmake_prefix_path.sh'
+[0.856s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/lib'
+[0.856s] Level 1:colcon.colcon_core.shell:create_environment_hook('cartographer_ros_msgs', 'ld_library_path_lib')
+[0.857s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/share/cartographer_ros_msgs/hook/ld_library_path_lib.ps1'
+[0.857s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/share/cartographer_ros_msgs/hook/ld_library_path_lib.dsv'
+[0.858s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/share/cartographer_ros_msgs/hook/ld_library_path_lib.sh'
+[0.858s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/bin'
+[0.858s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/lib/pkgconfig/cartographer_ros_msgs.pc'
+[0.858s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/lib/python3.10/site-packages'
+[0.858s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/bin'
+[0.859s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/share/cartographer_ros_msgs/package.ps1'
+[0.859s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/share/cartographer_ros_msgs/package.dsv'
+[0.860s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/share/cartographer_ros_msgs/package.sh'
+[0.860s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/share/cartographer_ros_msgs/package.bash'
+[0.860s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/share/cartographer_ros_msgs/package.zsh'
+[0.861s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/share/colcon-core/packages/cartographer_ros_msgs)
+[0.861s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(cartographer_ros_msgs)
+[0.861s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs' for CMake module files
+[0.862s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs' for CMake config files
+[0.862s] Level 1:colcon.colcon_core.shell:create_environment_hook('cartographer_ros_msgs', 'cmake_prefix_path')
+[0.862s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/share/cartographer_ros_msgs/hook/cmake_prefix_path.ps1'
+[0.862s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/share/cartographer_ros_msgs/hook/cmake_prefix_path.dsv'
+[0.863s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/share/cartographer_ros_msgs/hook/cmake_prefix_path.sh'
+[0.863s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/lib'
+[0.863s] Level 1:colcon.colcon_core.shell:create_environment_hook('cartographer_ros_msgs', 'ld_library_path_lib')
+[0.863s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/share/cartographer_ros_msgs/hook/ld_library_path_lib.ps1'
+[0.863s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/share/cartographer_ros_msgs/hook/ld_library_path_lib.dsv'
+[0.864s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/share/cartographer_ros_msgs/hook/ld_library_path_lib.sh'
+[0.864s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/bin'
+[0.864s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/lib/pkgconfig/cartographer_ros_msgs.pc'
+[0.864s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/lib/python3.10/site-packages'
+[0.864s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/bin'
+[0.864s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/share/cartographer_ros_msgs/package.ps1'
+[0.865s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/share/cartographer_ros_msgs/package.dsv'
+[0.865s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/share/cartographer_ros_msgs/package.sh'
+[0.865s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/share/cartographer_ros_msgs/package.bash'
+[0.866s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/share/cartographer_ros_msgs/package.zsh'
+[0.866s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/share/colcon-core/packages/cartographer_ros_msgs)
+[0.866s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/jiaxintang/wheeltec_ros2/src/cartographer_ros/cartographer_ros' with build type 'ament_cmake'
+[0.867s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/jiaxintang/wheeltec_ros2/src/cartographer_ros/cartographer_ros'
+[0.867s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.867s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.872s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jiaxintang/wheeltec_ros2/build/lslidar_driver': AMENT_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/jiaxintang/wheeltec_ros2/build/lslidar_driver -- -j16 -l16
+[0.876s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jiaxintang/wheeltec_ros2/build/cartographer_ros': AMENT_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs LD_LIBRARY_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/jiaxintang/wheeltec_ros2/src/cartographer_ros/cartographer_ros -DCMAKE_INSTALL_PREFIX=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros
+[1.006s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jiaxintang/wheeltec_ros2/build/lslidar_driver' returned '0': AMENT_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/jiaxintang/wheeltec_ros2/build/lslidar_driver -- -j16 -l16
+[1.008s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jiaxintang/wheeltec_ros2/build/lslidar_driver': AMENT_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/jiaxintang/wheeltec_ros2/build/lslidar_driver
+[1.019s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(lslidar_driver)
+[1.019s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/lslidar_driver' for CMake module files
+[1.020s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jiaxintang/wheeltec_ros2/build/lslidar_driver' returned '0': AMENT_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/jiaxintang/wheeltec_ros2/build/lslidar_driver
+[1.020s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/lslidar_driver' for CMake config files
+[1.020s] Level 1:colcon.colcon_core.shell:create_environment_hook('lslidar_driver', 'cmake_prefix_path')
+[1.020s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/hook/cmake_prefix_path.ps1'
+[1.021s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jiaxintang/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/hook/cmake_prefix_path.dsv'
+[1.021s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/hook/cmake_prefix_path.sh'
+[1.022s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/lslidar_driver/lib'
+[1.022s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/lslidar_driver/bin'
+[1.022s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/lslidar_driver/lib/pkgconfig/lslidar_driver.pc'
+[1.022s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/lslidar_driver/lib/python3.10/site-packages'
+[1.022s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/lslidar_driver/bin'
+[1.022s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/package.ps1'
+[1.023s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jiaxintang/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/package.dsv'
+[1.023s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/package.sh'
+[1.024s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/package.bash'
+[1.024s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/package.zsh'
+[1.024s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jiaxintang/wheeltec_ros2/install/lslidar_driver/share/colcon-core/packages/lslidar_driver)
+[1.025s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(lslidar_driver)
+[1.025s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/lslidar_driver' for CMake module files
+[1.025s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/lslidar_driver' for CMake config files
+[1.026s] Level 1:colcon.colcon_core.shell:create_environment_hook('lslidar_driver', 'cmake_prefix_path')
+[1.026s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/hook/cmake_prefix_path.ps1'
+[1.026s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jiaxintang/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/hook/cmake_prefix_path.dsv'
+[1.026s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/hook/cmake_prefix_path.sh'
+[1.027s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/lslidar_driver/lib'
+[1.027s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/lslidar_driver/bin'
+[1.027s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/lslidar_driver/lib/pkgconfig/lslidar_driver.pc'
+[1.027s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/lslidar_driver/lib/python3.10/site-packages'
+[1.027s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/lslidar_driver/bin'
+[1.028s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/package.ps1'
+[1.028s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jiaxintang/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/package.dsv'
+[1.028s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/package.sh'
+[1.029s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/package.bash'
+[1.029s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/package.zsh'
+[1.029s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jiaxintang/wheeltec_ros2/install/lslidar_driver/share/colcon-core/packages/lslidar_driver)
+[2.003s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jiaxintang/wheeltec_ros2/build/cartographer_ros' returned '0': AMENT_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs LD_LIBRARY_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/jiaxintang/wheeltec_ros2/src/cartographer_ros/cartographer_ros -DCMAKE_INSTALL_PREFIX=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros
+[2.004s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jiaxintang/wheeltec_ros2/build/cartographer_ros': AMENT_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs LD_LIBRARY_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/jiaxintang/wheeltec_ros2/build/cartographer_ros -- -j16 -l16
+[56.430s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jiaxintang/wheeltec_ros2/build/cartographer_ros' returned '0': AMENT_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs LD_LIBRARY_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/jiaxintang/wheeltec_ros2/build/cartographer_ros -- -j16 -l16
+[56.432s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jiaxintang/wheeltec_ros2/build/cartographer_ros': AMENT_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs LD_LIBRARY_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/jiaxintang/wheeltec_ros2/build/cartographer_ros
+[56.507s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(cartographer_ros)
+[56.508s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros' for CMake module files
+[56.508s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jiaxintang/wheeltec_ros2/build/cartographer_ros' returned '0': AMENT_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs LD_LIBRARY_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/jiaxintang/wheeltec_ros2/build/cartographer_ros
+[56.509s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros' for CMake config files
+[56.509s] Level 1:colcon.colcon_core.shell:create_environment_hook('cartographer_ros', 'cmake_prefix_path')
+[56.509s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/hook/cmake_prefix_path.ps1'
+[56.510s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/hook/cmake_prefix_path.dsv'
+[56.510s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/hook/cmake_prefix_path.sh'
+[56.510s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/lib'
+[56.510s] Level 1:colcon.colcon_core.shell:create_environment_hook('cartographer_ros', 'ld_library_path_lib')
+[56.510s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/hook/ld_library_path_lib.ps1'
+[56.511s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/hook/ld_library_path_lib.dsv'
+[56.511s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/hook/ld_library_path_lib.sh'
+[56.511s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/bin'
+[56.511s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/lib/pkgconfig/cartographer_ros.pc'
+[56.511s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/lib/python3.10/site-packages'
+[56.512s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/bin'
+[56.512s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/package.ps1'
+[56.512s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/package.dsv'
+[56.512s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/package.sh'
+[56.513s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/package.bash'
+[56.513s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/package.zsh'
+[56.513s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/colcon-core/packages/cartographer_ros)
+[56.514s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(cartographer_ros)
+[56.514s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros' for CMake module files
+[56.514s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros' for CMake config files
+[56.514s] Level 1:colcon.colcon_core.shell:create_environment_hook('cartographer_ros', 'cmake_prefix_path')
+[56.514s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/hook/cmake_prefix_path.ps1'
+[56.515s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/hook/cmake_prefix_path.dsv'
+[56.515s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/hook/cmake_prefix_path.sh'
+[56.515s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/lib'
+[56.515s] Level 1:colcon.colcon_core.shell:create_environment_hook('cartographer_ros', 'ld_library_path_lib')
+[56.515s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/hook/ld_library_path_lib.ps1'
+[56.516s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/hook/ld_library_path_lib.dsv'
+[56.516s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/hook/ld_library_path_lib.sh'
+[56.516s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/bin'
+[56.516s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/lib/pkgconfig/cartographer_ros.pc'
+[56.516s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/lib/python3.10/site-packages'
+[56.516s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/bin'
+[56.517s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/package.ps1'
+[56.517s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/package.dsv'
+[56.517s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/package.sh'
+[56.518s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/package.bash'
+[56.518s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/package.zsh'
+[56.518s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/colcon-core/packages/cartographer_ros)
+[56.518s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/jiaxintang/wheeltec_ros2/src/cartographer_ros/cartographer_rviz' with build type 'ament_cmake'
+[56.518s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/jiaxintang/wheeltec_ros2/src/cartographer_ros/cartographer_rviz'
+[56.519s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[56.519s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[56.531s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jiaxintang/wheeltec_ros2/build/cartographer_rviz': AMENT_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros:/opt/ros/humble:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs LD_LIBRARY_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/lib:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/jiaxintang/wheeltec_ros2/src/cartographer_ros/cartographer_rviz -DCMAKE_INSTALL_PREFIX=/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz
+[58.355s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jiaxintang/wheeltec_ros2/build/cartographer_rviz' returned '0': AMENT_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros:/opt/ros/humble:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs LD_LIBRARY_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/lib:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/jiaxintang/wheeltec_ros2/src/cartographer_ros/cartographer_rviz -DCMAKE_INSTALL_PREFIX=/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz
+[58.356s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jiaxintang/wheeltec_ros2/build/cartographer_rviz': AMENT_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros:/opt/ros/humble:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs LD_LIBRARY_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/lib:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/jiaxintang/wheeltec_ros2/build/cartographer_rviz -- -j16 -l16
+[79.135s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jiaxintang/wheeltec_ros2/build/cartographer_rviz' returned '0': AMENT_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros:/opt/ros/humble:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs LD_LIBRARY_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/lib:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/jiaxintang/wheeltec_ros2/build/cartographer_rviz -- -j16 -l16
+[79.136s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jiaxintang/wheeltec_ros2/build/cartographer_rviz': AMENT_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros:/opt/ros/humble:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs LD_LIBRARY_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/lib:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/jiaxintang/wheeltec_ros2/build/cartographer_rviz
+[79.150s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(cartographer_rviz)
+[79.151s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz' for CMake module files
+[79.151s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jiaxintang/wheeltec_ros2/build/cartographer_rviz' returned '0': AMENT_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros:/opt/ros/humble:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs LD_LIBRARY_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/lib:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/jiaxintang/wheeltec_ros2/build/cartographer_rviz
+[79.151s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz' for CMake config files
+[79.151s] Level 1:colcon.colcon_core.shell:create_environment_hook('cartographer_rviz', 'cmake_prefix_path')
+[79.152s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/hook/cmake_prefix_path.ps1'
+[79.152s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/hook/cmake_prefix_path.dsv'
+[79.152s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/hook/cmake_prefix_path.sh'
+[79.153s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/lib'
+[79.153s] Level 1:colcon.colcon_core.shell:create_environment_hook('cartographer_rviz', 'ld_library_path_lib')
+[79.153s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/hook/ld_library_path_lib.ps1'
+[79.153s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/hook/ld_library_path_lib.dsv'
+[79.153s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/hook/ld_library_path_lib.sh'
+[79.153s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/bin'
+[79.154s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/lib/pkgconfig/cartographer_rviz.pc'
+[79.154s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/lib/python3.10/site-packages'
+[79.154s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/bin'
+[79.154s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/package.ps1'
+[79.154s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/package.dsv'
+[79.155s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/package.sh'
+[79.155s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/package.bash'
+[79.155s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/package.zsh'
+[79.155s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/colcon-core/packages/cartographer_rviz)
+[79.156s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(cartographer_rviz)
+[79.156s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz' for CMake module files
+[79.156s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz' for CMake config files
+[79.157s] Level 1:colcon.colcon_core.shell:create_environment_hook('cartographer_rviz', 'cmake_prefix_path')
+[79.157s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/hook/cmake_prefix_path.ps1'
+[79.157s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/hook/cmake_prefix_path.dsv'
+[79.157s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/hook/cmake_prefix_path.sh'
+[79.158s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/lib'
+[79.158s] Level 1:colcon.colcon_core.shell:create_environment_hook('cartographer_rviz', 'ld_library_path_lib')
+[79.158s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/hook/ld_library_path_lib.ps1'
+[79.158s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/hook/ld_library_path_lib.dsv'
+[79.159s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/hook/ld_library_path_lib.sh'
+[79.159s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/bin'
+[79.159s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/lib/pkgconfig/cartographer_rviz.pc'
+[79.159s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/lib/python3.10/site-packages'
+[79.159s] Level 1:colcon.colcon_core.environment:checking '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/bin'
+[79.159s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/package.ps1'
+[79.160s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/package.dsv'
+[79.160s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/package.sh'
+[79.160s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/package.bash'
+[79.161s] INFO:colcon.colcon_core.shell:Creating package script '/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/package.zsh'
+[79.161s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/colcon-core/packages/cartographer_rviz)
+[79.161s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[79.161s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[79.161s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[79.161s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[79.167s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[79.167s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[79.167s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[79.177s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[79.177s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jiaxintang/wheeltec_ros2/install/local_setup.ps1'
+[79.178s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/jiaxintang/wheeltec_ros2/install/_local_setup_util_ps1.py'
+[79.179s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jiaxintang/wheeltec_ros2/install/setup.ps1'
+[79.180s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jiaxintang/wheeltec_ros2/install/local_setup.sh'
+[79.180s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/jiaxintang/wheeltec_ros2/install/_local_setup_util_sh.py'
+[79.180s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jiaxintang/wheeltec_ros2/install/setup.sh'
+[79.181s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jiaxintang/wheeltec_ros2/install/local_setup.bash'
+[79.181s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jiaxintang/wheeltec_ros2/install/setup.bash'
+[79.182s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jiaxintang/wheeltec_ros2/install/local_setup.zsh'
+[79.182s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jiaxintang/wheeltec_ros2/install/setup.zsh'

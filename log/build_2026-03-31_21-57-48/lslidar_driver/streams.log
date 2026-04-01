@@ -1,0 +1,150 @@
+[0.013s] Invoking command in '/home/jiaxintang/wheeltec_ros2/build/lslidar_driver': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_driver -DCMAKE_INSTALL_PREFIX=/home/jiaxintang/wheeltec_ros2/install/lslidar_driver
+[0.080s] -- The C compiler identification is GNU 11.4.0
+[0.147s] -- The CXX compiler identification is GNU 11.4.0
+[0.156s] -- Detecting C compiler ABI info
+[0.254s] -- Detecting C compiler ABI info - done
+[0.261s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.261s] -- Detecting C compile features
+[0.262s] -- Detecting C compile features - done
+[0.265s] -- Detecting CXX compiler ABI info
+[0.350s] -- Detecting CXX compiler ABI info - done
+[0.356s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.357s] -- Detecting CXX compile features
+[0.357s] -- Detecting CXX compile features - done
+[0.514s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: thread 
+[0.515s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[0.629s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.723s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.726s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.732s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.740s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.750s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.779s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.781s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.864s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.890s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.926s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.932s] -- Found Threads: TRUE  
+[0.978s] -- Checking for module 'eigen3'
+[0.993s] --   Found eigen3, version 3.4.0
+[1.031s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+[1.031s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[1.041s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.65.0") found components: system filesystem date_time iostreams serialization 
+[1.055s] -- Checking for module 'flann'
+[1.068s] --   Found flann, version 1.9.1
+[1.109s] -- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  
+[1.109s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[1.134s] -- Found GLEW: /usr/lib/x86_64-linux-gnu/libGLEW.so  
+[1.139s] -- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so  found components: OpenGL GLX 
+[1.267s] -- Found MPI_C: /usr/lib/x86_64-linux-gnu/libmpi.so (found version "3.1") 
+[1.267s] -- Found MPI: TRUE (found version "3.1") found components: C 
+[1.269s] -- Found JsonCpp: /usr/lib/x86_64-linux-gnu/libjsoncpp.so (found suitable version "1.9.5", minimum required is "0.7.0") 
+[1.275s] -- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.2.11") 
+[1.286s] -- Found PNG: /usr/lib/x86_64-linux-gnu/libpng.so (found version "1.6.37") 
+[1.293s] -- Found Eigen3: /usr/include/eigen3 (found version "3.4.0") 
+[1.371s] -- Found X11: /usr/include   
+[1.372s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so
+[1.441s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so - found
+[1.442s] -- Looking for gethostbyname
+[1.505s] -- Looking for gethostbyname - found
+[1.505s] -- Looking for connect
+[1.572s] -- Looking for connect - found
+[1.572s] -- Looking for remove
+[1.640s] -- Looking for remove - found
+[1.641s] -- Looking for shmat
+[1.708s] -- Looking for shmat - found
+[1.708s] -- Looking for IceConnectionNumber in ICE
+[1.775s] -- Looking for IceConnectionNumber in ICE - found
+[1.858s] -- Found EXPAT: /usr/lib/x86_64-linux-gnu/libexpat.so (found version "2.4.7") 
+[1.859s] -- Found double-conversion: /usr/lib/x86_64-linux-gnu/libdouble-conversion.so  
+[1.861s] -- Found LZ4: /usr/lib/x86_64-linux-gnu/liblz4.so (found version "1.9.3") 
+[1.862s] -- Found LZMA: /usr/lib/x86_64-linux-gnu/liblzma.so (found version "5.2.5") 
+[1.872s] -- Found JPEG: /usr/lib/x86_64-linux-gnu/libjpeg.so (found version "80") 
+[1.876s] -- Found TIFF: /usr/lib/x86_64-linux-gnu/libtiff.so (found version "4.3.0")  
+[1.879s] -- Found Freetype: /usr/lib/x86_64-linux-gnu/libfreetype.so (found version "2.11.1") 
+[1.882s] -- Found utf8cpp: /usr/include/utf8cpp  
+[1.966s] -- Checking for module 'libusb-1.0'
+[1.983s] --   Found libusb-1.0, version 1.0.25
+[2.025s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+[2.026s] -- Found OpenNI: /usr/lib/libOpenNI.so;libusb::libusb (found version "1.5.4.0") 
+[2.026s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.087s] -- Found OpenNI2: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb (found version "2.2.0.33") 
+[2.088s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[2.088s] ** WARNING ** io features related to pcap will be disabled
+[2.200s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[2.206s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.213s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[2.319s] -- Found Qhull version 8.0.2
+[2.429s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.534s] -- looking for PCL_COMMON
+[2.534s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+[2.534s] -- looking for PCL_KDTREE
+[2.535s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+[2.535s] -- looking for PCL_OCTREE
+[2.535s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+[2.535s] -- looking for PCL_SEARCH
+[2.536s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+[2.536s] -- looking for PCL_SAMPLE_CONSENSUS
+[2.536s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+[2.536s] -- looking for PCL_FILTERS
+[2.537s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+[2.537s] -- looking for PCL_2D
+[2.537s] -- Found PCL_2D: /usr/include/pcl-1.12  
+[2.537s] -- looking for PCL_GEOMETRY
+[2.538s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12  
+[2.538s] -- looking for PCL_IO
+[2.538s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+[2.538s] -- looking for PCL_FEATURES
+[2.539s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+[2.539s] -- looking for PCL_ML
+[2.539s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+[2.539s] -- looking for PCL_SEGMENTATION
+[2.540s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+[2.540s] -- looking for PCL_VISUALIZATION
+[2.540s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+[2.541s] -- looking for PCL_SURFACE
+[2.541s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+[2.541s] -- looking for PCL_REGISTRATION
+[2.542s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+[2.542s] -- looking for PCL_KEYPOINTS
+[2.542s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+[2.542s] -- looking for PCL_TRACKING
+[2.543s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+[2.543s] -- looking for PCL_RECOGNITION
+[2.543s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+[2.544s] -- looking for PCL_STEREO
+[2.544s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+[2.544s] -- looking for PCL_APPS
+[2.545s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+[2.545s] -- looking for PCL_IN_HAND_SCANNER
+[2.545s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  
+[2.545s] -- looking for PCL_MODELER
+[2.545s] -- Found PCL_MODELER: /usr/include/pcl-1.12  
+[2.545s] -- looking for PCL_POINT_CLOUD_EDITOR
+[2.545s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  
+[2.546s] -- looking for PCL_OUTOFCORE
+[2.546s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+[2.546s] -- looking for PCL_PEOPLE
+[2.547s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+[2.547s] -- Found PCL: pcl_common;pcl_kdtree;pcl_octree;pcl_search;pcl_sample_consensus;pcl_filters;pcl_io;pcl_features;pcl_ml;pcl_segmentation;pcl_visualization;pcl_surface;pcl_registration;pcl_keypoints;pcl_tracking;pcl_recognition;pcl_stereo;pcl_apps;pcl_outofcore;pcl_people;Boost::system;Boost::filesystem;Boost::date_time;Boost::iostreams;Boost::serialization;/usr/lib/libOpenNI.so;libusb::libusb;/usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb;VTK::ChartsCore;VTK::CommonColor;VTK::CommonComputationalGeometry;VTK::CommonCore;VTK::CommonDataModel;VTK::CommonExecutionModel;VTK::CommonMath;VTK::CommonMisc;VTK::CommonTransforms;VTK::FiltersCore;VTK::FiltersExtraction;VTK::FiltersGeneral;VTK::FiltersGeometry;VTK::FiltersModeling;VTK::FiltersSources;VTK::ImagingCore;VTK::ImagingSources;VTK::InteractionImage;VTK::InteractionStyle;VTK::InteractionWidgets;VTK::IOCore;VTK::IOGeometry;VTK::IOImage;VTK::IOLegacy;VTK::IOPLY;VTK::RenderingAnnotation;VTK::RenderingCore;VTK::RenderingContext2D;VTK::RenderingLOD;VTK::RenderingFreeType;VTK::ViewsCore;VTK::ViewsContext2D;VTK::RenderingOpenGL2;VTK::GUISupportQt;FLANN::FLANN;QHULL::QHULL  
+[2.548s] -- Found diagnostic_updater: 4.0.6 (/opt/ros/humble/share/diagnostic_updater/cmake)
+[2.568s] CMake Error at CMakeLists.txt:23 (find_package):
+[2.569s]   By not providing "Findlslidar_msgs.cmake" in CMAKE_MODULE_PATH this project
+[2.569s]   has asked CMake to find a package configuration file provided by
+[2.569s]   "lslidar_msgs", but CMake did not find one.
+[2.569s] 
+[2.569s]   Could not find a package configuration file provided by "lslidar_msgs" with
+[2.569s]   any of the following names:
+[2.569s] 
+[2.569s]     lslidar_msgsConfig.cmake
+[2.569s]     lslidar_msgs-config.cmake
+[2.569s] 
+[2.569s]   Add the installation prefix of "lslidar_msgs" to CMAKE_PREFIX_PATH or set
+[2.569s]   "lslidar_msgs_DIR" to a directory containing one of the above files.  If
+[2.569s]   "lslidar_msgs" provides a separate development package or SDK, be sure it
+[2.569s]   has been installed.
+[2.569s] 
+[2.569s] 
+[2.569s] -- Configuring incomplete, errors occurred!
+[2.569s] See also "/home/jiaxintang/wheeltec_ros2/build/lslidar_driver/CMakeFiles/CMakeOutput.log".
+[2.584s] Invoked command in '/home/jiaxintang/wheeltec_ros2/build/lslidar_driver' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_driver -DCMAKE_INSTALL_PREFIX=/home/jiaxintang/wheeltec_ros2/install/lslidar_driver

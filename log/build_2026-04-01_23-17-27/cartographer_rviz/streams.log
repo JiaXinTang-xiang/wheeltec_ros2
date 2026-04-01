@@ -1,0 +1,131 @@
+[0.011s] Invoking command in '/home/jiaxintang/wheeltec_ros2/build/cartographer_rviz': AMENT_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros:/opt/ros/humble:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs LD_LIBRARY_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/lib:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/jiaxintang/wheeltec_ros2/src/cartographer_ros/cartographer_rviz -DCMAKE_INSTALL_PREFIX=/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz
+[0.061s] -- The C compiler identification is GNU 11.4.0
+[0.110s] -- The CXX compiler identification is GNU 11.4.0
+[0.117s] -- Detecting C compiler ABI info
+[0.181s] -- Detecting C compiler ABI info - done
+[0.186s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.186s] -- Detecting C compile features
+[0.186s] -- Detecting C compile features - done
+[0.189s] -- Detecting CXX compiler ABI info
+[0.261s] -- Detecting CXX compiler ABI info - done
+[0.266s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.266s] -- Detecting CXX compile features
+[0.267s] -- Detecting CXX compile features - done
+[0.269s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.387s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.454s] -- Looking for pthread.h
+[0.522s] -- Looking for pthread.h - found
+[0.522s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.592s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.593s] -- Found Threads: TRUE  
+[0.599s] -- Found required Ceres dependency: Eigen version 3.4.0 in /usr/include/eigen3
+[0.604s] -- Found required Ceres dependency: glog
+[0.604s] -- Found required Ceres dependency: gflags
+[0.604s] -- Found Ceres version: 2.0.0 installed in: /usr with components: [EigenSparse, SparseLinearAlgebraLibrary, LAPACK, SuiteSparse, CXSparse, SchurSpecializations, Multithreading]
+[0.617s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: iostreams 
+[0.618s] -- Build type: Release
+[0.622s] 文件 /home/jiaxintang/wheeltec_ros2/build/cartographer_rviz/AllFiles.cmake 和 - 不同
+[0.628s] -- Found cartographer_ros: 2.0.9003 (/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/share/cartographer_ros/cmake)
+[0.656s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.659s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.665s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.674s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.686s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.768s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.769s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.852s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.876s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.913s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.067s] -- Found rviz_common: 11.2.26 (/opt/ros/humble/share/rviz_common/cmake)
+[1.098s] -- Setting assimp_DIR to: '/opt/ros/humble/share/rviz_assimp_vendor/cmake/../../../opt/rviz_assimp_vendor/lib/cmake/assimp-4.1'
+[1.107s] -- Setting OGRE_DIR to: '/opt/ros/humble/share/rviz_ogre_vendor/cmake/../../../opt/rviz_ogre_vendor/lib/OGRE/cmake'
+[1.109s] -- Found OGRE
+[1.109s] --   static     : OFF
+[1.109s] --   components : HLMS;MeshLodGenerator;Overlay;Paging;Property;RTShaderSystem;Terrain;Volume
+[1.109s] --   plugins    : Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+[1.110s] --   media      : /opt/ros/humble/opt/rviz_ogre_vendor/share/OGRE/Media
+[1.110s] -- OGRE_LIBRARIES: OgreHLMS;OgreMeshLodGenerator;OgreOverlay;OgrePaging;OgreProperty;OgreRTShaderSystem;OgreTerrain;OgreVolume;OgreMain
+[1.110s] -- OGRE_LIBRARY_DIRS: /opt/ros/humble/opt/rviz_ogre_vendor/lib
+[1.110s] -- OGRE_PLUGINS: Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+[1.110s] -- OGRE_PLUGIN_DIR: /opt/ros/humble/opt/rviz_ogre_vendor/lib/OGRE
+[1.110s] -- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_RELEASE: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+[1.110s] -- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_DEBUG: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+[1.110s] -- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_RELEASE: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreMain.so
+[1.110s] -- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_DEBUG: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreMain.so
+[1.110s] -- Could not find freeimage library
+[1.125s] -- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.2.11") 
+[1.128s] -- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so   
+[1.214s] -- Found X11: /usr/include   
+[1.215s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so
+[1.286s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so - found
+[1.287s] -- Looking for gethostbyname
+[1.353s] -- Looking for gethostbyname - found
+[1.353s] -- Looking for connect
+[1.419s] -- Looking for connect - found
+[1.419s] -- Looking for remove
+[1.485s] -- Looking for remove - found
+[1.485s] -- Looking for shmat
+[1.549s] -- Looking for shmat - found
+[1.549s] -- Looking for IceConnectionNumber in ICE
+[1.617s] -- Looking for IceConnectionNumber in ICE - found
+[1.702s] -- library: /usr/lib/x86_64-linux-gnu/libcurl.so
+[1.716s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[1.716s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.777s] -- Deploy OGRE media
+[1.779s] -- Configuring done
+[1.818s] -- Generating done
+[1.823s] -- Build files have been written to: /home/jiaxintang/wheeltec_ros2/build/cartographer_rviz
+[1.835s] Invoked command in '/home/jiaxintang/wheeltec_ros2/build/cartographer_rviz' returned '0': AMENT_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros:/opt/ros/humble:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs LD_LIBRARY_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/lib:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/jiaxintang/wheeltec_ros2/src/cartographer_ros/cartographer_rviz -DCMAKE_INSTALL_PREFIX=/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz
+[1.837s] Invoking command in '/home/jiaxintang/wheeltec_ros2/build/cartographer_rviz': AMENT_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros:/opt/ros/humble:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs LD_LIBRARY_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/lib:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/jiaxintang/wheeltec_ros2/build/cartographer_rviz -- -j16 -l16
+[1.886s] [ 16%] [34m[1mAutomatic MOC for target cartographer_rviz[0m
+[1.890s] [ 16%] Built target cartographer_rviz_detect_changes
+[4.019s] [ 16%] Built target cartographer_rviz_autogen
+[4.041s] [ 83%] [32mBuilding CXX object CMakeFiles/cartographer_rviz.dir/src/submaps_display.cpp.o[0m
+[4.041s] [ 83%] [32mBuilding CXX object CMakeFiles/cartographer_rviz.dir/cartographer_rviz_autogen/mocs_compilation.cpp.o[0m
+[4.041s] [ 83%] [32mBuilding CXX object CMakeFiles/cartographer_rviz.dir/src/ogre_slice.cpp.o[0m
+[4.041s] [ 83%] [32mBuilding CXX object CMakeFiles/cartographer_rviz.dir/src/drawable_submap.cpp.o[0m
+[20.139s] [100%] [32m[1mLinking CXX shared library libcartographer_rviz.so[0m
+[22.604s] [100%] Built target cartographer_rviz
+[22.615s] Invoked command in '/home/jiaxintang/wheeltec_ros2/build/cartographer_rviz' returned '0': AMENT_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros:/opt/ros/humble:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs LD_LIBRARY_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/lib:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/jiaxintang/wheeltec_ros2/build/cartographer_rviz -- -j16 -l16
+[22.616s] Invoking command in '/home/jiaxintang/wheeltec_ros2/build/cartographer_rviz': AMENT_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros:/opt/ros/humble:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs LD_LIBRARY_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/lib:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/jiaxintang/wheeltec_ros2/build/cartographer_rviz
+[22.623s] -- Install configuration: "Release"
+[22.623s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/rviz_plugin_description.xml
+[22.623s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/lib/libcartographer_rviz.so
+[22.625s] -- Set runtime path of "/home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/lib/libcartographer_rviz.so" to ""
+[22.625s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/include/cartographer_rviz
+[22.625s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/include/cartographer_rviz/cartographer_rviz
+[22.625s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/include/cartographer_rviz/cartographer_rviz/ogre_slice.h
+[22.625s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/include/cartographer_rviz/cartographer_rviz/drawable_submap.h
+[22.625s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/include/cartographer_rviz/cartographer_rviz/submaps_display.h
+[22.625s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/environment/library_path.sh
+[22.625s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/environment/library_path.dsv
+[22.626s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/ament_index/resource_index/package_run_dependencies/cartographer_rviz
+[22.626s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/ament_index/resource_index/parent_prefix_path/cartographer_rviz
+[22.626s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/environment/ament_prefix_path.sh
+[22.626s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/environment/ament_prefix_path.dsv
+[22.626s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/environment/path.sh
+[22.626s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/environment/path.dsv
+[22.626s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/local_setup.bash
+[22.626s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/local_setup.sh
+[22.627s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/local_setup.zsh
+[22.627s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/local_setup.dsv
+[22.627s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/package.dsv
+[22.627s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/ament_index/resource_index/packages/cartographer_rviz
+[22.627s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/ament_index/resource_index/rviz_common__pluginlib__plugin/cartographer_rviz
+[22.627s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/ogre_media/materials/glsl120
+[22.627s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/ogre_media/materials/glsl120/submap.frag
+[22.627s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/ogre_media/materials/glsl120/glsl120.program
+[22.628s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/ogre_media/materials/glsl120/submap.vert
+[22.628s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/ogre_media/materials/scripts
+[22.628s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/ogre_media/materials/scripts/submap.material
+[22.628s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/ament_index/resource_index/rviz_ogre_media_exports/cartographer_rviz
+[22.628s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/cmake/cartographer_rvizExport.cmake
+[22.628s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/cmake/cartographer_rvizExport-release.cmake
+[22.628s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/cmake/ament_cmake_export_include_directories-extras.cmake
+[22.628s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/cmake/ament_cmake_export_libraries-extras.cmake
+[22.629s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/cmake/ament_cmake_export_targets-extras.cmake
+[22.629s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/cmake/ament_cmake_export_dependencies-extras.cmake
+[22.629s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/cmake/cartographer_rvizConfig.cmake
+[22.629s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/cmake/cartographer_rvizConfig-version.cmake
+[22.629s] -- Installing: /home/jiaxintang/wheeltec_ros2/install/cartographer_rviz/share/cartographer_rviz/package.xml
+[22.631s] Invoked command in '/home/jiaxintang/wheeltec_ros2/build/cartographer_rviz' returned '0': AMENT_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros:/opt/ros/humble:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs LD_LIBRARY_PATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros/lib:/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/jiaxintang/wheeltec_ros2/build/cartographer_rviz

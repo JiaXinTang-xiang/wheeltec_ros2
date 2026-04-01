@@ -1,0 +1,1 @@
+/home/jiaxintang/wheeltec_ros2/src/cartographer_ros/cartographer_ros/configuration_files/mir-100-mapping.lua
