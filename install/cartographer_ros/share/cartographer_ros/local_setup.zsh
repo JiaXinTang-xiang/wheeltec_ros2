@@ -1,1 +1,0 @@
-/home/jiaxintang/wheeltec_ros2/build/cartographer_ros/ament_cmake_environment_hooks/local_setup.zsh

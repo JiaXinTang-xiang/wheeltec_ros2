@@ -1,1 +1,0 @@
-/home/jiaxintang/wheeltec_ros2/src/cartographer_ros/cartographer_ros/configuration_files/backpack_2d_server.lua

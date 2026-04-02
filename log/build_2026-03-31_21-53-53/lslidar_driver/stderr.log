@@ -1,1 +1,0 @@
-[0mCMake Error: The source "/home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_driver/CMakeLists.txt" does not match the source "/home/jiaxintang/wheeltec_ros2/src/LSLIDAR_M10_ROS2/src/lslidar_driver/CMakeLists.txt" used to generate cache.  Re-run cmake with a different source directory.[0m

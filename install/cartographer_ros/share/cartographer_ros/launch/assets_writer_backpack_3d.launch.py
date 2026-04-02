@@ -1,1 +1,0 @@
-/home/jiaxintang/wheeltec_ros2/src/cartographer_ros/cartographer_ros/launch/assets_writer_backpack_3d.launch.py

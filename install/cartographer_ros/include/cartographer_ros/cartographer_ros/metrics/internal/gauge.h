@@ -1,1 +1,0 @@
-/home/jiaxintang/wheeltec_ros2/src/cartographer_ros/cartographer_ros/include/cartographer_ros/metrics/internal/gauge.h

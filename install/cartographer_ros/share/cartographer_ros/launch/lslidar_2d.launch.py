@@ -1,1 +1,0 @@
-/home/jiaxintang/wheeltec_ros2/src/cartographer_ros/cartographer_ros/launch/lslidar_2d.launch.py

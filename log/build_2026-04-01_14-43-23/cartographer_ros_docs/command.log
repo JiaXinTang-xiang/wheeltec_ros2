@@ -1,3 +1,0 @@
-Invoking command in '/home/jiaxintang/wheeltec_ros2/build/cartographer_ros_docs': /usr/bin/cmake /home/jiaxintang/wheeltec_ros2/src/cartographer_ros/docs -DCMAKE_INSTALL_PREFIX=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_docs
-Invoked command in '/home/jiaxintang/wheeltec_ros2/build/cartographer_ros_docs' returned '0': /usr/bin/cmake /home/jiaxintang/wheeltec_ros2/src/cartographer_ros/docs -DCMAKE_INSTALL_PREFIX=/home/jiaxintang/wheeltec_ros2/install/cartographer_ros_docs
-Invoking command in '/home/jiaxintang/wheeltec_ros2/build/cartographer_ros_docs': /usr/bin/cmake --build /home/jiaxintang/wheeltec_ros2/build/cartographer_ros_docs -- -j16 -l16

@@ -1,7 +1,0 @@
-/home/jiaxintang/wheeltec_ros2/src/cartographer_ros/cartographer_ros/src/offline_node.cpp: In function ‘void cartographer_ros::RunOfflineNode(const MapBuilderFactory&, rclcpp::Node::SharedPtr)’:
-/home/jiaxintang/wheeltec_ros2/src/cartographer_ros/cartographer_ros/src/offline_node.cpp:173:13: error: ‘FLAGS_collect_metrics’ was not declared in this scope
-  173 |             FLAGS_collect_metrics);
-      |             ^~~~~~~~~~~~~~~~~~~~~
-gmake[2]: *** [CMakeFiles/cartographer_ros.dir/build.make:160：CMakeFiles/cartographer_ros.dir/src/offline_node.cpp.o] 错误 1
-gmake[1]: *** [CMakeFiles/Makefile2:151：CMakeFiles/cartographer_ros.dir/all] 错误 2
-gmake: *** [Makefile:146：all] 错误 2
