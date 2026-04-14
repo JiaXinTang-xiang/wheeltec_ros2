@@ -21,7 +21,7 @@ ros2 run robot_state_publisher robot_state_publisher --ros-args -p use_sim_time:
 sleep 2
 
 echo "=== 第五步：启动Cartographer建图 ==="
-ros2 run cartographer_ros cartographer_node -configuration_directory /opt/ros/humble/share/cartographer_ros/configuration_files -configuration_basename backpack_2d.lua --ros-args -p use_sim_time:=false -p tracking_frame:=laser -p published_frame:=base_link -p num_laser_scans:=1 -p imu_sampling_ratio:=0 &
+ros2 run cartographer_ros cartographer_node -configuration_directory /tmp -configuration_basename lsn10_complete.lua --ros-args -p use_sim_time:=false -p tracking_frame:=laser -p published_frame:=base_link -p num_laser_scans:=1 -p num_multi_echo_laser_scans:=0 -p imu_sampling_ratio:=0 --remap scan:=scan &
 sleep 3
 
 echo "=== 第六步：启动地图网格 ==="
@@ -54,4 +54,4 @@ echo "3. 添加 Map 显示（话题：/map）"
 echo "4. 开始缓慢移动雷达进行建图"
 echo ""
 echo "建图完成后，使用以下命令保存地图："
-echo "ros2 run cartographer_ros cartographer_pbstream_to_ros_map -pbstream_filename ~/.ros/cartographer.pbstream -map_filestem ./my_map"
+echo "ros2 run cartographer_ros cartographer_pbstream_to_ros_map -pbstream_filename ~/.ros/cartographer.pbstream -map_filestem ./my_map -resolution 0.05"
