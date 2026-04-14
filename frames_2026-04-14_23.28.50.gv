@@ -1,0 +1,9 @@
+digraph G {
+"odom" -> "laser"[label=" Broadcaster: Authority undetectable\nAverage rate: 12.097\nBuffer length: 10.086\nMost recent transform: 1776180530.663646\nOldest transform: 1776180520.578143\n"];
+"odom" -> "base_link"[label=" Broadcaster: Authority undetectable\nAverage rate: 15.078\nBuffer length: 0.199\nMost recent transform: 1776180510.095324\nOldest transform: 1776180509.896364\n"];
+"map" -> "odom"[label=" Broadcaster: Authority undetectable\nAverage rate: 12.097\nBuffer length: 10.086\nMost recent transform: 1776180530.663646\nOldest transform: 1776180520.578143\n"];
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 1776180530.574114"[ shape=plaintext ] ;
+}->"map";
+}
