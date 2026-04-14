@@ -1,7 +1,7 @@
 CMakeFiles/lslidar_driver_node.dir/src/input.cc.o: \
- /home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_driver/src/input.cc \
+ /home/jiaxintang/wheeltec_ros2/src/lslidar_driver/src/input.cc \
  /usr/include/stdc-predef.h \
- /home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_driver/include/lslidar_driver/input.h \
+ /home/jiaxintang/wheeltec_ros2/src/lslidar_driver/include/lslidar_driver/input.h \
  /usr/include/unistd.h /usr/include/features.h \
  /usr/include/features-time64.h \
  /usr/include/x86_64-linux-gnu/bits/wordsize.h \

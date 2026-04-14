@@ -1,4 +1,4 @@
-# Install script for directory: /home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_msgs
+# Install script for directory: /home/jiaxintang/wheeltec_ros2/src/lslidar_msgs
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -384,23 +384,23 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_msgs/msg" TYPE FILE FILES "/home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_msgs/msg/LslidarDifop.msg")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_msgs/msg" TYPE FILE FILES "/home/jiaxintang/wheeltec_ros2/src/lslidar_msgs/msg/LslidarDifop.msg")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_msgs/msg" TYPE FILE FILES "/home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_msgs/msg/LslidarPacket.msg")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_msgs/msg" TYPE FILE FILES "/home/jiaxintang/wheeltec_ros2/src/lslidar_msgs/msg/LslidarPacket.msg")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_msgs/msg" TYPE FILE FILES "/home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_msgs/msg/LslidarPoint.msg")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_msgs/msg" TYPE FILE FILES "/home/jiaxintang/wheeltec_ros2/src/lslidar_msgs/msg/LslidarPoint.msg")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_msgs/msg" TYPE FILE FILES "/home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_msgs/msg/LslidarScan.msg")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_msgs/msg" TYPE FILE FILES "/home/jiaxintang/wheeltec_ros2/src/lslidar_msgs/msg/LslidarScan.msg")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_msgs/msg" TYPE FILE FILES "/home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_msgs/msg/LslidarSweep.msg")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_msgs/msg" TYPE FILE FILES "/home/jiaxintang/wheeltec_ros2/src/lslidar_msgs/msg/LslidarSweep.msg")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
@@ -655,7 +655,7 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_msgs" TYPE FILE FILES "/home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_msgs/package.xml")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_msgs" TYPE FILE FILES "/home/jiaxintang/wheeltec_ros2/src/lslidar_msgs/package.xml")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)

@@ -53,7 +53,7 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_driver
+CMAKE_SOURCE_DIR = /home/jiaxintang/wheeltec_ros2/src/lslidar_driver
 
 # The top-level build directory on which CMake was run.
 CMAKE_BINARY_DIR = /home/jiaxintang/wheeltec_ros2/build/lslidar_driver
@@ -82,6 +82,6 @@ CMakeFiles/lslidar_driver_uninstall.dir/clean:
 .PHONY : CMakeFiles/lslidar_driver_uninstall.dir/clean
 
 CMakeFiles/lslidar_driver_uninstall.dir/depend:
-	cd /home/jiaxintang/wheeltec_ros2/build/lslidar_driver && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_driver /home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_driver /home/jiaxintang/wheeltec_ros2/build/lslidar_driver /home/jiaxintang/wheeltec_ros2/build/lslidar_driver /home/jiaxintang/wheeltec_ros2/build/lslidar_driver/CMakeFiles/lslidar_driver_uninstall.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/jiaxintang/wheeltec_ros2/build/lslidar_driver && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/jiaxintang/wheeltec_ros2/src/lslidar_driver /home/jiaxintang/wheeltec_ros2/src/lslidar_driver /home/jiaxintang/wheeltec_ros2/build/lslidar_driver /home/jiaxintang/wheeltec_ros2/build/lslidar_driver /home/jiaxintang/wheeltec_ros2/build/lslidar_driver/CMakeFiles/lslidar_driver_uninstall.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/lslidar_driver_uninstall.dir/depend
 

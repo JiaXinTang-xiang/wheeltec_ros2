@@ -1087,7 +1087,7 @@ lslidar_driver_BINARY_DIR:STATIC=/home/jiaxintang/wheeltec_ros2/build/lslidar_dr
 lslidar_driver_IS_TOP_LEVEL:STATIC=ON
 
 //Value Computed by CMake
-lslidar_driver_SOURCE_DIR:STATIC=/home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_driver
+lslidar_driver_SOURCE_DIR:STATIC=/home/jiaxintang/wheeltec_ros2/src/lslidar_driver
 
 //The directory containing a CMake configuration file for lslidar_msgs.
 lslidar_msgs_DIR:PATH=/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/cmake
@@ -1356,7 +1356,7 @@ CMAKE_HAVE_REMOVE:INTERNAL=1
 CMAKE_HAVE_SHMAT:INTERNAL=1
 //Source directory with the top level CMakeLists.txt file for this
 // project
-CMAKE_HOME_DIRECTORY:INTERNAL=/home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_driver
+CMAKE_HOME_DIRECTORY:INTERNAL=/home/jiaxintang/wheeltec_ros2/src/lslidar_driver
 //Install .so files without execute permission.
 CMAKE_INSTALL_SO_NO_EXE:INTERNAL=1
 //Have library ICE

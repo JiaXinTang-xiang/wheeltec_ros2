@@ -53,7 +53,7 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_driver
+CMAKE_SOURCE_DIR = /home/jiaxintang/wheeltec_ros2/src/lslidar_driver
 
 # The top-level build directory on which CMake was run.
 CMAKE_BINARY_DIR = /home/jiaxintang/wheeltec_ros2/build/lslidar_driver
@@ -70,60 +70,60 @@ include CMakeFiles/lslidar_driver_node.dir/progress.make
 include CMakeFiles/lslidar_driver_node.dir/flags.make
 
 CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver_node.cc.o: CMakeFiles/lslidar_driver_node.dir/flags.make
-CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver_node.cc.o: /home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_driver/src/lslidar_driver_node.cc
+CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver_node.cc.o: /home/jiaxintang/wheeltec_ros2/src/lslidar_driver/src/lslidar_driver_node.cc
 CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver_node.cc.o: CMakeFiles/lslidar_driver_node.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jiaxintang/wheeltec_ros2/build/lslidar_driver/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver_node.cc.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver_node.cc.o -MF CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver_node.cc.o.d -o CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver_node.cc.o -c /home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_driver/src/lslidar_driver_node.cc
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver_node.cc.o -MF CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver_node.cc.o.d -o CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver_node.cc.o -c /home/jiaxintang/wheeltec_ros2/src/lslidar_driver/src/lslidar_driver_node.cc
 
 CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver_node.cc.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver_node.cc.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_driver/src/lslidar_driver_node.cc > CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver_node.cc.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jiaxintang/wheeltec_ros2/src/lslidar_driver/src/lslidar_driver_node.cc > CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver_node.cc.i
 
 CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver_node.cc.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver_node.cc.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_driver/src/lslidar_driver_node.cc -o CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver_node.cc.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jiaxintang/wheeltec_ros2/src/lslidar_driver/src/lslidar_driver_node.cc -o CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver_node.cc.s
 
 CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver.cc.o: CMakeFiles/lslidar_driver_node.dir/flags.make
-CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver.cc.o: /home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_driver/src/lslidar_driver.cc
+CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver.cc.o: /home/jiaxintang/wheeltec_ros2/src/lslidar_driver/src/lslidar_driver.cc
 CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver.cc.o: CMakeFiles/lslidar_driver_node.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jiaxintang/wheeltec_ros2/build/lslidar_driver/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver.cc.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver.cc.o -MF CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver.cc.o.d -o CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver.cc.o -c /home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_driver/src/lslidar_driver.cc
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver.cc.o -MF CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver.cc.o.d -o CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver.cc.o -c /home/jiaxintang/wheeltec_ros2/src/lslidar_driver/src/lslidar_driver.cc
 
 CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver.cc.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver.cc.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_driver/src/lslidar_driver.cc > CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver.cc.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jiaxintang/wheeltec_ros2/src/lslidar_driver/src/lslidar_driver.cc > CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver.cc.i
 
 CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver.cc.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver.cc.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_driver/src/lslidar_driver.cc -o CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver.cc.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jiaxintang/wheeltec_ros2/src/lslidar_driver/src/lslidar_driver.cc -o CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver.cc.s
 
 CMakeFiles/lslidar_driver_node.dir/src/input.cc.o: CMakeFiles/lslidar_driver_node.dir/flags.make
-CMakeFiles/lslidar_driver_node.dir/src/input.cc.o: /home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_driver/src/input.cc
+CMakeFiles/lslidar_driver_node.dir/src/input.cc.o: /home/jiaxintang/wheeltec_ros2/src/lslidar_driver/src/input.cc
 CMakeFiles/lslidar_driver_node.dir/src/input.cc.o: CMakeFiles/lslidar_driver_node.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jiaxintang/wheeltec_ros2/build/lslidar_driver/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/lslidar_driver_node.dir/src/input.cc.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lslidar_driver_node.dir/src/input.cc.o -MF CMakeFiles/lslidar_driver_node.dir/src/input.cc.o.d -o CMakeFiles/lslidar_driver_node.dir/src/input.cc.o -c /home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_driver/src/input.cc
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lslidar_driver_node.dir/src/input.cc.o -MF CMakeFiles/lslidar_driver_node.dir/src/input.cc.o.d -o CMakeFiles/lslidar_driver_node.dir/src/input.cc.o -c /home/jiaxintang/wheeltec_ros2/src/lslidar_driver/src/input.cc
 
 CMakeFiles/lslidar_driver_node.dir/src/input.cc.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/lslidar_driver_node.dir/src/input.cc.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_driver/src/input.cc > CMakeFiles/lslidar_driver_node.dir/src/input.cc.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jiaxintang/wheeltec_ros2/src/lslidar_driver/src/input.cc > CMakeFiles/lslidar_driver_node.dir/src/input.cc.i
 
 CMakeFiles/lslidar_driver_node.dir/src/input.cc.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/lslidar_driver_node.dir/src/input.cc.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_driver/src/input.cc -o CMakeFiles/lslidar_driver_node.dir/src/input.cc.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jiaxintang/wheeltec_ros2/src/lslidar_driver/src/input.cc -o CMakeFiles/lslidar_driver_node.dir/src/input.cc.s
 
 CMakeFiles/lslidar_driver_node.dir/src/lsiosr.cpp.o: CMakeFiles/lslidar_driver_node.dir/flags.make
-CMakeFiles/lslidar_driver_node.dir/src/lsiosr.cpp.o: /home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_driver/src/lsiosr.cpp
+CMakeFiles/lslidar_driver_node.dir/src/lsiosr.cpp.o: /home/jiaxintang/wheeltec_ros2/src/lslidar_driver/src/lsiosr.cpp
 CMakeFiles/lslidar_driver_node.dir/src/lsiosr.cpp.o: CMakeFiles/lslidar_driver_node.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/jiaxintang/wheeltec_ros2/build/lslidar_driver/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/lslidar_driver_node.dir/src/lsiosr.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lslidar_driver_node.dir/src/lsiosr.cpp.o -MF CMakeFiles/lslidar_driver_node.dir/src/lsiosr.cpp.o.d -o CMakeFiles/lslidar_driver_node.dir/src/lsiosr.cpp.o -c /home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_driver/src/lsiosr.cpp
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lslidar_driver_node.dir/src/lsiosr.cpp.o -MF CMakeFiles/lslidar_driver_node.dir/src/lsiosr.cpp.o.d -o CMakeFiles/lslidar_driver_node.dir/src/lsiosr.cpp.o -c /home/jiaxintang/wheeltec_ros2/src/lslidar_driver/src/lsiosr.cpp
 
 CMakeFiles/lslidar_driver_node.dir/src/lsiosr.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/lslidar_driver_node.dir/src/lsiosr.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_driver/src/lsiosr.cpp > CMakeFiles/lslidar_driver_node.dir/src/lsiosr.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jiaxintang/wheeltec_ros2/src/lslidar_driver/src/lsiosr.cpp > CMakeFiles/lslidar_driver_node.dir/src/lsiosr.cpp.i
 
 CMakeFiles/lslidar_driver_node.dir/src/lsiosr.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/lslidar_driver_node.dir/src/lsiosr.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_driver/src/lsiosr.cpp -o CMakeFiles/lslidar_driver_node.dir/src/lsiosr.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jiaxintang/wheeltec_ros2/src/lslidar_driver/src/lsiosr.cpp -o CMakeFiles/lslidar_driver_node.dir/src/lsiosr.cpp.s
 
 # Object files for target lslidar_driver_node
 lslidar_driver_node_OBJECTS = \
@@ -797,6 +797,6 @@ CMakeFiles/lslidar_driver_node.dir/clean:
 .PHONY : CMakeFiles/lslidar_driver_node.dir/clean
 
 CMakeFiles/lslidar_driver_node.dir/depend:
-	cd /home/jiaxintang/wheeltec_ros2/build/lslidar_driver && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_driver /home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_driver /home/jiaxintang/wheeltec_ros2/build/lslidar_driver /home/jiaxintang/wheeltec_ros2/build/lslidar_driver /home/jiaxintang/wheeltec_ros2/build/lslidar_driver/CMakeFiles/lslidar_driver_node.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/jiaxintang/wheeltec_ros2/build/lslidar_driver && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/jiaxintang/wheeltec_ros2/src/lslidar_driver /home/jiaxintang/wheeltec_ros2/src/lslidar_driver /home/jiaxintang/wheeltec_ros2/build/lslidar_driver /home/jiaxintang/wheeltec_ros2/build/lslidar_driver /home/jiaxintang/wheeltec_ros2/build/lslidar_driver/CMakeFiles/lslidar_driver_node.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/lslidar_driver_node.dir/depend
 

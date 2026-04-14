@@ -53,7 +53,7 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_msgs
+CMAKE_SOURCE_DIR = /home/jiaxintang/wheeltec_ros2/src/lslidar_msgs
 
 # The top-level build directory on which CMake was run.
 CMAKE_BINARY_DIR = /home/jiaxintang/wheeltec_ros2/build/lslidar_msgs
@@ -264,6 +264,6 @@ CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_c.dir/depend: rosidl_typesu
 CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_c.dir/depend: rosidl_typesupport_fastrtps_c/lslidar_msgs/msg/detail/lslidar_scan__type_support_c.cpp
 CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_c.dir/depend: rosidl_typesupport_fastrtps_c/lslidar_msgs/msg/detail/lslidar_sweep__rosidl_typesupport_fastrtps_c.h
 CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_c.dir/depend: rosidl_typesupport_fastrtps_c/lslidar_msgs/msg/detail/lslidar_sweep__type_support_c.cpp
-	cd /home/jiaxintang/wheeltec_ros2/build/lslidar_msgs && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_msgs /home/jiaxintang/wheeltec_ros2/src/LSLIDAR_X_ROS2/src/lslidar_msgs /home/jiaxintang/wheeltec_ros2/build/lslidar_msgs /home/jiaxintang/wheeltec_ros2/build/lslidar_msgs /home/jiaxintang/wheeltec_ros2/build/lslidar_msgs/CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_c.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/jiaxintang/wheeltec_ros2/build/lslidar_msgs && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/jiaxintang/wheeltec_ros2/src/lslidar_msgs /home/jiaxintang/wheeltec_ros2/src/lslidar_msgs /home/jiaxintang/wheeltec_ros2/build/lslidar_msgs /home/jiaxintang/wheeltec_ros2/build/lslidar_msgs /home/jiaxintang/wheeltec_ros2/build/lslidar_msgs/CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_c.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_c.dir/depend
 
