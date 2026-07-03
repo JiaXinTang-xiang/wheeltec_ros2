@@ -1,4 +1,0 @@
-[0.000000] (-) TimerEvent: {}
-[0.000200] (-) JobUnselected: {'identifier': 'lslidar_driver'}
-[0.000237] (-) JobUnselected: {'identifier': 'lslidar_msgs'}
-[0.000250] (-) EventReactorShutdown: {}

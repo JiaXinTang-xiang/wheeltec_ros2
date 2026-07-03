@@ -47,6 +47,7 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
     "/home/jiaxintang/wheeltec_ros2/src/lslidar_driver/launch"
     "/home/jiaxintang/wheeltec_ros2/src/lslidar_driver/params"
     "/home/jiaxintang/wheeltec_ros2/src/lslidar_driver/rviz"
+    "/home/jiaxintang/wheeltec_ros2/src/lslidar_driver/config"
     )
 endif()
 

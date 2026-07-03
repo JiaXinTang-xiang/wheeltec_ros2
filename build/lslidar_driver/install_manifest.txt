@@ -5,6 +5,7 @@
 /home/jiaxintang/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/launch/lsm10p_uart_launch.py
 /home/jiaxintang/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/launch/lsn10p_launch.py
 /home/jiaxintang/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/launch/lslidar_double_launch.py
+/home/jiaxintang/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/launch/lsn10_cartographer.launch.py
 /home/jiaxintang/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/launch/lsm10_uart_launch.py
 /home/jiaxintang/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/launch/viewer_scan_launch.py
 /home/jiaxintang/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/launch/lsm10p_net_launch.py
@@ -16,7 +17,9 @@
 /home/jiaxintang/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/params/lidar_uart_ros2/lsn10.yaml
 /home/jiaxintang/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/params/lidar_uart_ros2/lsn10p.yaml
 /home/jiaxintang/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/params/lidar_uart_ros2/lsm10.yaml
+/home/jiaxintang/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/rviz/lsn10_cartographer.rviz
 /home/jiaxintang/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/rviz/lslidar.rviz
+/home/jiaxintang/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/config/lsn10.lua
 /home/jiaxintang/wheeltec_ros2/install/lslidar_driver/lib/lslidar_driver/lslidar_driver_node
 /home/jiaxintang/wheeltec_ros2/install/lslidar_driver/share/ament_index/resource_index/package_run_dependencies/lslidar_driver
 /home/jiaxintang/wheeltec_ros2/install/lslidar_driver/share/ament_index/resource_index/parent_prefix_path/lslidar_driver
