@@ -1,13 +1,13 @@
 {
   "package_name": "lslidar_msgs",
-  "output_dir": "/home/jiaxintang/wheeltec_ros2/build/lslidar_msgs/rosidl_generator_cpp/lslidar_msgs",
+  "output_dir": "/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_msgs/rosidl_generator_cpp/lslidar_msgs",
   "template_dir": "/opt/ros/humble/share/rosidl_generator_cpp/cmake/../resource",
   "idl_tuples": [
-    "/home/jiaxintang/wheeltec_ros2/build/lslidar_msgs/rosidl_adapter/lslidar_msgs:msg/LslidarDifop.idl",
-    "/home/jiaxintang/wheeltec_ros2/build/lslidar_msgs/rosidl_adapter/lslidar_msgs:msg/LslidarPacket.idl",
-    "/home/jiaxintang/wheeltec_ros2/build/lslidar_msgs/rosidl_adapter/lslidar_msgs:msg/LslidarPoint.idl",
-    "/home/jiaxintang/wheeltec_ros2/build/lslidar_msgs/rosidl_adapter/lslidar_msgs:msg/LslidarScan.idl",
-    "/home/jiaxintang/wheeltec_ros2/build/lslidar_msgs/rosidl_adapter/lslidar_msgs:msg/LslidarSweep.idl"
+    "/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_msgs/rosidl_adapter/lslidar_msgs:msg/LslidarDifop.idl",
+    "/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_msgs/rosidl_adapter/lslidar_msgs:msg/LslidarPacket.idl",
+    "/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_msgs/rosidl_adapter/lslidar_msgs:msg/LslidarPoint.idl",
+    "/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_msgs/rosidl_adapter/lslidar_msgs:msg/LslidarScan.idl",
+    "/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_msgs/rosidl_adapter/lslidar_msgs:msg/LslidarSweep.idl"
   ],
   "ros_interface_dependencies": [
     "builtin_interfaces:/opt/ros/humble/share/builtin_interfaces/msg/Duration.idl",
@@ -59,11 +59,11 @@
     "/opt/ros/humble/share/rosidl_generator_cpp/cmake/../resource/srv__builder.hpp.em",
     "/opt/ros/humble/share/rosidl_generator_cpp/cmake/../resource/srv__struct.hpp.em",
     "/opt/ros/humble/share/rosidl_generator_cpp/cmake/../resource/srv__traits.hpp.em",
-    "/home/jiaxintang/wheeltec_ros2/build/lslidar_msgs/rosidl_adapter/lslidar_msgs/msg/LslidarDifop.idl",
-    "/home/jiaxintang/wheeltec_ros2/build/lslidar_msgs/rosidl_adapter/lslidar_msgs/msg/LslidarPacket.idl",
-    "/home/jiaxintang/wheeltec_ros2/build/lslidar_msgs/rosidl_adapter/lslidar_msgs/msg/LslidarPoint.idl",
-    "/home/jiaxintang/wheeltec_ros2/build/lslidar_msgs/rosidl_adapter/lslidar_msgs/msg/LslidarScan.idl",
-    "/home/jiaxintang/wheeltec_ros2/build/lslidar_msgs/rosidl_adapter/lslidar_msgs/msg/LslidarSweep.idl",
+    "/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_msgs/rosidl_adapter/lslidar_msgs/msg/LslidarDifop.idl",
+    "/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_msgs/rosidl_adapter/lslidar_msgs/msg/LslidarPacket.idl",
+    "/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_msgs/rosidl_adapter/lslidar_msgs/msg/LslidarPoint.idl",
+    "/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_msgs/rosidl_adapter/lslidar_msgs/msg/LslidarScan.idl",
+    "/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_msgs/rosidl_adapter/lslidar_msgs/msg/LslidarSweep.idl",
     "/opt/ros/humble/share/builtin_interfaces/msg/Duration.idl",
     "/opt/ros/humble/share/builtin_interfaces/msg/Time.idl",
     "/opt/ros/humble/share/std_msgs/msg/Bool.idl",

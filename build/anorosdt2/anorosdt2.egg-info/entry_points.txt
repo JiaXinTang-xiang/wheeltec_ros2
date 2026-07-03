@@ -1,0 +1,3 @@
+[console_scripts]
+anoros_dt = anorosdt2.anoros_dt_node:main
+

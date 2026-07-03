@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/jiaxintang/wheeltec_ros2/src/lslidar_driver
+CMAKE_SOURCE_DIR = /home/jiaxintang/ros2/wheeltec_ros2/src/lslidar_driver
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/jiaxintang/wheeltec_ros2/build/lslidar_driver
+CMAKE_BINARY_DIR = /home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_driver
 
 # Utility rule file for lslidar_driver_uninstall.
 
@@ -67,7 +67,7 @@ include CMakeFiles/lslidar_driver_uninstall.dir/compiler_depend.make
 include CMakeFiles/lslidar_driver_uninstall.dir/progress.make
 
 CMakeFiles/lslidar_driver_uninstall:
-	/usr/bin/cmake -P /home/jiaxintang/wheeltec_ros2/build/lslidar_driver/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
+	/usr/bin/cmake -P /home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_driver/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
 
 lslidar_driver_uninstall: CMakeFiles/lslidar_driver_uninstall
 lslidar_driver_uninstall: CMakeFiles/lslidar_driver_uninstall.dir/build.make
@@ -82,6 +82,6 @@ CMakeFiles/lslidar_driver_uninstall.dir/clean:
 .PHONY : CMakeFiles/lslidar_driver_uninstall.dir/clean
 
 CMakeFiles/lslidar_driver_uninstall.dir/depend:
-	cd /home/jiaxintang/wheeltec_ros2/build/lslidar_driver && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/jiaxintang/wheeltec_ros2/src/lslidar_driver /home/jiaxintang/wheeltec_ros2/src/lslidar_driver /home/jiaxintang/wheeltec_ros2/build/lslidar_driver /home/jiaxintang/wheeltec_ros2/build/lslidar_driver /home/jiaxintang/wheeltec_ros2/build/lslidar_driver/CMakeFiles/lslidar_driver_uninstall.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_driver && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/jiaxintang/ros2/wheeltec_ros2/src/lslidar_driver /home/jiaxintang/ros2/wheeltec_ros2/src/lslidar_driver /home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_driver /home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_driver /home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_driver/CMakeFiles/lslidar_driver_uninstall.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/lslidar_driver_uninstall.dir/depend
 

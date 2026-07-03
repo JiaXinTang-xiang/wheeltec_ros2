@@ -1,0 +1,768 @@
+[0.000000] (-) TimerEvent: {}
+[0.000071] (-) JobUnselected: {'identifier': 'anorosdt2'}
+[0.000204] (lslidar_msgs) JobQueued: {'identifier': 'lslidar_msgs', 'dependencies': OrderedDict()}
+[0.000224] (lslidar_driver) JobQueued: {'identifier': 'lslidar_driver', 'dependencies': OrderedDict([('lslidar_msgs', '/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs')])}
+[0.000241] (lslidar_msgs) JobStarted: {'identifier': 'lslidar_msgs'}
+[0.006450] (lslidar_msgs) JobProgress: {'identifier': 'lslidar_msgs', 'progress': 'cmake'}
+[0.006935] (lslidar_msgs) Command: {'cmd': ['/usr/bin/cmake', '/home/jiaxintang/ros2/wheeltec_ros2/src/lslidar_msgs', '-DCMAKE_INSTALL_PREFIX=/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs'], 'cwd': '/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_msgs', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/jiaxintang/ros2'), ('ANTHROPIC_MODEL', 'deepseek-v4-pro'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('HTTPS_PROXY', 'http://127.0.0.1:7890/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('AI_AGENT', 'claude-code_2-1-199_agent'), ('LANGUAGE', 'zh_CN:zh:en_US:en'), ('ANTHROPIC_DEFAULT_SONNET_MODEL_NAME', 'deepseek-v4-pro'), ('USER', 'jiaxintang'), ('CLAUDE_CODE_ENTRYPOINT', 'claude-vscode'), ('LC_TIME', 'zh_CN.UTF-8'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/tcf.json","messagesFile":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/7e7950df89d055b5a378379db9ee14290772148a/nls.messages.json","corruptMarkerFile":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"de559f8feb2951f022f337ada5411e0a.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/tcf.json","_cacheRoot":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn","_resolvedLanguagePackCoreLocation":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/7e7950df89d055b5a378379db9ee14290772148a","_corruptedFile":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/corrupted.info"}'), ('GIT_EDITOR', 'true'), ('all_proxy', 'socks://127.0.0.1:7890/'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'x11'), ('ALLUSERSPROFILE', '/opt/MVS/MVFG'), ('CLAUDE_AGENT_SDK_VERSION', '0.3.199'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/lib/x86_64-linux-gnu:/opt/MVS/lib/64:/opt/MVS/lib/32:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:'), ('CLAUDE_CODE_MAX_OUTPUT_TOKENS', '6000'), ('HOME', '/home/jiaxintang'), ('CHROME_DESKTOP', 'code.desktop'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-2b933d78-1.12-main.sock'), ('ANTHROPIC_DEFAULT_SONNET_MODEL', 'deepseek-v4-pro[1M]'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('CLAUDE_CODE_CHILD_SESSION', '1'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1596'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=774629a2289e0600b4d6a0256a473e50'), ('COLORTERM', 'truecolor'), ('NVM_DIR', '/home/jiaxintang/.nvm'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('IM_CONFIG_PHASE', '1'), ('https_proxy', 'http://127.0.0.1:7890/'), ('ANTHROPIC_DEFAULT_OPUS_MODEL_NAME', 'deepseek-v4-pro'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'jiaxintang'), ('ALL_PROXY', 'socks://127.0.0.1:7890/'), ('http_proxy', 'http://127.0.0.1:7890/'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'jiaxintang'), ('ANTHROPIC_BASE_URL', 'https://api.deepseek.com/anthropic'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('MVCAM_SDK_PATH', '/opt/MVS'), ('ANTHROPIC_DEFAULT_OPUS_MODEL', 'deepseek-v4-pro[1M]'), ('MCP_CONNECTION_NONBLOCKING', 'true'), ('PATH', '/home/jiaxintang/.local/bin:/home/jiaxintang/.npm-global/bin:/home/jiaxintang/.local/bin:/home/jiaxintang/.npm-global/bin:/home/jiaxintang/.local/bin:/opt/ros/humble/bin:/home/jiaxintang/.cargo/bin:/home/jiaxintang/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/jiaxintang:@/tmp/.ICE-unix/1596,unix/jiaxintang:/tmp/.ICE-unix/1596'), ('MVCAM_GENICAM_CLPROTOCOL', '/opt/MVS/lib/CLProtocol'), ('COREPACK_ENABLE_AUTO_PIN', '0'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/f5210773_ec7e_4f7a_953f_111e6324aa2e'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('CLAUDE_EFFORT', 'high'), ('DISPLAY', ':0'), ('NoDefaultCurrentDirectoryInExePath', '1'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('ANTHROPIC_DEFAULT_HAIKU_MODEL', 'deepseek-v4-flash'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.94'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('ANTHROPIC_AUTH_TOKEN', 'sk-ee118938c5fb4e6a8b11aa74687af0a3'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu'), ('CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING', 'true'), ('CLAUDE_CODE_SESSION_ID', '811c6123-6016-4fca-a117-03c0e61f61f4'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CLAUDECODE', '1'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_msgs'), ('VSCODE_CLI', '1'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/jiaxintang/.config/Code/CachedData/7e7950df89d055b5a378379db9ee14290772148a'), ('CLUTTER_IM_MODULE', 'fcitx'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=774629a2289e0600b4d6a0256a473e50'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('CLAUDE_CODE_EXECPATH', '/home/jiaxintang/.vscode/extensions/anthropic.claude-code-2.1.199-linux-x64/resources/native-binary/claude'), ('CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC', '1'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7890/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('CLAUDE_CODE_ENABLE_TASKS', '0'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('ELECTRON_NO_ATTACH_CONSOLE', '1'), ('VSCODE_PID', '2453'), ('MVCAM_COMMON_RUNENV', '/opt/MVS/lib'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.099300] (-) TimerEvent: {}
+[0.124040] (lslidar_msgs) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.199402] (-) TimerEvent: {}
+[0.202593] (lslidar_msgs) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.210917] (lslidar_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.278639] (lslidar_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.284470] (lslidar_msgs) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.284743] (lslidar_msgs) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.285163] (lslidar_msgs) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.287729] (lslidar_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.299483] (-) TimerEvent: {}
+[0.359729] (lslidar_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.364606] (lslidar_msgs) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.364844] (lslidar_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.365106] (lslidar_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.370128] (lslidar_msgs) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.399592] (-) TimerEvent: {}
+[0.490655] (lslidar_msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.499704] (-) TimerEvent: {}
+[0.573462] (lslidar_msgs) StdoutLine: {'line': b'-- Found std_msgs: 4.9.1 (/opt/ros/humble/share/std_msgs/cmake)\n'}
+[0.599819] (-) TimerEvent: {}
+[0.610616] (lslidar_msgs) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.616042] (lslidar_msgs) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.625071] (lslidar_msgs) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.637270] (lslidar_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.652859] (lslidar_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.676457] (lslidar_msgs) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[0.699924] (-) TimerEvent: {}
+[0.704462] (lslidar_msgs) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[0.717054] (lslidar_msgs) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[0.800091] (-) TimerEvent: {}
+[0.900320] (-) TimerEvent: {}
+[0.970562] (lslidar_msgs) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[1.000444] (-) TimerEvent: {}
+[1.100674] (-) TimerEvent: {}
+[1.200882] (-) TimerEvent: {}
+[1.244579] (lslidar_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.300982] (-) TimerEvent: {}
+[1.354337] (lslidar_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.372399] (lslidar_msgs) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[1.374310] (lslidar_msgs) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[1.394725] (lslidar_msgs) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[1.394960] (lslidar_msgs) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[1.395074] (lslidar_msgs) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[1.395167] (lslidar_msgs) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[1.401095] (-) TimerEvent: {}
+[1.411439] (lslidar_msgs) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[1.501224] (-) TimerEvent: {}
+[1.503593] (lslidar_msgs) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[1.505408] (lslidar_msgs) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.506490] (lslidar_msgs) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.511896] (lslidar_msgs) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.545087] (lslidar_msgs) StdoutLine: {'line': b'-- Generating done\n'}
+[1.554208] (lslidar_msgs) StdoutLine: {'line': b'-- Build files have been written to: /home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_msgs\n'}
+[1.562351] (lslidar_msgs) CommandEnded: {'returncode': 0}
+[1.563183] (lslidar_msgs) JobProgress: {'identifier': 'lslidar_msgs', 'progress': 'build'}
+[1.563725] (lslidar_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_msgs', '--', '-j16', '-l16'], 'cwd': '/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_msgs', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/jiaxintang/ros2'), ('ANTHROPIC_MODEL', 'deepseek-v4-pro'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('HTTPS_PROXY', 'http://127.0.0.1:7890/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('AI_AGENT', 'claude-code_2-1-199_agent'), ('LANGUAGE', 'zh_CN:zh:en_US:en'), ('ANTHROPIC_DEFAULT_SONNET_MODEL_NAME', 'deepseek-v4-pro'), ('USER', 'jiaxintang'), ('CLAUDE_CODE_ENTRYPOINT', 'claude-vscode'), ('LC_TIME', 'zh_CN.UTF-8'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/tcf.json","messagesFile":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/7e7950df89d055b5a378379db9ee14290772148a/nls.messages.json","corruptMarkerFile":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"de559f8feb2951f022f337ada5411e0a.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/tcf.json","_cacheRoot":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn","_resolvedLanguagePackCoreLocation":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/7e7950df89d055b5a378379db9ee14290772148a","_corruptedFile":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/corrupted.info"}'), ('GIT_EDITOR', 'true'), ('all_proxy', 'socks://127.0.0.1:7890/'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'x11'), ('ALLUSERSPROFILE', '/opt/MVS/MVFG'), ('CLAUDE_AGENT_SDK_VERSION', '0.3.199'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/lib/x86_64-linux-gnu:/opt/MVS/lib/64:/opt/MVS/lib/32:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:'), ('CLAUDE_CODE_MAX_OUTPUT_TOKENS', '6000'), ('HOME', '/home/jiaxintang'), ('CHROME_DESKTOP', 'code.desktop'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-2b933d78-1.12-main.sock'), ('ANTHROPIC_DEFAULT_SONNET_MODEL', 'deepseek-v4-pro[1M]'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('CLAUDE_CODE_CHILD_SESSION', '1'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1596'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=774629a2289e0600b4d6a0256a473e50'), ('COLORTERM', 'truecolor'), ('NVM_DIR', '/home/jiaxintang/.nvm'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('IM_CONFIG_PHASE', '1'), ('https_proxy', 'http://127.0.0.1:7890/'), ('ANTHROPIC_DEFAULT_OPUS_MODEL_NAME', 'deepseek-v4-pro'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'jiaxintang'), ('ALL_PROXY', 'socks://127.0.0.1:7890/'), ('http_proxy', 'http://127.0.0.1:7890/'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'jiaxintang'), ('ANTHROPIC_BASE_URL', 'https://api.deepseek.com/anthropic'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('MVCAM_SDK_PATH', '/opt/MVS'), ('ANTHROPIC_DEFAULT_OPUS_MODEL', 'deepseek-v4-pro[1M]'), ('MCP_CONNECTION_NONBLOCKING', 'true'), ('PATH', '/home/jiaxintang/.local/bin:/home/jiaxintang/.npm-global/bin:/home/jiaxintang/.local/bin:/home/jiaxintang/.npm-global/bin:/home/jiaxintang/.local/bin:/opt/ros/humble/bin:/home/jiaxintang/.cargo/bin:/home/jiaxintang/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/jiaxintang:@/tmp/.ICE-unix/1596,unix/jiaxintang:/tmp/.ICE-unix/1596'), ('MVCAM_GENICAM_CLPROTOCOL', '/opt/MVS/lib/CLProtocol'), ('COREPACK_ENABLE_AUTO_PIN', '0'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/f5210773_ec7e_4f7a_953f_111e6324aa2e'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('CLAUDE_EFFORT', 'high'), ('DISPLAY', ':0'), ('NoDefaultCurrentDirectoryInExePath', '1'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('ANTHROPIC_DEFAULT_HAIKU_MODEL', 'deepseek-v4-flash'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.94'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('ANTHROPIC_AUTH_TOKEN', 'sk-ee118938c5fb4e6a8b11aa74687af0a3'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu'), ('CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING', 'true'), ('CLAUDE_CODE_SESSION_ID', '811c6123-6016-4fca-a117-03c0e61f61f4'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CLAUDECODE', '1'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_msgs'), ('VSCODE_CLI', '1'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/jiaxintang/.config/Code/CachedData/7e7950df89d055b5a378379db9ee14290772148a'), ('CLUTTER_IM_MODULE', 'fcitx'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=774629a2289e0600b4d6a0256a473e50'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('CLAUDE_CODE_EXECPATH', '/home/jiaxintang/.vscode/extensions/anthropic.claude-code-2.1.199-linux-x64/resources/native-binary/claude'), ('CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC', '1'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7890/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('CLAUDE_CODE_ENABLE_TASKS', '0'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('ELECTRON_NO_ATTACH_CONSOLE', '1'), ('VSCODE_PID', '2453'), ('MVCAM_COMMON_RUNENV', '/opt/MVS/lib'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.600335] (lslidar_msgs) StdoutLine: {'line': b'[  1%] Generating C code for ROS interfaces\n'}
+[1.601304] (-) TimerEvent: {}
+[1.608293] (lslidar_msgs) StdoutLine: {'line': b'[  3%] Generating C++ code for ROS interfaces\n'}
+[1.608433] (lslidar_msgs) StdoutLine: {'line': b'[  4%] Generating Rust code for ROS interfaces\n'}
+[1.616515] (lslidar_msgs) StdoutLine: {'line': b'[  4%] Built target ament_cmake_python_copy_lslidar_msgs\n'}
+[1.701431] (-) TimerEvent: {}
+[1.801684] (-) TimerEvent: {}
+[1.822939] (lslidar_msgs) StdoutLine: {'line': b'running egg_info\n'}
+[1.823340] (lslidar_msgs) StdoutLine: {'line': b'creating lslidar_msgs.egg-info\n'}
+[1.823619] (lslidar_msgs) StdoutLine: {'line': b'writing lslidar_msgs.egg-info/PKG-INFO\n'}
+[1.823943] (lslidar_msgs) StdoutLine: {'line': b'writing dependency_links to lslidar_msgs.egg-info/dependency_links.txt\n'}
+[1.824091] (lslidar_msgs) StdoutLine: {'line': b'writing top-level names to lslidar_msgs.egg-info/top_level.txt\n'}
+[1.824185] (lslidar_msgs) StdoutLine: {'line': b"writing manifest file 'lslidar_msgs.egg-info/SOURCES.txt'\n"}
+[1.825166] (lslidar_msgs) StdoutLine: {'line': b"reading manifest file 'lslidar_msgs.egg-info/SOURCES.txt'\n"}
+[1.825536] (lslidar_msgs) StdoutLine: {'line': b"writing manifest file 'lslidar_msgs.egg-info/SOURCES.txt'\n"}
+[1.851906] (lslidar_msgs) StdoutLine: {'line': b'[  4%] Built target ament_cmake_python_build_lslidar_msgs_egg\n'}
+[1.877552] (lslidar_msgs) StdoutLine: {'line': b'[  4%] Built target lslidar_msgs__rs\n'}
+[1.901680] (-) TimerEvent: {}
+[1.988410] (lslidar_msgs) StdoutLine: {'line': b'[  4%] Built target lslidar_msgs__cpp\n'}
+[1.999702] (lslidar_msgs) StdoutLine: {'line': b'[  9%] Generating C++ type support dispatch for ROS interfaces\n'}
+[1.999969] (lslidar_msgs) StdoutLine: {'line': b'[  9%] Generating C++ introspection for ROS interfaces\n'}
+[2.000082] (lslidar_msgs) StdoutLine: {'line': b'[  9%] Generating C++ type support for eProsima Fast-RTPS\n'}
+[2.001823] (-) TimerEvent: {}
+[2.027988] (lslidar_msgs) StdoutLine: {'line': b'[ 15%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_c.dir/rosidl_generator_c/lslidar_msgs/msg/detail/lslidar_packet__functions.c.o\n'}
+[2.028207] (lslidar_msgs) StdoutLine: {'line': b'[ 15%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_c.dir/rosidl_generator_c/lslidar_msgs/msg/detail/lslidar_point__functions.c.o\n'}
+[2.028287] (lslidar_msgs) StdoutLine: {'line': b'[ 15%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_c.dir/rosidl_generator_c/lslidar_msgs/msg/detail/lslidar_sweep__functions.c.o\n'}
+[2.028360] (lslidar_msgs) StdoutLine: {'line': b'[ 17%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_c.dir/rosidl_generator_c/lslidar_msgs/msg/detail/lslidar_difop__functions.c.o\n'}
+[2.028435] (lslidar_msgs) StdoutLine: {'line': b'[ 17%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_c.dir/rosidl_generator_c/lslidar_msgs/msg/detail/lslidar_scan__functions.c.o\n'}
+[2.092211] (lslidar_msgs) StdoutLine: {'line': b'[ 18%] Linking C shared library liblslidar_msgs__rosidl_generator_c.so\n'}
+[2.101906] (-) TimerEvent: {}
+[2.127567] (lslidar_msgs) StdoutLine: {'line': b'[ 18%] Built target lslidar_msgs__rosidl_generator_c\n'}
+[2.136647] (lslidar_msgs) StdoutLine: {'line': b'[ 21%] Generating C type support dispatch for ROS interfaces\n'}
+[2.136867] (lslidar_msgs) StdoutLine: {'line': b'[ 21%] Generating C type support for eProsima Fast-RTPS\n'}
+[2.136972] (lslidar_msgs) StdoutLine: {'line': b'[ 23%] Generating C introspection for ROS interfaces\n'}
+[2.201998] (-) TimerEvent: {}
+[2.302199] (-) TimerEvent: {}
+[2.308365] (lslidar_msgs) StdoutLine: {'line': b'[ 25%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lslidar_msgs/msg/lslidar_packet__type_support.cpp.o\n'}
+[2.308588] (lslidar_msgs) StdoutLine: {'line': b'[ 28%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lslidar_msgs/msg/lslidar_scan__type_support.cpp.o\n'}
+[2.308695] (lslidar_msgs) StdoutLine: {'line': b'[ 28%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lslidar_msgs/msg/lslidar_difop__type_support.cpp.o\n'}
+[2.309501] (lslidar_msgs) StdoutLine: {'line': b'[ 29%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lslidar_msgs/msg/lslidar_point__type_support.cpp.o\n'}
+[2.311426] (lslidar_msgs) StdoutLine: {'line': b'[ 31%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lslidar_msgs/msg/lslidar_sweep__type_support.cpp.o\n'}
+[2.357385] (lslidar_msgs) StdoutLine: {'line': b'[ 34%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lslidar_msgs/msg/detail/lslidar_sweep__type_support.cpp.o\n'}
+[2.357697] (lslidar_msgs) StdoutLine: {'line': b'[ 34%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lslidar_msgs/msg/detail/lslidar_packet__type_support.cpp.o\n'}
+[2.357814] (lslidar_msgs) StdoutLine: {'line': b'[ 37%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lslidar_msgs/msg/detail/lslidar_point__type_support.cpp.o\n'}
+[2.357912] (lslidar_msgs) StdoutLine: {'line': b'[ 37%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lslidar_msgs/msg/detail/lslidar_scan__type_support.cpp.o\n'}
+[2.359326] (lslidar_msgs) StdoutLine: {'line': b'[ 39%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lslidar_msgs/msg/detail/lslidar_difop__type_support.cpp.o\n'}
+[2.405795] (-) TimerEvent: {}
+[2.448583] (lslidar_msgs) StdoutLine: {'line': b'[ 43%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lslidar_msgs/msg/detail/dds_fastrtps/lslidar_packet__type_support.cpp.o\n'}
+[2.448860] (lslidar_msgs) StdoutLine: {'line': b'[ 43%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lslidar_msgs/msg/detail/dds_fastrtps/lslidar_difop__type_support.cpp.o\n'}
+[2.448981] (lslidar_msgs) StdoutLine: {'line': b'[ 43%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lslidar_msgs/msg/detail/dds_fastrtps/lslidar_point__type_support.cpp.o\n'}
+[2.507717] (-) TimerEvent: {}
+[2.607998] (-) TimerEvent: {}
+[2.629976] (lslidar_msgs) StdoutLine: {'line': b'[ 45%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/lslidar_msgs/msg/lslidar_difop__type_support.cpp.o\n'}
+[2.683094] (lslidar_msgs) StdoutLine: {'line': b'[ 46%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/lslidar_msgs/msg/lslidar_packet__type_support.cpp.o\n'}
+[2.684149] (lslidar_msgs) StdoutLine: {'line': b'[ 48%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/lslidar_msgs/msg/lslidar_point__type_support.cpp.o\n'}
+[2.687737] (lslidar_msgs) StdoutLine: {'line': b'[ 50%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lslidar_msgs/msg/detail/dds_fastrtps/lslidar_scan__type_support.cpp.o\n'}
+[2.695743] (lslidar_msgs) StdoutLine: {'line': b'[ 51%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lslidar_msgs/msg/detail/dds_fastrtps/lslidar_sweep__type_support.cpp.o\n'}
+[2.708137] (-) TimerEvent: {}
+[2.714702] (lslidar_msgs) StdoutLine: {'line': b'[ 53%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/lslidar_msgs/msg/lslidar_scan__type_support.cpp.o\n'}
+[2.727970] (lslidar_msgs) StdoutLine: {'line': b'[ 54%] Linking CXX shared library liblslidar_msgs__rosidl_typesupport_cpp.so\n'}
+[2.735974] (lslidar_msgs) StdoutLine: {'line': b'[ 56%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/lslidar_msgs/msg/lslidar_sweep__type_support.cpp.o\n'}
+[2.758770] (lslidar_msgs) StdoutLine: {'line': b'[ 57%] Building C object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lslidar_msgs/msg/detail/lslidar_difop__type_support.c.o\n'}
+[2.760615] (lslidar_msgs) StdoutLine: {'line': b'[ 59%] Building C object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lslidar_msgs/msg/detail/lslidar_packet__type_support.c.o\n'}
+[2.763978] (lslidar_msgs) StdoutLine: {'line': b'[ 60%] Building C object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lslidar_msgs/msg/detail/lslidar_point__type_support.c.o\n'}
+[2.774656] (lslidar_msgs) StdoutLine: {'line': b'[ 62%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lslidar_msgs/msg/detail/lslidar_difop__type_support_c.cpp.o\n'}
+[2.782147] (lslidar_msgs) StdoutLine: {'line': b'[ 64%] Linking CXX shared library liblslidar_msgs__rosidl_typesupport_c.so\n'}
+[2.797495] (lslidar_msgs) StdoutLine: {'line': b'[ 64%] Built target lslidar_msgs__rosidl_typesupport_cpp\n'}
+[2.808266] (-) TimerEvent: {}
+[2.810754] (lslidar_msgs) StdoutLine: {'line': b'[ 65%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lslidar_msgs/msg/detail/lslidar_packet__type_support_c.cpp.o\n'}
+[2.814937] (lslidar_msgs) StdoutLine: {'line': b'[ 67%] Building C object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lslidar_msgs/msg/detail/lslidar_scan__type_support.c.o\n'}
+[2.816928] (lslidar_msgs) StdoutLine: {'line': b'[ 68%] Building C object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lslidar_msgs/msg/detail/lslidar_sweep__type_support.c.o\n'}
+[2.822836] (lslidar_msgs) StdoutLine: {'line': b'[ 70%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lslidar_msgs/msg/detail/lslidar_point__type_support_c.cpp.o\n'}
+[2.857362] (lslidar_msgs) StdoutLine: {'line': b'[ 70%] Built target lslidar_msgs__rosidl_typesupport_c\n'}
+[2.874411] (lslidar_msgs) StdoutLine: {'line': b'[ 71%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lslidar_msgs/msg/detail/lslidar_scan__type_support_c.cpp.o\n'}
+[2.874690] (lslidar_msgs) StdoutLine: {'line': b'[ 73%] Building CXX object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lslidar_msgs/msg/detail/lslidar_sweep__type_support_c.cpp.o\n'}
+[2.881966] (lslidar_msgs) StdoutLine: {'line': b'[ 75%] Linking C shared library liblslidar_msgs__rosidl_typesupport_introspection_c.so\n'}
+[2.909725] (-) TimerEvent: {}
+[2.921934] (lslidar_msgs) StdoutLine: {'line': b'[ 75%] Built target lslidar_msgs__rosidl_typesupport_introspection_c\n'}
+[3.007852] (lslidar_msgs) StdoutLine: {'line': b'[ 76%] Linking CXX shared library liblslidar_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[3.009819] (-) TimerEvent: {}
+[3.102360] (lslidar_msgs) StdoutLine: {'line': b'[ 76%] Built target lslidar_msgs__rosidl_typesupport_introspection_cpp\n'}
+[3.109949] (-) TimerEvent: {}
+[3.173462] (lslidar_msgs) StdoutLine: {'line': b'[ 78%] Linking CXX shared library liblslidar_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[3.210066] (-) TimerEvent: {}
+[3.211799] (lslidar_msgs) StdoutLine: {'line': b'[ 79%] Linking CXX shared library liblslidar_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[3.250720] (lslidar_msgs) StdoutLine: {'line': b'[ 79%] Built target lslidar_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[3.285348] (lslidar_msgs) StdoutLine: {'line': b'[ 79%] Built target lslidar_msgs__rosidl_typesupport_fastrtps_c\n'}
+[3.302436] (lslidar_msgs) StdoutLine: {'line': b'[ 79%] Built target lslidar_msgs\n'}
+[3.310181] (-) TimerEvent: {}
+[3.320024] (lslidar_msgs) StdoutLine: {'line': b'[ 81%] Generating Python code for ROS interfaces\n'}
+[3.410314] (-) TimerEvent: {}
+[3.510523] (-) TimerEvent: {}
+[3.610726] (-) TimerEvent: {}
+[3.710963] (-) TimerEvent: {}
+[3.811174] (-) TimerEvent: {}
+[3.845892] (lslidar_msgs) StdoutLine: {'line': b'[ 81%] Built target lslidar_msgs__py\n'}
+[3.865785] (lslidar_msgs) StdoutLine: {'line': b'[ 82%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_py.dir/rosidl_generator_py/lslidar_msgs/msg/_lslidar_difop_s.c.o\n'}
+[3.866269] (lslidar_msgs) StdoutLine: {'line': b'[ 87%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_py.dir/rosidl_generator_py/lslidar_msgs/msg/_lslidar_sweep_s.c.o\n'}
+[3.866365] (lslidar_msgs) StdoutLine: {'line': b'[ 87%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_py.dir/rosidl_generator_py/lslidar_msgs/msg/_lslidar_point_s.c.o\n'}
+[3.866431] (lslidar_msgs) StdoutLine: {'line': b'[ 87%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_py.dir/rosidl_generator_py/lslidar_msgs/msg/_lslidar_packet_s.c.o\n'}
+[3.866488] (lslidar_msgs) StdoutLine: {'line': b'[ 89%] Building C object CMakeFiles/lslidar_msgs__rosidl_generator_py.dir/rosidl_generator_py/lslidar_msgs/msg/_lslidar_scan_s.c.o\n'}
+[3.911326] (-) TimerEvent: {}
+[3.961129] (lslidar_msgs) StdoutLine: {'line': b'[ 90%] Linking C shared library rosidl_generator_py/lslidar_msgs/liblslidar_msgs__rosidl_generator_py.so\n'}
+[3.998884] (lslidar_msgs) StdoutLine: {'line': b'[ 90%] Built target lslidar_msgs__rosidl_generator_py\n'}
+[4.011409] (-) TimerEvent: {}
+[4.016305] (lslidar_msgs) StdoutLine: {'line': b'[ 95%] Building C object CMakeFiles/lslidar_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/lslidar_msgs/_lslidar_msgs_s.ep.rosidl_typesupport_introspection_c.c.o\n'}
+[4.016522] (lslidar_msgs) StdoutLine: {'line': b'[ 95%] Building C object CMakeFiles/lslidar_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/lslidar_msgs/_lslidar_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o\n'}
+[4.016619] (lslidar_msgs) StdoutLine: {'line': b'[ 95%] Building C object CMakeFiles/lslidar_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/lslidar_msgs/_lslidar_msgs_s.ep.rosidl_typesupport_c.c.o\n'}
+[4.101372] (lslidar_msgs) StdoutLine: {'line': b'[ 98%] Linking C shared library rosidl_generator_py/lslidar_msgs/lslidar_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[4.101598] (lslidar_msgs) StdoutLine: {'line': b'[ 98%] Linking C shared library rosidl_generator_py/lslidar_msgs/lslidar_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[4.101878] (lslidar_msgs) StdoutLine: {'line': b'[100%] Linking C shared library rosidl_generator_py/lslidar_msgs/lslidar_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[4.111499] (-) TimerEvent: {}
+[4.136151] (lslidar_msgs) StdoutLine: {'line': b'[100%] Built target lslidar_msgs__rosidl_typesupport_c__pyext\n'}
+[4.136363] (lslidar_msgs) StdoutLine: {'line': b'[100%] Built target lslidar_msgs__rosidl_typesupport_introspection_c__pyext\n'}
+[4.136531] (lslidar_msgs) StdoutLine: {'line': b'[100%] Built target lslidar_msgs__rosidl_typesupport_fastrtps_c__pyext\n'}
+[4.148378] (lslidar_msgs) CommandEnded: {'returncode': 0}
+[4.149126] (lslidar_msgs) JobProgress: {'identifier': 'lslidar_msgs', 'progress': 'install'}
+[4.158046] (lslidar_msgs) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_msgs'], 'cwd': '/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_msgs', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/jiaxintang/ros2'), ('ANTHROPIC_MODEL', 'deepseek-v4-pro'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('HTTPS_PROXY', 'http://127.0.0.1:7890/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('AI_AGENT', 'claude-code_2-1-199_agent'), ('LANGUAGE', 'zh_CN:zh:en_US:en'), ('ANTHROPIC_DEFAULT_SONNET_MODEL_NAME', 'deepseek-v4-pro'), ('USER', 'jiaxintang'), ('CLAUDE_CODE_ENTRYPOINT', 'claude-vscode'), ('LC_TIME', 'zh_CN.UTF-8'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/tcf.json","messagesFile":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/7e7950df89d055b5a378379db9ee14290772148a/nls.messages.json","corruptMarkerFile":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"de559f8feb2951f022f337ada5411e0a.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/tcf.json","_cacheRoot":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn","_resolvedLanguagePackCoreLocation":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/7e7950df89d055b5a378379db9ee14290772148a","_corruptedFile":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/corrupted.info"}'), ('GIT_EDITOR', 'true'), ('all_proxy', 'socks://127.0.0.1:7890/'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'x11'), ('ALLUSERSPROFILE', '/opt/MVS/MVFG'), ('CLAUDE_AGENT_SDK_VERSION', '0.3.199'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/lib/x86_64-linux-gnu:/opt/MVS/lib/64:/opt/MVS/lib/32:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:'), ('CLAUDE_CODE_MAX_OUTPUT_TOKENS', '6000'), ('HOME', '/home/jiaxintang'), ('CHROME_DESKTOP', 'code.desktop'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-2b933d78-1.12-main.sock'), ('ANTHROPIC_DEFAULT_SONNET_MODEL', 'deepseek-v4-pro[1M]'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('CLAUDE_CODE_CHILD_SESSION', '1'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1596'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=774629a2289e0600b4d6a0256a473e50'), ('COLORTERM', 'truecolor'), ('NVM_DIR', '/home/jiaxintang/.nvm'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('IM_CONFIG_PHASE', '1'), ('https_proxy', 'http://127.0.0.1:7890/'), ('ANTHROPIC_DEFAULT_OPUS_MODEL_NAME', 'deepseek-v4-pro'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'jiaxintang'), ('ALL_PROXY', 'socks://127.0.0.1:7890/'), ('http_proxy', 'http://127.0.0.1:7890/'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'jiaxintang'), ('ANTHROPIC_BASE_URL', 'https://api.deepseek.com/anthropic'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('MVCAM_SDK_PATH', '/opt/MVS'), ('ANTHROPIC_DEFAULT_OPUS_MODEL', 'deepseek-v4-pro[1M]'), ('MCP_CONNECTION_NONBLOCKING', 'true'), ('PATH', '/home/jiaxintang/.local/bin:/home/jiaxintang/.npm-global/bin:/home/jiaxintang/.local/bin:/home/jiaxintang/.npm-global/bin:/home/jiaxintang/.local/bin:/opt/ros/humble/bin:/home/jiaxintang/.cargo/bin:/home/jiaxintang/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/jiaxintang:@/tmp/.ICE-unix/1596,unix/jiaxintang:/tmp/.ICE-unix/1596'), ('MVCAM_GENICAM_CLPROTOCOL', '/opt/MVS/lib/CLProtocol'), ('COREPACK_ENABLE_AUTO_PIN', '0'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/f5210773_ec7e_4f7a_953f_111e6324aa2e'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('CLAUDE_EFFORT', 'high'), ('DISPLAY', ':0'), ('NoDefaultCurrentDirectoryInExePath', '1'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('ANTHROPIC_DEFAULT_HAIKU_MODEL', 'deepseek-v4-flash'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.94'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('ANTHROPIC_AUTH_TOKEN', 'sk-ee118938c5fb4e6a8b11aa74687af0a3'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu'), ('CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING', 'true'), ('CLAUDE_CODE_SESSION_ID', '811c6123-6016-4fca-a117-03c0e61f61f4'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CLAUDECODE', '1'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_msgs'), ('VSCODE_CLI', '1'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/jiaxintang/.config/Code/CachedData/7e7950df89d055b5a378379db9ee14290772148a'), ('CLUTTER_IM_MODULE', 'fcitx'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=774629a2289e0600b4d6a0256a473e50'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('CLAUDE_CODE_EXECPATH', '/home/jiaxintang/.vscode/extensions/anthropic.claude-code-2.1.199-linux-x64/resources/native-binary/claude'), ('CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC', '1'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7890/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('CLAUDE_CODE_ENABLE_TASKS', '0'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('ELECTRON_NO_ATTACH_CONSOLE', '1'), ('VSCODE_PID', '2453'), ('MVCAM_COMMON_RUNENV', '/opt/MVS/lib'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[4.165620] (lslidar_msgs) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[4.165844] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/ament_index/resource_index/rosidl_interfaces/lslidar_msgs\n'}
+[4.165996] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs\n'}
+[4.166157] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg\n'}
+[4.166293] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/lslidar_scan.h\n'}
+[4.166386] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/lslidar_sweep.h\n'}
+[4.166605] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/rosidl_generator_c__visibility_control.h\n'}
+[4.166848] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail\n'}
+[4.167066] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_scan__functions.c\n'}
+[4.167189] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_scan__type_support.h\n'}
+[4.167379] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_scan__functions.h\n'}
+[4.167463] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__struct.h\n'}
+[4.167566] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__functions.h\n'}
+[4.167686] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_scan__struct.h\n'}
+[4.167757] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_difop__struct.h\n'}
+[4.167867] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__functions.c\n'}
+[4.167969] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__type_support.h\n'}
+[4.168039] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_difop__functions.c\n'}
+[4.168145] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_sweep__functions.h\n'}
+[4.168212] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_point__functions.c\n'}
+[4.168315] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_sweep__functions.c\n'}
+[4.168423] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_difop__functions.h\n'}
+[4.168563] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_sweep__struct.h\n'}
+[4.168702] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_point__type_support.h\n'}
+[4.168838] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_point__functions.h\n'}
+[4.168972] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_point__struct.h\n'}
+[4.169105] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_sweep__type_support.h\n'}
+[4.169239] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_difop__type_support.h\n'}
+[4.169378] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/lslidar_point.h\n'}
+[4.169510] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/lslidar_packet.h\n'}
+[4.169642] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/lslidar_difop.h\n'}
+[4.169891] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/environment/library_path.sh\n'}
+[4.170044] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/environment/library_path.dsv\n'}
+[4.170247] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_generator_c.so\n'}
+[4.170653] (lslidar_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_generator_c.so" to ""\n'}
+[4.170885] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs\n'}
+[4.171029] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg\n'}
+[4.171114] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail\n'}
+[4.171231] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_scan__rosidl_typesupport_fastrtps_c.h\n'}
+[4.171317] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_sweep__rosidl_typesupport_fastrtps_c.h\n'}
+[4.171428] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_difop__rosidl_typesupport_fastrtps_c.h\n'}
+[4.171542] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_point__rosidl_typesupport_fastrtps_c.h\n'}
+[4.171753] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__rosidl_typesupport_fastrtps_c.h\n'}
+[4.171950] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[4.172178] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[4.172517] (lslidar_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[4.172593] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs\n'}
+[4.172696] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg\n'}
+[4.172796] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/lslidar_packet.hpp\n'}
+[4.172838] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/lslidar_point.hpp\n'}
+[4.172925] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail\n'}
+[4.172966] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_scan__struct.hpp\n'}
+[4.173048] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_difop__struct.hpp\n'}
+[4.173129] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__type_support.hpp\n'}
+[4.173208] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__traits.hpp\n'}
+[4.173297] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_point__type_support.hpp\n'}
+[4.173397] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_difop__type_support.hpp\n'}
+[4.173499] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__builder.hpp\n'}
+[4.173600] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_difop__builder.hpp\n'}
+[4.173717] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_difop__traits.hpp\n'}
+[4.173815] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_scan__builder.hpp\n'}
+[4.173916] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_point__builder.hpp\n'}
+[4.174017] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_point__struct.hpp\n'}
+[4.174120] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_point__traits.hpp\n'}
+[4.174227] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_sweep__type_support.hpp\n'}
+[4.174329] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__struct.hpp\n'}
+[4.174441] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_sweep__builder.hpp\n'}
+[4.174543] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_scan__type_support.hpp\n'}
+[4.174654] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_sweep__struct.hpp\n'}
+[4.174760] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_sweep__traits.hpp\n'}
+[4.174863] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_scan__traits.hpp\n'}
+[4.174966] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/lslidar_sweep.hpp\n'}
+[4.175064] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[4.175175] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/lslidar_scan.hpp\n'}
+[4.175271] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/lslidar_difop.hpp\n'}
+[4.175387] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs\n'}
+[4.175491] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg\n'}
+[4.175529] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[4.175613] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail\n'}
+[4.175711] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/dds_fastrtps\n'}
+[4.175791] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[4.175831] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_point__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[4.175911] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_sweep__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[4.175990] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_scan__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[4.176091] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_difop__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[4.176227] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[4.176652] (lslidar_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[4.176767] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs\n'}
+[4.176846] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg\n'}
+[4.176887] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[4.176925] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail\n'}
+[4.177008] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_sweep__type_support.c\n'}
+[4.177047] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__type_support.c\n'}
+[4.177125] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_sweep__rosidl_typesupport_introspection_c.h\n'}
+[4.177205] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__rosidl_typesupport_introspection_c.h\n'}
+[4.177286] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_difop__rosidl_typesupport_introspection_c.h\n'}
+[4.177391] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_point__type_support.c\n'}
+[4.177500] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_difop__type_support.c\n'}
+[4.177612] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_scan__rosidl_typesupport_introspection_c.h\n'}
+[4.177731] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_point__rosidl_typesupport_introspection_c.h\n'}
+[4.177831] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_scan__type_support.c\n'}
+[4.177986] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_typesupport_introspection_c.so\n'}
+[4.178311] (lslidar_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_typesupport_introspection_c.so" to ""\n'}
+[4.178405] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_typesupport_c.so\n'}
+[4.178688] (lslidar_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_typesupport_c.so" to ""\n'}
+[4.178798] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs\n'}
+[4.178837] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg\n'}
+[4.178912] (lslidar_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail\n'}
+[4.178948] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_sweep__type_support.cpp\n'}
+[4.178985] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_scan__rosidl_typesupport_introspection_cpp.hpp\n'}
+[4.179088] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_difop__type_support.cpp\n'}
+[4.179129] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_difop__rosidl_typesupport_introspection_cpp.hpp\n'}
+[4.179201] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__type_support.cpp\n'}
+[4.179303] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_point__rosidl_typesupport_introspection_cpp.hpp\n'}
+[4.179408] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_packet__rosidl_typesupport_introspection_cpp.hpp\n'}
+[4.179513] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_scan__type_support.cpp\n'}
+[4.179624] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_sweep__rosidl_typesupport_introspection_cpp.hpp\n'}
+[4.179748] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/include/lslidar_msgs/lslidar_msgs/msg/detail/lslidar_point__type_support.cpp\n'}
+[4.179901] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[4.180310] (lslidar_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[4.180396] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_typesupport_cpp.so\n'}
+[4.180666] (lslidar_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_typesupport_cpp.so" to ""\n'}
+[4.180765] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/environment/pythonpath.sh\n'}
+[4.181021] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/environment/pythonpath.dsv\n'}
+[4.181257] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs-1.2.0-py3.10.egg-info\n'}
+[4.181567] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs-1.2.0-py3.10.egg-info/PKG-INFO\n'}
+[4.181786] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs-1.2.0-py3.10.egg-info/SOURCES.txt\n'}
+[4.181939] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs-1.2.0-py3.10.egg-info/dependency_links.txt\n'}
+[4.182080] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs-1.2.0-py3.10.egg-info/top_level.txt\n'}
+[4.182246] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs\n'}
+[4.182374] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/_lslidar_msgs_s.ep.rosidl_typesupport_c.c\n'}
+[4.182466] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/_lslidar_msgs_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[4.182616] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/__init__.py\n'}
+[4.182755] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/lslidar_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[4.182877] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/_lslidar_msgs_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[4.182933] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/liblslidar_msgs__rosidl_generator_py.so\n'}
+[4.183016] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/lslidar_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[4.183110] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/lslidar_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[4.183233] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg\n'}
+[4.183328] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg/__init__.py\n'}
+[4.183435] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg/_lslidar_sweep.py\n'}
+[4.183545] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg/_lslidar_scan_s.c\n'}
+[4.183837] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg/_lslidar_packet.py\n'}
+[4.183972] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg/_lslidar_sweep_s.c\n'}
+[4.184012] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg/_lslidar_difop_s.c\n'}
+[4.184164] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg/_lslidar_scan.py\n'}
+[4.184258] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg/_lslidar_point_s.c\n'}
+[4.184295] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg/_lslidar_packet_s.c\n'}
+[4.184384] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg/_lslidar_difop.py\n'}
+[4.184480] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg/_lslidar_point.py\n'}
+[4.211606] (-) TimerEvent: {}
+[4.212968] (lslidar_msgs) StdoutLine: {'line': b"Listing '/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs'...\n"}
+[4.213152] (lslidar_msgs) StdoutLine: {'line': b"Compiling '/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/__init__.py'...\n"}
+[4.213265] (lslidar_msgs) StdoutLine: {'line': b"Listing '/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg'...\n"}
+[4.213351] (lslidar_msgs) StdoutLine: {'line': b"Compiling '/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg/__init__.py'...\n"}
+[4.213434] (lslidar_msgs) StdoutLine: {'line': b"Compiling '/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg/_lslidar_difop.py'...\n"}
+[4.213513] (lslidar_msgs) StdoutLine: {'line': b"Compiling '/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg/_lslidar_packet.py'...\n"}
+[4.213592] (lslidar_msgs) StdoutLine: {'line': b"Compiling '/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg/_lslidar_point.py'...\n"}
+[4.213682] (lslidar_msgs) StdoutLine: {'line': b"Compiling '/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg/_lslidar_scan.py'...\n"}
+[4.213779] (lslidar_msgs) StdoutLine: {'line': b"Compiling '/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/msg/_lslidar_sweep.py'...\n"}
+[4.216708] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/lslidar_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[4.217155] (lslidar_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/lslidar_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[4.217447] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/lslidar_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[4.217763] (lslidar_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/lslidar_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[4.217817] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/lslidar_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[4.218029] (lslidar_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages/lslidar_msgs/lslidar_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[4.218112] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_generator_py.so\n'}
+[4.218404] (lslidar_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/lib/liblslidar_msgs__rosidl_generator_py.so" to ""\n'}
+[4.218516] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/ament_index/resource_index/rust_packages/lslidar_msgs\n'}
+[4.218625] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/rust\n'}
+[4.218723] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/rust/Cargo.toml\n'}
+[4.218825] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/rust/build.rs\n'}
+[4.218902] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/rust/src\n'}
+[4.218979] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/rust/src/msg.rs\n'}
+[4.219053] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/rust/src/lib.rs\n'}
+[4.219142] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/rust/src/msg\n'}
+[4.219211] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/rust/src/msg/rmw.rs\n'}
+[4.219376] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/msg/LslidarDifop.idl\n'}
+[4.219499] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/msg/LslidarPacket.idl\n'}
+[4.219616] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/msg/LslidarPoint.idl\n'}
+[4.219747] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/msg/LslidarScan.idl\n'}
+[4.219861] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/msg/LslidarSweep.idl\n'}
+[4.219976] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/msg/LslidarDifop.msg\n'}
+[4.220090] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/msg/LslidarPacket.msg\n'}
+[4.220209] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/msg/LslidarPoint.msg\n'}
+[4.220325] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/msg/LslidarScan.msg\n'}
+[4.220441] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/msg/LslidarSweep.msg\n'}
+[4.220599] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/ament_index/resource_index/package_run_dependencies/lslidar_msgs\n'}
+[4.220769] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/ament_index/resource_index/parent_prefix_path/lslidar_msgs\n'}
+[4.220889] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/environment/ament_prefix_path.sh\n'}
+[4.221002] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/environment/ament_prefix_path.dsv\n'}
+[4.221122] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/environment/path.sh\n'}
+[4.221232] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/environment/path.dsv\n'}
+[4.221354] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/local_setup.bash\n'}
+[4.221471] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/local_setup.sh\n'}
+[4.221593] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/local_setup.zsh\n'}
+[4.221730] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/local_setup.dsv\n'}
+[4.221849] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/package.dsv\n'}
+[4.222015] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/ament_index/resource_index/packages/lslidar_msgs\n'}
+[4.222191] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/cmake/export_lslidar_msgs__rosidl_generator_cExport.cmake\n'}
+[4.222325] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/cmake/export_lslidar_msgs__rosidl_generator_cExport-noconfig.cmake\n'}
+[4.222457] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/cmake/export_lslidar_msgs__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[4.222603] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/cmake/export_lslidar_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[4.222756] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/cmake/export_lslidar_msgs__rosidl_generator_cppExport.cmake\n'}
+[4.222889] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/cmake/export_lslidar_msgs__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[4.223015] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/cmake/export_lslidar_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[4.223149] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/cmake/lslidar_msgs__rosidl_typesupport_introspection_cExport.cmake\n'}
+[4.223270] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/cmake/lslidar_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[4.223399] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/cmake/lslidar_msgs__rosidl_typesupport_cExport.cmake\n'}
+[4.223526] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/cmake/lslidar_msgs__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[4.223662] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/cmake/lslidar_msgs__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[4.223805] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/cmake/lslidar_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[4.223946] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/cmake/lslidar_msgs__rosidl_typesupport_cppExport.cmake\n'}
+[4.224077] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/cmake/lslidar_msgs__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[4.224220] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/cmake/export_lslidar_msgs__rosidl_generator_pyExport.cmake\n'}
+[4.224361] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/cmake/export_lslidar_msgs__rosidl_generator_pyExport-noconfig.cmake\n'}
+[4.224487] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/cmake/rosidl_cmake-extras.cmake\n'}
+[4.224611] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[4.224751] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[4.224866] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[4.224991] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[4.225107] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[4.225225] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[4.225347] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/cmake/lslidar_msgsConfig.cmake\n'}
+[4.225447] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/cmake/lslidar_msgsConfig-version.cmake\n'}
+[4.225568] (lslidar_msgs) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/package.xml\n'}
+[4.227439] (lslidar_msgs) CommandEnded: {'returncode': 0}
+[4.242813] (lslidar_msgs) JobEnded: {'identifier': 'lslidar_msgs', 'rc': 0}
+[4.243677] (lslidar_driver) JobStarted: {'identifier': 'lslidar_driver'}
+[4.250384] (lslidar_driver) JobProgress: {'identifier': 'lslidar_driver', 'progress': 'cmake'}
+[4.250925] (lslidar_driver) Command: {'cmd': ['/usr/bin/cmake', '/home/jiaxintang/ros2/wheeltec_ros2/src/lslidar_driver', '-DCMAKE_INSTALL_PREFIX=/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver'], 'cwd': '/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/jiaxintang/ros2'), ('ANTHROPIC_MODEL', 'deepseek-v4-pro'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('HTTPS_PROXY', 'http://127.0.0.1:7890/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('AI_AGENT', 'claude-code_2-1-199_agent'), ('LANGUAGE', 'zh_CN:zh:en_US:en'), ('ANTHROPIC_DEFAULT_SONNET_MODEL_NAME', 'deepseek-v4-pro'), ('USER', 'jiaxintang'), ('CLAUDE_CODE_ENTRYPOINT', 'claude-vscode'), ('LC_TIME', 'zh_CN.UTF-8'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/tcf.json","messagesFile":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/7e7950df89d055b5a378379db9ee14290772148a/nls.messages.json","corruptMarkerFile":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"de559f8feb2951f022f337ada5411e0a.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/tcf.json","_cacheRoot":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn","_resolvedLanguagePackCoreLocation":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/7e7950df89d055b5a378379db9ee14290772148a","_corruptedFile":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/corrupted.info"}'), ('GIT_EDITOR', 'true'), ('all_proxy', 'socks://127.0.0.1:7890/'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'x11'), ('ALLUSERSPROFILE', '/opt/MVS/MVFG'), ('CLAUDE_AGENT_SDK_VERSION', '0.3.199'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/lib:/lib/x86_64-linux-gnu:/opt/MVS/lib/64:/opt/MVS/lib/32:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32'), ('CLAUDE_CODE_MAX_OUTPUT_TOKENS', '6000'), ('HOME', '/home/jiaxintang'), ('CHROME_DESKTOP', 'code.desktop'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-2b933d78-1.12-main.sock'), ('ANTHROPIC_DEFAULT_SONNET_MODEL', 'deepseek-v4-pro[1M]'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('CLAUDE_CODE_CHILD_SESSION', '1'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1596'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=774629a2289e0600b4d6a0256a473e50'), ('COLORTERM', 'truecolor'), ('NVM_DIR', '/home/jiaxintang/.nvm'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('IM_CONFIG_PHASE', '1'), ('https_proxy', 'http://127.0.0.1:7890/'), ('ANTHROPIC_DEFAULT_OPUS_MODEL_NAME', 'deepseek-v4-pro'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'jiaxintang'), ('ALL_PROXY', 'socks://127.0.0.1:7890/'), ('http_proxy', 'http://127.0.0.1:7890/'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'jiaxintang'), ('ANTHROPIC_BASE_URL', 'https://api.deepseek.com/anthropic'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('MVCAM_SDK_PATH', '/opt/MVS'), ('ANTHROPIC_DEFAULT_OPUS_MODEL', 'deepseek-v4-pro[1M]'), ('MCP_CONNECTION_NONBLOCKING', 'true'), ('PATH', '/home/jiaxintang/.local/bin:/home/jiaxintang/.npm-global/bin:/home/jiaxintang/.local/bin:/home/jiaxintang/.npm-global/bin:/home/jiaxintang/.local/bin:/opt/ros/humble/bin:/home/jiaxintang/.cargo/bin:/home/jiaxintang/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/jiaxintang:@/tmp/.ICE-unix/1596,unix/jiaxintang:/tmp/.ICE-unix/1596'), ('MVCAM_GENICAM_CLPROTOCOL', '/opt/MVS/lib/CLProtocol'), ('COREPACK_ENABLE_AUTO_PIN', '0'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/f5210773_ec7e_4f7a_953f_111e6324aa2e'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('CLAUDE_EFFORT', 'high'), ('DISPLAY', ':0'), ('NoDefaultCurrentDirectoryInExePath', '1'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('ANTHROPIC_DEFAULT_HAIKU_MODEL', 'deepseek-v4-flash'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.94'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('ANTHROPIC_AUTH_TOKEN', 'sk-ee118938c5fb4e6a8b11aa74687af0a3'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu'), ('CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING', 'true'), ('CLAUDE_CODE_SESSION_ID', '811c6123-6016-4fca-a117-03c0e61f61f4'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CLAUDECODE', '1'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_driver'), ('VSCODE_CLI', '1'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/jiaxintang/.config/Code/CachedData/7e7950df89d055b5a378379db9ee14290772148a'), ('CLUTTER_IM_MODULE', 'fcitx'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=774629a2289e0600b4d6a0256a473e50'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('CLAUDE_CODE_EXECPATH', '/home/jiaxintang/.vscode/extensions/anthropic.claude-code-2.1.199-linux-x64/resources/native-binary/claude'), ('CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC', '1'), ('PYTHONPATH', '/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7890/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('CLAUDE_CODE_ENABLE_TASKS', '0'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('ELECTRON_NO_ATTACH_CONSOLE', '1'), ('VSCODE_PID', '2453'), ('MVCAM_COMMON_RUNENV', '/opt/MVS/lib'), ('CMAKE_PREFIX_PATH', '/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs:/opt/ros/humble')]), 'shell': False}
+[4.298968] (lslidar_driver) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[4.311714] (-) TimerEvent: {}
+[4.346570] (lslidar_driver) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[4.353043] (lslidar_driver) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[4.411802] (-) TimerEvent: {}
+[4.418440] (lslidar_driver) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[4.423991] (lslidar_driver) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[4.424214] (lslidar_driver) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[4.424518] (lslidar_driver) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[4.426625] (lslidar_driver) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[4.495255] (lslidar_driver) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[4.500368] (lslidar_driver) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[4.500612] (lslidar_driver) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[4.500940] (lslidar_driver) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[4.511875] (-) TimerEvent: {}
+[4.612047] (-) TimerEvent: {}
+[4.649019] (lslidar_driver) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: thread \n'}
+[4.652495] (lslidar_driver) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[4.712143] (-) TimerEvent: {}
+[4.772935] (lslidar_driver) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[4.812250] (-) TimerEvent: {}
+[4.901020] (lslidar_driver) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[4.905761] (lslidar_driver) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[4.912361] (-) TimerEvent: {}
+[4.913705] (lslidar_driver) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[4.923493] (lslidar_driver) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[4.936561] (lslidar_driver) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[4.997956] (lslidar_driver) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[5.002446] (lslidar_driver) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[5.012480] (-) TimerEvent: {}
+[5.103618] (lslidar_driver) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[5.112602] (-) TimerEvent: {}
+[5.131514] (lslidar_driver) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[5.173231] (lslidar_driver) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[5.183199] (lslidar_driver) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[5.212728] (-) TimerEvent: {}
+[5.241261] (lslidar_driver) StdoutLine: {'line': b"-- Checking for module 'eigen3'\n"}
+[5.254145] (lslidar_driver) StdoutLine: {'line': b'--   Found eigen3, version 3.4.0\n'}
+[5.291834] (lslidar_driver) StdoutLine: {'line': b'-- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") \n'}
+[5.292056] (lslidar_driver) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[5.311424] (lslidar_driver) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.65.0") found components: system filesystem date_time iostreams serialization \n'}
+[5.312830] (-) TimerEvent: {}
+[5.327953] (lslidar_driver) StdoutLine: {'line': b"-- Checking for module 'flann'\n"}
+[5.341791] (lslidar_driver) StdoutLine: {'line': b'--   Found flann, version 1.9.1\n'}
+[5.380552] (lslidar_driver) StdoutLine: {'line': b'-- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  \n'}
+[5.380793] (lslidar_driver) StdoutLine: {'line': b'-- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)\n'}
+[5.408767] (lslidar_driver) StdoutLine: {'line': b'-- Found GLEW: /usr/lib/x86_64-linux-gnu/libGLEW.so  \n'}
+[5.412960] (-) TimerEvent: {}
+[5.413780] (lslidar_driver) StdoutLine: {'line': b'-- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so  found components: OpenGL GLX \n'}
+[5.513074] (-) TimerEvent: {}
+[5.549525] (lslidar_driver) StdoutLine: {'line': b'-- Found MPI_C: /usr/lib/x86_64-linux-gnu/libmpi.so (found version "3.1") \n'}
+[5.549874] (lslidar_driver) StdoutLine: {'line': b'-- Found MPI: TRUE (found version "3.1") found components: C \n'}
+[5.551790] (lslidar_driver) StdoutLine: {'line': b'-- Found JsonCpp: /usr/lib/x86_64-linux-gnu/libjsoncpp.so (found suitable version "1.9.5", minimum required is "0.7.0") \n'}
+[5.559296] (lslidar_driver) StdoutLine: {'line': b'-- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.2.11") \n'}
+[5.573007] (lslidar_driver) StdoutLine: {'line': b'-- Found PNG: /usr/lib/x86_64-linux-gnu/libpng.so (found version "1.6.37") \n'}
+[5.588922] (lslidar_driver) StdoutLine: {'line': b'-- Found Eigen3: /usr/include/eigen3 (found version "3.4.0") \n'}
+[5.613213] (-) TimerEvent: {}
+[5.678017] (lslidar_driver) StdoutLine: {'line': b'-- Found X11: /usr/include   \n'}
+[5.678379] (lslidar_driver) StdoutLine: {'line': b'-- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so\n'}
+[5.713316] (-) TimerEvent: {}
+[5.750733] (lslidar_driver) StdoutLine: {'line': b'-- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so - found\n'}
+[5.750979] (lslidar_driver) StdoutLine: {'line': b'-- Looking for gethostbyname\n'}
+[5.813436] (-) TimerEvent: {}
+[5.818469] (lslidar_driver) StdoutLine: {'line': b'-- Looking for gethostbyname - found\n'}
+[5.818639] (lslidar_driver) StdoutLine: {'line': b'-- Looking for connect\n'}
+[5.885904] (lslidar_driver) StdoutLine: {'line': b'-- Looking for connect - found\n'}
+[5.886081] (lslidar_driver) StdoutLine: {'line': b'-- Looking for remove\n'}
+[5.913539] (-) TimerEvent: {}
+[5.951891] (lslidar_driver) StdoutLine: {'line': b'-- Looking for remove - found\n'}
+[5.952127] (lslidar_driver) StdoutLine: {'line': b'-- Looking for shmat\n'}
+[6.013668] (-) TimerEvent: {}
+[6.026783] (lslidar_driver) StdoutLine: {'line': b'-- Looking for shmat - found\n'}
+[6.026959] (lslidar_driver) StdoutLine: {'line': b'-- Looking for IceConnectionNumber in ICE\n'}
+[6.094229] (lslidar_driver) StdoutLine: {'line': b'-- Looking for IceConnectionNumber in ICE - found\n'}
+[6.113772] (-) TimerEvent: {}
+[6.176592] (lslidar_driver) StdoutLine: {'line': b'-- Found EXPAT: /usr/lib/x86_64-linux-gnu/libexpat.so (found version "2.4.7") \n'}
+[6.178105] (lslidar_driver) StdoutLine: {'line': b'-- Found double-conversion: /usr/lib/x86_64-linux-gnu/libdouble-conversion.so  \n'}
+[6.180422] (lslidar_driver) StdoutLine: {'line': b'-- Found LZ4: /usr/lib/x86_64-linux-gnu/liblz4.so (found version "1.9.3") \n'}
+[6.181869] (lslidar_driver) StdoutLine: {'line': b'-- Found LZMA: /usr/lib/x86_64-linux-gnu/liblzma.so (found version "5.2.5") \n'}
+[6.193801] (lslidar_driver) StdoutLine: {'line': b'-- Found JPEG: /usr/lib/x86_64-linux-gnu/libjpeg.so (found version "80") \n'}
+[6.199110] (lslidar_driver) StdoutLine: {'line': b'-- Found TIFF: /usr/lib/x86_64-linux-gnu/libtiff.so (found version "4.3.0")  \n'}
+[6.202334] (lslidar_driver) StdoutLine: {'line': b'-- Found Freetype: /usr/lib/x86_64-linux-gnu/libfreetype.so (found version "2.11.1") \n'}
+[6.207533] (lslidar_driver) StdoutLine: {'line': b'-- Found utf8cpp: /usr/include/utf8cpp  \n'}
+[6.213852] (-) TimerEvent: {}
+[6.295101] (lslidar_driver) StdoutLine: {'line': b"-- Checking for module 'libusb-1.0'\n"}
+[6.310423] (lslidar_driver) StdoutLine: {'line': b'--   Found libusb-1.0, version 1.0.25\n'}
+[6.313968] (-) TimerEvent: {}
+[6.350425] (lslidar_driver) StdoutLine: {'line': b'-- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  \n'}
+[6.351227] (lslidar_driver) StdoutLine: {'line': b'-- Found OpenNI: /usr/lib/libOpenNI.so;libusb::libusb (found version "1.5.4.0") \n'}
+[6.351388] (lslidar_driver) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[6.412558] (lslidar_driver) StdoutLine: {'line': b'-- Found OpenNI2: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb (found version "2.2.0.33") \n'}
+[6.412989] (lslidar_driver) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[6.413171] (lslidar_driver) StderrLine: {'line': b'** WARNING ** io features related to pcap will be disabled\n'}
+[6.414059] (-) TimerEvent: {}
+[6.514241] (-) TimerEvent: {}
+[6.534277] (lslidar_driver) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[6.540311] (lslidar_driver) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[6.548038] (lslidar_driver) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[6.614369] (-) TimerEvent: {}
+[6.670496] (lslidar_driver) StdoutLine: {'line': b'-- Found Qhull version 8.0.2\n'}
+[6.714501] (-) TimerEvent: {}
+[6.788642] (lslidar_driver) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[6.814649] (-) TimerEvent: {}
+[6.900396] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_COMMON\n'}
+[6.901472] (lslidar_driver) StdoutLine: {'line': b'-- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  \n'}
+[6.901573] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_KDTREE\n'}
+[6.902042] (lslidar_driver) StdoutLine: {'line': b'-- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  \n'}
+[6.902170] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_OCTREE\n'}
+[6.902722] (lslidar_driver) StdoutLine: {'line': b'-- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  \n'}
+[6.902910] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_SEARCH\n'}
+[6.903299] (lslidar_driver) StdoutLine: {'line': b'-- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  \n'}
+[6.903434] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_SAMPLE_CONSENSUS\n'}
+[6.903948] (lslidar_driver) StdoutLine: {'line': b'-- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  \n'}
+[6.904047] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_FILTERS\n'}
+[6.904575] (lslidar_driver) StdoutLine: {'line': b'-- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  \n'}
+[6.904699] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_2D\n'}
+[6.904832] (lslidar_driver) StdoutLine: {'line': b'-- Found PCL_2D: /usr/include/pcl-1.12  \n'}
+[6.904940] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_GEOMETRY\n'}
+[6.905076] (lslidar_driver) StdoutLine: {'line': b'-- Found PCL_GEOMETRY: /usr/include/pcl-1.12  \n'}
+[6.905152] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_IO\n'}
+[6.905716] (lslidar_driver) StdoutLine: {'line': b'-- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  \n'}
+[6.905862] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_FEATURES\n'}
+[6.906400] (lslidar_driver) StdoutLine: {'line': b'-- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  \n'}
+[6.906515] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_ML\n'}
+[6.907035] (lslidar_driver) StdoutLine: {'line': b'-- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  \n'}
+[6.907119] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_SEGMENTATION\n'}
+[6.907663] (lslidar_driver) StdoutLine: {'line': b'-- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  \n'}
+[6.907824] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_VISUALIZATION\n'}
+[6.908333] (lslidar_driver) StdoutLine: {'line': b'-- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  \n'}
+[6.908488] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_SURFACE\n'}
+[6.909028] (lslidar_driver) StdoutLine: {'line': b'-- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  \n'}
+[6.909240] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_REGISTRATION\n'}
+[6.910058] (lslidar_driver) StdoutLine: {'line': b'-- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  \n'}
+[6.910302] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_KEYPOINTS\n'}
+[6.911246] (lslidar_driver) StdoutLine: {'line': b'-- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  \n'}
+[6.911459] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_TRACKING\n'}
+[6.912354] (lslidar_driver) StdoutLine: {'line': b'-- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  \n'}
+[6.912595] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_RECOGNITION\n'}
+[6.913359] (lslidar_driver) StdoutLine: {'line': b'-- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  \n'}
+[6.913574] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_STEREO\n'}
+[6.914307] (lslidar_driver) StdoutLine: {'line': b'-- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  \n'}
+[6.914501] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_APPS\n'}
+[6.914651] (-) TimerEvent: {}
+[6.915079] (lslidar_driver) StdoutLine: {'line': b'-- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  \n'}
+[6.915474] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_IN_HAND_SCANNER\n'}
+[6.915616] (lslidar_driver) StdoutLine: {'line': b'-- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  \n'}
+[6.915710] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_MODELER\n'}
+[6.915828] (lslidar_driver) StdoutLine: {'line': b'-- Found PCL_MODELER: /usr/include/pcl-1.12  \n'}
+[6.915903] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_POINT_CLOUD_EDITOR\n'}
+[6.916163] (lslidar_driver) StdoutLine: {'line': b'-- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  \n'}
+[6.916266] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_OUTOFCORE\n'}
+[6.916932] (lslidar_driver) StdoutLine: {'line': b'-- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  \n'}
+[6.917056] (lslidar_driver) StdoutLine: {'line': b'-- looking for PCL_PEOPLE\n'}
+[6.917597] (lslidar_driver) StdoutLine: {'line': b'-- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  \n'}
+[6.918145] (lslidar_driver) StdoutLine: {'line': b'-- Found PCL: pcl_common;pcl_kdtree;pcl_octree;pcl_search;pcl_sample_consensus;pcl_filters;pcl_io;pcl_features;pcl_ml;pcl_segmentation;pcl_visualization;pcl_surface;pcl_registration;pcl_keypoints;pcl_tracking;pcl_recognition;pcl_stereo;pcl_apps;pcl_outofcore;pcl_people;Boost::system;Boost::filesystem;Boost::date_time;Boost::iostreams;Boost::serialization;/usr/lib/libOpenNI.so;libusb::libusb;/usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb;VTK::ChartsCore;VTK::CommonColor;VTK::CommonComputationalGeometry;VTK::CommonCore;VTK::CommonDataModel;VTK::CommonExecutionModel;VTK::CommonMath;VTK::CommonMisc;VTK::CommonTransforms;VTK::FiltersCore;VTK::FiltersExtraction;VTK::FiltersGeneral;VTK::FiltersGeometry;VTK::FiltersModeling;VTK::FiltersSources;VTK::ImagingCore;VTK::ImagingSources;VTK::InteractionImage;VTK::InteractionStyle;VTK::InteractionWidgets;VTK::IOCore;VTK::IOGeometry;VTK::IOImage;VTK::IOLegacy;VTK::IOPLY;VTK::RenderingAnnotation;VTK::RenderingCore;VTK::RenderingContext2D;VTK::RenderingLOD;VTK::RenderingFreeType;VTK::ViewsCore;VTK::ViewsContext2D;VTK::RenderingOpenGL2;VTK::GUISupportQt;FLANN::FLANN;QHULL::QHULL  \n'}
+[6.922600] (lslidar_driver) StdoutLine: {'line': b'-- Found diagnostic_updater: 4.0.6 (/opt/ros/humble/share/diagnostic_updater/cmake)\n'}
+[6.948694] (lslidar_driver) StdoutLine: {'line': b'-- Found lslidar_msgs: 1.2.0 (/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/share/lslidar_msgs/cmake)\n'}
+[6.961814] (lslidar_driver) StdoutLine: {'line': b'-- Found pluginlib: 5.1.4 (/opt/ros/humble/share/pluginlib/cmake)\n'}
+[6.995397] (lslidar_driver) StdoutLine: {'line': b'-- Found pcl_conversions: 2.4.5 (/opt/ros/humble/share/pcl_conversions/cmake)\n'}
+[7.014788] (-) TimerEvent: {}
+[7.114967] (-) TimerEvent: {}
+[7.128128] (lslidar_driver) StdoutLine: {'line': b'-- Configuring done\n'}
+[7.213552] (lslidar_driver) StdoutLine: {'line': b'-- Generating done\n'}
+[7.215044] (-) TimerEvent: {}
+[7.223554] (lslidar_driver) StdoutLine: {'line': b'-- Build files have been written to: /home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_driver\n'}
+[7.238897] (lslidar_driver) CommandEnded: {'returncode': 0}
+[7.240064] (lslidar_driver) JobProgress: {'identifier': 'lslidar_driver', 'progress': 'build'}
+[7.240936] (lslidar_driver) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_driver', '--', '-j16', '-l16'], 'cwd': '/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/jiaxintang/ros2'), ('ANTHROPIC_MODEL', 'deepseek-v4-pro'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('HTTPS_PROXY', 'http://127.0.0.1:7890/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('AI_AGENT', 'claude-code_2-1-199_agent'), ('LANGUAGE', 'zh_CN:zh:en_US:en'), ('ANTHROPIC_DEFAULT_SONNET_MODEL_NAME', 'deepseek-v4-pro'), ('USER', 'jiaxintang'), ('CLAUDE_CODE_ENTRYPOINT', 'claude-vscode'), ('LC_TIME', 'zh_CN.UTF-8'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/tcf.json","messagesFile":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/7e7950df89d055b5a378379db9ee14290772148a/nls.messages.json","corruptMarkerFile":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"de559f8feb2951f022f337ada5411e0a.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/tcf.json","_cacheRoot":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn","_resolvedLanguagePackCoreLocation":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/7e7950df89d055b5a378379db9ee14290772148a","_corruptedFile":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/corrupted.info"}'), ('GIT_EDITOR', 'true'), ('all_proxy', 'socks://127.0.0.1:7890/'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'x11'), ('ALLUSERSPROFILE', '/opt/MVS/MVFG'), ('CLAUDE_AGENT_SDK_VERSION', '0.3.199'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/lib:/lib/x86_64-linux-gnu:/opt/MVS/lib/64:/opt/MVS/lib/32:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32'), ('CLAUDE_CODE_MAX_OUTPUT_TOKENS', '6000'), ('HOME', '/home/jiaxintang'), ('CHROME_DESKTOP', 'code.desktop'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-2b933d78-1.12-main.sock'), ('ANTHROPIC_DEFAULT_SONNET_MODEL', 'deepseek-v4-pro[1M]'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('CLAUDE_CODE_CHILD_SESSION', '1'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1596'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=774629a2289e0600b4d6a0256a473e50'), ('COLORTERM', 'truecolor'), ('NVM_DIR', '/home/jiaxintang/.nvm'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('IM_CONFIG_PHASE', '1'), ('https_proxy', 'http://127.0.0.1:7890/'), ('ANTHROPIC_DEFAULT_OPUS_MODEL_NAME', 'deepseek-v4-pro'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'jiaxintang'), ('ALL_PROXY', 'socks://127.0.0.1:7890/'), ('http_proxy', 'http://127.0.0.1:7890/'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'jiaxintang'), ('ANTHROPIC_BASE_URL', 'https://api.deepseek.com/anthropic'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('MVCAM_SDK_PATH', '/opt/MVS'), ('ANTHROPIC_DEFAULT_OPUS_MODEL', 'deepseek-v4-pro[1M]'), ('MCP_CONNECTION_NONBLOCKING', 'true'), ('PATH', '/home/jiaxintang/.local/bin:/home/jiaxintang/.npm-global/bin:/home/jiaxintang/.local/bin:/home/jiaxintang/.npm-global/bin:/home/jiaxintang/.local/bin:/opt/ros/humble/bin:/home/jiaxintang/.cargo/bin:/home/jiaxintang/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/jiaxintang:@/tmp/.ICE-unix/1596,unix/jiaxintang:/tmp/.ICE-unix/1596'), ('MVCAM_GENICAM_CLPROTOCOL', '/opt/MVS/lib/CLProtocol'), ('COREPACK_ENABLE_AUTO_PIN', '0'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/f5210773_ec7e_4f7a_953f_111e6324aa2e'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('CLAUDE_EFFORT', 'high'), ('DISPLAY', ':0'), ('NoDefaultCurrentDirectoryInExePath', '1'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('ANTHROPIC_DEFAULT_HAIKU_MODEL', 'deepseek-v4-flash'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.94'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('ANTHROPIC_AUTH_TOKEN', 'sk-ee118938c5fb4e6a8b11aa74687af0a3'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu'), ('CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING', 'true'), ('CLAUDE_CODE_SESSION_ID', '811c6123-6016-4fca-a117-03c0e61f61f4'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CLAUDECODE', '1'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_driver'), ('VSCODE_CLI', '1'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/jiaxintang/.config/Code/CachedData/7e7950df89d055b5a378379db9ee14290772148a'), ('CLUTTER_IM_MODULE', 'fcitx'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=774629a2289e0600b4d6a0256a473e50'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('CLAUDE_CODE_EXECPATH', '/home/jiaxintang/.vscode/extensions/anthropic.claude-code-2.1.199-linux-x64/resources/native-binary/claude'), ('CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC', '1'), ('PYTHONPATH', '/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7890/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('CLAUDE_CODE_ENABLE_TASKS', '0'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('ELECTRON_NO_ATTACH_CONSOLE', '1'), ('VSCODE_PID', '2453'), ('MVCAM_COMMON_RUNENV', '/opt/MVS/lib'), ('CMAKE_PREFIX_PATH', '/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs:/opt/ros/humble')]), 'shell': False}
+[7.294164] (lslidar_driver) StdoutLine: {'line': b'[ 80%] Building CXX object CMakeFiles/lslidar_driver_node.dir/src/lsiosr.cpp.o\n'}
+[7.294430] (lslidar_driver) StdoutLine: {'line': b'[ 80%] Building CXX object CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver.cc.o\n'}
+[7.294530] (lslidar_driver) StdoutLine: {'line': b'[ 80%] Building CXX object CMakeFiles/lslidar_driver_node.dir/src/lslidar_driver_node.cc.o\n'}
+[7.294616] (lslidar_driver) StdoutLine: {'line': b'[ 80%] Building CXX object CMakeFiles/lslidar_driver_node.dir/src/input.cc.o\n'}
+[7.315166] (-) TimerEvent: {}
+[7.415394] (-) TimerEvent: {}
+[7.515602] (-) TimerEvent: {}
+[7.615818] (-) TimerEvent: {}
+[7.716036] (-) TimerEvent: {}
+[7.816267] (-) TimerEvent: {}
+[7.916504] (-) TimerEvent: {}
+[8.016728] (-) TimerEvent: {}
+[8.116969] (-) TimerEvent: {}
+[8.217213] (-) TimerEvent: {}
+[8.317459] (-) TimerEvent: {}
+[8.417736] (-) TimerEvent: {}
+[8.518026] (-) TimerEvent: {}
+[8.618285] (-) TimerEvent: {}
+[8.718531] (-) TimerEvent: {}
+[8.818729] (-) TimerEvent: {}
+[8.918993] (-) TimerEvent: {}
+[9.019218] (-) TimerEvent: {}
+[9.119458] (-) TimerEvent: {}
+[9.219714] (-) TimerEvent: {}
+[9.319928] (-) TimerEvent: {}
+[9.420123] (-) TimerEvent: {}
+[9.520351] (-) TimerEvent: {}
+[9.620597] (-) TimerEvent: {}
+[9.720851] (-) TimerEvent: {}
+[9.821098] (-) TimerEvent: {}
+[9.921317] (-) TimerEvent: {}
+[10.021530] (-) TimerEvent: {}
+[10.121766] (-) TimerEvent: {}
+[10.222001] (-) TimerEvent: {}
+[10.322242] (-) TimerEvent: {}
+[10.422523] (-) TimerEvent: {}
+[10.522808] (-) TimerEvent: {}
+[10.623072] (-) TimerEvent: {}
+[10.723326] (-) TimerEvent: {}
+[10.823561] (-) TimerEvent: {}
+[10.923818] (-) TimerEvent: {}
+[11.024064] (-) TimerEvent: {}
+[11.124287] (-) TimerEvent: {}
+[11.224517] (-) TimerEvent: {}
+[11.324756] (-) TimerEvent: {}
+[11.424997] (-) TimerEvent: {}
+[11.525210] (-) TimerEvent: {}
+[11.625429] (-) TimerEvent: {}
+[11.725656] (-) TimerEvent: {}
+[11.825894] (-) TimerEvent: {}
+[11.926137] (-) TimerEvent: {}
+[12.026379] (-) TimerEvent: {}
+[12.126620] (-) TimerEvent: {}
+[12.226872] (-) TimerEvent: {}
+[12.327110] (-) TimerEvent: {}
+[12.427350] (-) TimerEvent: {}
+[12.527589] (-) TimerEvent: {}
+[12.627808] (-) TimerEvent: {}
+[12.728057] (-) TimerEvent: {}
+[12.828284] (-) TimerEvent: {}
+[12.928489] (-) TimerEvent: {}
+[13.028729] (-) TimerEvent: {}
+[13.128946] (-) TimerEvent: {}
+[13.229171] (-) TimerEvent: {}
+[13.329368] (-) TimerEvent: {}
+[13.429580] (-) TimerEvent: {}
+[13.529823] (-) TimerEvent: {}
+[13.630053] (-) TimerEvent: {}
+[13.730280] (-) TimerEvent: {}
+[13.830509] (-) TimerEvent: {}
+[13.930738] (-) TimerEvent: {}
+[14.030972] (-) TimerEvent: {}
+[14.131207] (-) TimerEvent: {}
+[14.231437] (-) TimerEvent: {}
+[14.331686] (-) TimerEvent: {}
+[14.431993] (-) TimerEvent: {}
+[14.532228] (-) TimerEvent: {}
+[14.632455] (-) TimerEvent: {}
+[14.732713] (-) TimerEvent: {}
+[14.832951] (-) TimerEvent: {}
+[14.933265] (-) TimerEvent: {}
+[15.033836] (-) TimerEvent: {}
+[15.134082] (-) TimerEvent: {}
+[15.234310] (-) TimerEvent: {}
+[15.334516] (-) TimerEvent: {}
+[15.434741] (-) TimerEvent: {}
+[15.534976] (-) TimerEvent: {}
+[15.635221] (-) TimerEvent: {}
+[15.735459] (-) TimerEvent: {}
+[15.835741] (-) TimerEvent: {}
+[15.935962] (-) TimerEvent: {}
+[16.036182] (-) TimerEvent: {}
+[16.136398] (-) TimerEvent: {}
+[16.236614] (-) TimerEvent: {}
+[16.336845] (-) TimerEvent: {}
+[16.437069] (-) TimerEvent: {}
+[16.537312] (-) TimerEvent: {}
+[16.637536] (-) TimerEvent: {}
+[16.738012] (-) TimerEvent: {}
+[16.838482] (-) TimerEvent: {}
+[16.938709] (-) TimerEvent: {}
+[17.038934] (-) TimerEvent: {}
+[17.139155] (-) TimerEvent: {}
+[17.239374] (-) TimerEvent: {}
+[17.339592] (-) TimerEvent: {}
+[17.439828] (-) TimerEvent: {}
+[17.540029] (-) TimerEvent: {}
+[17.640266] (-) TimerEvent: {}
+[17.740453] (-) TimerEvent: {}
+[17.840669] (-) TimerEvent: {}
+[17.940894] (-) TimerEvent: {}
+[18.041214] (-) TimerEvent: {}
+[18.141439] (-) TimerEvent: {}
+[18.241685] (-) TimerEvent: {}
+[18.341913] (-) TimerEvent: {}
+[18.442111] (-) TimerEvent: {}
+[18.542341] (-) TimerEvent: {}
+[18.642589] (-) TimerEvent: {}
+[18.742852] (-) TimerEvent: {}
+[18.843084] (-) TimerEvent: {}
+[18.892790] (lslidar_driver) StdoutLine: {'line': b'[100%] Linking CXX executable lslidar_driver_node\n'}
+[18.943224] (-) TimerEvent: {}
+[19.043431] (-) TimerEvent: {}
+[19.143665] (-) TimerEvent: {}
+[19.243888] (-) TimerEvent: {}
+[19.344127] (-) TimerEvent: {}
+[19.444362] (-) TimerEvent: {}
+[19.544618] (-) TimerEvent: {}
+[19.644892] (-) TimerEvent: {}
+[19.745114] (-) TimerEvent: {}
+[19.845358] (-) TimerEvent: {}
+[19.945594] (-) TimerEvent: {}
+[20.003326] (lslidar_driver) StdoutLine: {'line': b'[100%] Built target lslidar_driver_node\n'}
+[20.013875] (lslidar_driver) CommandEnded: {'returncode': 0}
+[20.014975] (lslidar_driver) JobProgress: {'identifier': 'lslidar_driver', 'progress': 'install'}
+[20.015261] (lslidar_driver) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_driver'], 'cwd': '/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/jiaxintang/ros2'), ('ANTHROPIC_MODEL', 'deepseek-v4-pro'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('HTTPS_PROXY', 'http://127.0.0.1:7890/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('AI_AGENT', 'claude-code_2-1-199_agent'), ('LANGUAGE', 'zh_CN:zh:en_US:en'), ('ANTHROPIC_DEFAULT_SONNET_MODEL_NAME', 'deepseek-v4-pro'), ('USER', 'jiaxintang'), ('CLAUDE_CODE_ENTRYPOINT', 'claude-vscode'), ('LC_TIME', 'zh_CN.UTF-8'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/tcf.json","messagesFile":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/7e7950df89d055b5a378379db9ee14290772148a/nls.messages.json","corruptMarkerFile":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"de559f8feb2951f022f337ada5411e0a.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/tcf.json","_cacheRoot":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn","_resolvedLanguagePackCoreLocation":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/7e7950df89d055b5a378379db9ee14290772148a","_corruptedFile":"/home/jiaxintang/.config/Code/clp/de559f8feb2951f022f337ada5411e0a.zh-cn/corrupted.info"}'), ('GIT_EDITOR', 'true'), ('all_proxy', 'socks://127.0.0.1:7890/'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'x11'), ('ALLUSERSPROFILE', '/opt/MVS/MVFG'), ('CLAUDE_AGENT_SDK_VERSION', '0.3.199'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/lib:/lib/x86_64-linux-gnu:/opt/MVS/lib/64:/opt/MVS/lib/32:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32'), ('CLAUDE_CODE_MAX_OUTPUT_TOKENS', '6000'), ('HOME', '/home/jiaxintang'), ('CHROME_DESKTOP', 'code.desktop'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-2b933d78-1.12-main.sock'), ('ANTHROPIC_DEFAULT_SONNET_MODEL', 'deepseek-v4-pro[1M]'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('CLAUDE_CODE_CHILD_SESSION', '1'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1596'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=774629a2289e0600b4d6a0256a473e50'), ('COLORTERM', 'truecolor'), ('NVM_DIR', '/home/jiaxintang/.nvm'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('IM_CONFIG_PHASE', '1'), ('https_proxy', 'http://127.0.0.1:7890/'), ('ANTHROPIC_DEFAULT_OPUS_MODEL_NAME', 'deepseek-v4-pro'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'jiaxintang'), ('ALL_PROXY', 'socks://127.0.0.1:7890/'), ('http_proxy', 'http://127.0.0.1:7890/'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'jiaxintang'), ('ANTHROPIC_BASE_URL', 'https://api.deepseek.com/anthropic'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('MVCAM_SDK_PATH', '/opt/MVS'), ('ANTHROPIC_DEFAULT_OPUS_MODEL', 'deepseek-v4-pro[1M]'), ('MCP_CONNECTION_NONBLOCKING', 'true'), ('PATH', '/home/jiaxintang/.local/bin:/home/jiaxintang/.npm-global/bin:/home/jiaxintang/.local/bin:/home/jiaxintang/.npm-global/bin:/home/jiaxintang/.local/bin:/opt/ros/humble/bin:/home/jiaxintang/.cargo/bin:/home/jiaxintang/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/jiaxintang:@/tmp/.ICE-unix/1596,unix/jiaxintang:/tmp/.ICE-unix/1596'), ('MVCAM_GENICAM_CLPROTOCOL', '/opt/MVS/lib/CLProtocol'), ('COREPACK_ENABLE_AUTO_PIN', '0'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/f5210773_ec7e_4f7a_953f_111e6324aa2e'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('CLAUDE_EFFORT', 'high'), ('DISPLAY', ':0'), ('NoDefaultCurrentDirectoryInExePath', '1'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('ANTHROPIC_DEFAULT_HAIKU_MODEL', 'deepseek-v4-flash'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.94'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('ANTHROPIC_AUTH_TOKEN', 'sk-ee118938c5fb4e6a8b11aa74687af0a3'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu'), ('CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING', 'true'), ('CLAUDE_CODE_SESSION_ID', '811c6123-6016-4fca-a117-03c0e61f61f4'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CLAUDECODE', '1'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_driver'), ('VSCODE_CLI', '1'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/jiaxintang/.config/Code/CachedData/7e7950df89d055b5a378379db9ee14290772148a'), ('CLUTTER_IM_MODULE', 'fcitx'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=774629a2289e0600b4d6a0256a473e50'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('CLAUDE_CODE_EXECPATH', '/home/jiaxintang/.vscode/extensions/anthropic.claude-code-2.1.199-linux-x64/resources/native-binary/claude'), ('CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC', '1'), ('PYTHONPATH', '/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7890/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('CLAUDE_CODE_ENABLE_TASKS', '0'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('ELECTRON_NO_ATTACH_CONSOLE', '1'), ('VSCODE_PID', '2453'), ('MVCAM_COMMON_RUNENV', '/opt/MVS/lib'), ('CMAKE_PREFIX_PATH', '/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs:/opt/ros/humble')]), 'shell': False}
+[20.022451] (lslidar_driver) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[20.022893] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/launch\n'}
+[20.023163] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/launch/lsn10p_net_launch.py\n'}
+[20.023337] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/launch/lsn10_launch.py\n'}
+[20.023411] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/launch/lsm10_net_launch.py\n'}
+[20.023480] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/launch/lsn10_net_launch.py\n'}
+[20.023523] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/launch/lsm10p_uart_launch.py\n'}
+[20.023596] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/launch/lsn10p_launch.py\n'}
+[20.023709] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/launch/lslidar_double_launch.py\n'}
+[20.023759] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/launch/lsn10_cartographer.launch.py\n'}
+[20.023828] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/launch/lsm10_uart_launch.py\n'}
+[20.023870] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/launch/viewer_scan_launch.py\n'}
+[20.023946] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/launch/lsm10p_net_launch.py\n'}
+[20.024023] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/params\n'}
+[20.024090] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/params/lidar_net_ros2\n'}
+[20.024176] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/params/lidar_net_ros2/lsm10_net.yaml\n'}
+[20.024217] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/params/lidar_net_ros2/lsn10_net.yaml\n'}
+[20.024404] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/params/lidar_net_ros2/lsn10p_net.yaml\n'}
+[20.024450] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/params/lidar_net_ros2/lsm10p_net.yaml\n'}
+[20.024557] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/params/lidar_uart_ros2\n'}
+[20.024603] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/params/lidar_uart_ros2/lsm10_p.yaml\n'}
+[20.024663] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/params/lidar_uart_ros2/lsn10.yaml\n'}
+[20.024771] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/params/lidar_uart_ros2/lsn10p.yaml\n'}
+[20.024810] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/params/lidar_uart_ros2/lsm10.yaml\n'}
+[20.024851] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/rviz\n'}
+[20.024892] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/rviz/lsn10_cartographer.rviz\n'}
+[20.025387] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/rviz/lslidar.rviz\n'}
+[20.025842] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/config\n'}
+[20.025948] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/config/lsn10.lua\n'}
+[20.026104] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/lib/lslidar_driver/lslidar_driver_node\n'}
+[20.031013] (lslidar_driver) StdoutLine: {'line': b'-- Set runtime path of "/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/lib/lslidar_driver/lslidar_driver_node" to ""\n'}
+[20.031207] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/ament_index/resource_index/package_run_dependencies/lslidar_driver\n'}
+[20.031355] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/ament_index/resource_index/parent_prefix_path/lslidar_driver\n'}
+[20.031507] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/environment/ament_prefix_path.sh\n'}
+[20.031692] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/environment/ament_prefix_path.dsv\n'}
+[20.031739] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/environment/path.sh\n'}
+[20.031824] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/environment/path.dsv\n'}
+[20.031915] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/local_setup.bash\n'}
+[20.032021] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/local_setup.sh\n'}
+[20.032136] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/local_setup.zsh\n'}
+[20.032301] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/local_setup.dsv\n'}
+[20.032564] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/package.dsv\n'}
+[20.032700] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/ament_index/resource_index/packages/lslidar_driver\n'}
+[20.032910] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[20.033106] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[20.033230] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/cmake/lslidar_driverConfig.cmake\n'}
+[20.033316] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/cmake/lslidar_driverConfig-version.cmake\n'}
+[20.033398] (lslidar_driver) StdoutLine: {'line': b'-- Installing: /home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver/share/lslidar_driver/package.xml\n'}
+[20.034618] (lslidar_driver) CommandEnded: {'returncode': 0}
+[20.044252] (lslidar_driver) JobEnded: {'identifier': 'lslidar_driver', 'rc': 0}
+[20.044726] (-) EventReactorShutdown: {}

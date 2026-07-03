@@ -1,0 +1,14 @@
+package.xml
+setup.cfg
+setup.py
+../../build/anorosdt2/anorosdt2.egg-info/PKG-INFO
+../../build/anorosdt2/anorosdt2.egg-info/SOURCES.txt
+../../build/anorosdt2/anorosdt2.egg-info/dependency_links.txt
+../../build/anorosdt2/anorosdt2.egg-info/entry_points.txt
+../../build/anorosdt2/anorosdt2.egg-info/requires.txt
+../../build/anorosdt2/anorosdt2.egg-info/top_level.txt
+../../build/anorosdt2/anorosdt2.egg-info/zip-safe
+anorosdt2/__init__.py
+anorosdt2/anoros_dt_node.py
+config/anorosdt2.yaml
+resource/anorosdt2

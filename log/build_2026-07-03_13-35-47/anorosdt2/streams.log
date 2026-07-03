@@ -1,0 +1,40 @@
+[0.584s] Invoking command in '/home/jiaxintang/ros2/wheeltec_ros2/src/anorosdt2': PYTHONPATH=/home/jiaxintang/ros2/wheeltec_ros2/build/anorosdt2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jiaxintang/ros2/wheeltec_ros2/install/anorosdt2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/anorosdt2 build --build-base /home/jiaxintang/ros2/wheeltec_ros2/build/anorosdt2/build install --record /home/jiaxintang/ros2/wheeltec_ros2/build/anorosdt2/install.log --single-version-externally-managed install_data
+[0.760s] running egg_info
+[0.760s] creating ../../build/anorosdt2/anorosdt2.egg-info
+[0.760s] writing ../../build/anorosdt2/anorosdt2.egg-info/PKG-INFO
+[0.760s] writing dependency_links to ../../build/anorosdt2/anorosdt2.egg-info/dependency_links.txt
+[0.760s] writing entry points to ../../build/anorosdt2/anorosdt2.egg-info/entry_points.txt
+[0.760s] writing requirements to ../../build/anorosdt2/anorosdt2.egg-info/requires.txt
+[0.760s] writing top-level names to ../../build/anorosdt2/anorosdt2.egg-info/top_level.txt
+[0.761s] writing manifest file '../../build/anorosdt2/anorosdt2.egg-info/SOURCES.txt'
+[0.762s] reading manifest file '../../build/anorosdt2/anorosdt2.egg-info/SOURCES.txt'
+[0.762s] writing manifest file '../../build/anorosdt2/anorosdt2.egg-info/SOURCES.txt'
+[0.762s] running build
+[0.763s] running build_py
+[0.763s] creating /home/jiaxintang/ros2/wheeltec_ros2/build/anorosdt2/build
+[0.763s] creating /home/jiaxintang/ros2/wheeltec_ros2/build/anorosdt2/build/lib
+[0.763s] creating /home/jiaxintang/ros2/wheeltec_ros2/build/anorosdt2/build/lib/anorosdt2
+[0.763s] copying anorosdt2/__init__.py -> /home/jiaxintang/ros2/wheeltec_ros2/build/anorosdt2/build/lib/anorosdt2
+[0.763s] copying anorosdt2/anoros_dt_node.py -> /home/jiaxintang/ros2/wheeltec_ros2/build/anorosdt2/build/lib/anorosdt2
+[0.763s] running install
+[0.763s] running install_lib
+[0.763s] creating /home/jiaxintang/ros2/wheeltec_ros2/install/anorosdt2/lib/python3.10/site-packages/anorosdt2
+[0.763s] copying /home/jiaxintang/ros2/wheeltec_ros2/build/anorosdt2/build/lib/anorosdt2/__init__.py -> /home/jiaxintang/ros2/wheeltec_ros2/install/anorosdt2/lib/python3.10/site-packages/anorosdt2
+[0.763s] copying /home/jiaxintang/ros2/wheeltec_ros2/build/anorosdt2/build/lib/anorosdt2/anoros_dt_node.py -> /home/jiaxintang/ros2/wheeltec_ros2/install/anorosdt2/lib/python3.10/site-packages/anorosdt2
+[0.764s] byte-compiling /home/jiaxintang/ros2/wheeltec_ros2/install/anorosdt2/lib/python3.10/site-packages/anorosdt2/__init__.py to __init__.cpython-310.pyc
+[0.764s] byte-compiling /home/jiaxintang/ros2/wheeltec_ros2/install/anorosdt2/lib/python3.10/site-packages/anorosdt2/anoros_dt_node.py to anoros_dt_node.cpython-310.pyc
+[0.765s] running install_data
+[0.765s] creating /home/jiaxintang/ros2/wheeltec_ros2/install/anorosdt2/share/ament_index
+[0.765s] creating /home/jiaxintang/ros2/wheeltec_ros2/install/anorosdt2/share/ament_index/resource_index
+[0.765s] creating /home/jiaxintang/ros2/wheeltec_ros2/install/anorosdt2/share/ament_index/resource_index/packages
+[0.766s] copying resource/anorosdt2 -> /home/jiaxintang/ros2/wheeltec_ros2/install/anorosdt2/share/ament_index/resource_index/packages
+[0.766s] copying package.xml -> /home/jiaxintang/ros2/wheeltec_ros2/install/anorosdt2/share/anorosdt2
+[0.766s] creating /home/jiaxintang/ros2/wheeltec_ros2/install/anorosdt2/share/anorosdt2/config
+[0.766s] copying config/anorosdt2.yaml -> /home/jiaxintang/ros2/wheeltec_ros2/install/anorosdt2/share/anorosdt2/config
+[0.766s] creating /home/jiaxintang/ros2/wheeltec_ros2/install/anorosdt2/share/anorosdt2/launch
+[0.766s] running install_egg_info
+[0.767s] Copying ../../build/anorosdt2/anorosdt2.egg-info to /home/jiaxintang/ros2/wheeltec_ros2/install/anorosdt2/lib/python3.10/site-packages/anorosdt2-1.0.0-py3.10.egg-info
+[0.768s] running install_scripts
+[0.782s] Installing anoros_dt script to /home/jiaxintang/ros2/wheeltec_ros2/install/anorosdt2/bin
+[0.782s] writing list of installed files to '/home/jiaxintang/ros2/wheeltec_ros2/build/anorosdt2/install.log'
+[0.801s] Invoked command in '/home/jiaxintang/ros2/wheeltec_ros2/src/anorosdt2' returned '0': PYTHONPATH=/home/jiaxintang/ros2/wheeltec_ros2/build/anorosdt2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jiaxintang/ros2/wheeltec_ros2/install/anorosdt2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/anorosdt2 build --build-base /home/jiaxintang/ros2/wheeltec_ros2/build/anorosdt2/build install --record /home/jiaxintang/ros2/wheeltec_ros2/build/anorosdt2/install.log --single-version-externally-managed install_data

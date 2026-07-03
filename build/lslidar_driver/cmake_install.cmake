@@ -1,8 +1,8 @@
-# Install script for directory: /home/jiaxintang/wheeltec_ros2/src/lslidar_driver
+# Install script for directory: /home/jiaxintang/ros2/wheeltec_ros2/src/lslidar_driver
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/jiaxintang/wheeltec_ros2/install/lslidar_driver")
+  set(CMAKE_INSTALL_PREFIX "/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_driver")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -44,10 +44,10 @@ endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_driver" TYPE DIRECTORY FILES
-    "/home/jiaxintang/wheeltec_ros2/src/lslidar_driver/launch"
-    "/home/jiaxintang/wheeltec_ros2/src/lslidar_driver/params"
-    "/home/jiaxintang/wheeltec_ros2/src/lslidar_driver/rviz"
-    "/home/jiaxintang/wheeltec_ros2/src/lslidar_driver/config"
+    "/home/jiaxintang/ros2/wheeltec_ros2/src/lslidar_driver/launch"
+    "/home/jiaxintang/ros2/wheeltec_ros2/src/lslidar_driver/params"
+    "/home/jiaxintang/ros2/wheeltec_ros2/src/lslidar_driver/rviz"
+    "/home/jiaxintang/ros2/wheeltec_ros2/src/lslidar_driver/config"
     )
 endif()
 
@@ -58,12 +58,12 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
          FILE "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/lslidar_driver/lslidar_driver_node"
          RPATH "")
   endif()
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/lslidar_driver" TYPE EXECUTABLE FILES "/home/jiaxintang/wheeltec_ros2/build/lslidar_driver/lslidar_driver_node")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/lslidar_driver" TYPE EXECUTABLE FILES "/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_driver/lslidar_driver_node")
   if(EXISTS "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/lslidar_driver/lslidar_driver_node" AND
      NOT IS_SYMLINK "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/lslidar_driver/lslidar_driver_node")
     file(RPATH_CHANGE
          FILE "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/lslidar_driver/lslidar_driver_node"
-         OLD_RPATH "/opt/ros/humble/lib:/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs/lib:"
+         OLD_RPATH "/opt/ros/humble/lib:/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs/lib:"
          NEW_RPATH "")
     if(CMAKE_INSTALL_DO_STRIP)
       execute_process(COMMAND "/usr/bin/strip" "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/lslidar_driver/lslidar_driver_node")
@@ -72,11 +72,11 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/package_run_dependencies" TYPE FILE FILES "/home/jiaxintang/wheeltec_ros2/build/lslidar_driver/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/lslidar_driver")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/package_run_dependencies" TYPE FILE FILES "/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_driver/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/lslidar_driver")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/parent_prefix_path" TYPE FILE FILES "/home/jiaxintang/wheeltec_ros2/build/lslidar_driver/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/lslidar_driver")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/parent_prefix_path" TYPE FILE FILES "/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_driver/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/lslidar_driver")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
@@ -84,7 +84,7 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_driver/environment" TYPE FILE FILES "/home/jiaxintang/wheeltec_ros2/build/lslidar_driver/ament_cmake_environment_hooks/ament_prefix_path.dsv")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_driver/environment" TYPE FILE FILES "/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_driver/ament_cmake_environment_hooks/ament_prefix_path.dsv")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
@@ -92,50 +92,50 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_driver/environment" TYPE FILE FILES "/home/jiaxintang/wheeltec_ros2/build/lslidar_driver/ament_cmake_environment_hooks/path.dsv")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_driver/environment" TYPE FILE FILES "/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_driver/ament_cmake_environment_hooks/path.dsv")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_driver" TYPE FILE FILES "/home/jiaxintang/wheeltec_ros2/build/lslidar_driver/ament_cmake_environment_hooks/local_setup.bash")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_driver" TYPE FILE FILES "/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_driver/ament_cmake_environment_hooks/local_setup.bash")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_driver" TYPE FILE FILES "/home/jiaxintang/wheeltec_ros2/build/lslidar_driver/ament_cmake_environment_hooks/local_setup.sh")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_driver" TYPE FILE FILES "/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_driver/ament_cmake_environment_hooks/local_setup.sh")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_driver" TYPE FILE FILES "/home/jiaxintang/wheeltec_ros2/build/lslidar_driver/ament_cmake_environment_hooks/local_setup.zsh")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_driver" TYPE FILE FILES "/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_driver/ament_cmake_environment_hooks/local_setup.zsh")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_driver" TYPE FILE FILES "/home/jiaxintang/wheeltec_ros2/build/lslidar_driver/ament_cmake_environment_hooks/local_setup.dsv")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_driver" TYPE FILE FILES "/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_driver/ament_cmake_environment_hooks/local_setup.dsv")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_driver" TYPE FILE FILES "/home/jiaxintang/wheeltec_ros2/build/lslidar_driver/ament_cmake_environment_hooks/package.dsv")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_driver" TYPE FILE FILES "/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_driver/ament_cmake_environment_hooks/package.dsv")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/packages" TYPE FILE FILES "/home/jiaxintang/wheeltec_ros2/build/lslidar_driver/ament_cmake_index/share/ament_index/resource_index/packages/lslidar_driver")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/packages" TYPE FILE FILES "/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_driver/ament_cmake_index/share/ament_index/resource_index/packages/lslidar_driver")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_driver/cmake" TYPE FILE FILES "/home/jiaxintang/wheeltec_ros2/build/lslidar_driver/ament_cmake_export_dependencies/ament_cmake_export_dependencies-extras.cmake")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_driver/cmake" TYPE FILE FILES "/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_driver/ament_cmake_export_dependencies/ament_cmake_export_dependencies-extras.cmake")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_driver/cmake" TYPE FILE FILES "/home/jiaxintang/wheeltec_ros2/build/lslidar_driver/ament_cmake_export_include_directories/ament_cmake_export_include_directories-extras.cmake")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_driver/cmake" TYPE FILE FILES "/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_driver/ament_cmake_export_include_directories/ament_cmake_export_include_directories-extras.cmake")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_driver/cmake" TYPE FILE FILES
-    "/home/jiaxintang/wheeltec_ros2/build/lslidar_driver/ament_cmake_core/lslidar_driverConfig.cmake"
-    "/home/jiaxintang/wheeltec_ros2/build/lslidar_driver/ament_cmake_core/lslidar_driverConfig-version.cmake"
+    "/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_driver/ament_cmake_core/lslidar_driverConfig.cmake"
+    "/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_driver/ament_cmake_core/lslidar_driverConfig-version.cmake"
     )
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_driver" TYPE FILE FILES "/home/jiaxintang/wheeltec_ros2/src/lslidar_driver/package.xml")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/lslidar_driver" TYPE FILE FILES "/home/jiaxintang/ros2/wheeltec_ros2/src/lslidar_driver/package.xml")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT)
@@ -146,5 +146,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/home/jiaxintang/wheeltec_ros2/build/lslidar_driver/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_driver/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")

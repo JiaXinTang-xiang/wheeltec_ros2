@@ -1,0 +1,38 @@
+running egg_info
+creating ../../build/anorosdt2/anorosdt2.egg-info
+writing ../../build/anorosdt2/anorosdt2.egg-info/PKG-INFO
+writing dependency_links to ../../build/anorosdt2/anorosdt2.egg-info/dependency_links.txt
+writing entry points to ../../build/anorosdt2/anorosdt2.egg-info/entry_points.txt
+writing requirements to ../../build/anorosdt2/anorosdt2.egg-info/requires.txt
+writing top-level names to ../../build/anorosdt2/anorosdt2.egg-info/top_level.txt
+writing manifest file '../../build/anorosdt2/anorosdt2.egg-info/SOURCES.txt'
+reading manifest file '../../build/anorosdt2/anorosdt2.egg-info/SOURCES.txt'
+writing manifest file '../../build/anorosdt2/anorosdt2.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/jiaxintang/ros2/wheeltec_ros2/build/anorosdt2/build
+creating /home/jiaxintang/ros2/wheeltec_ros2/build/anorosdt2/build/lib
+creating /home/jiaxintang/ros2/wheeltec_ros2/build/anorosdt2/build/lib/anorosdt2
+copying anorosdt2/__init__.py -> /home/jiaxintang/ros2/wheeltec_ros2/build/anorosdt2/build/lib/anorosdt2
+copying anorosdt2/anoros_dt_node.py -> /home/jiaxintang/ros2/wheeltec_ros2/build/anorosdt2/build/lib/anorosdt2
+running install
+running install_lib
+creating /home/jiaxintang/ros2/wheeltec_ros2/install/anorosdt2/lib/python3.10/site-packages/anorosdt2
+copying /home/jiaxintang/ros2/wheeltec_ros2/build/anorosdt2/build/lib/anorosdt2/__init__.py -> /home/jiaxintang/ros2/wheeltec_ros2/install/anorosdt2/lib/python3.10/site-packages/anorosdt2
+copying /home/jiaxintang/ros2/wheeltec_ros2/build/anorosdt2/build/lib/anorosdt2/anoros_dt_node.py -> /home/jiaxintang/ros2/wheeltec_ros2/install/anorosdt2/lib/python3.10/site-packages/anorosdt2
+byte-compiling /home/jiaxintang/ros2/wheeltec_ros2/install/anorosdt2/lib/python3.10/site-packages/anorosdt2/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/jiaxintang/ros2/wheeltec_ros2/install/anorosdt2/lib/python3.10/site-packages/anorosdt2/anoros_dt_node.py to anoros_dt_node.cpython-310.pyc
+running install_data
+creating /home/jiaxintang/ros2/wheeltec_ros2/install/anorosdt2/share/ament_index
+creating /home/jiaxintang/ros2/wheeltec_ros2/install/anorosdt2/share/ament_index/resource_index
+creating /home/jiaxintang/ros2/wheeltec_ros2/install/anorosdt2/share/ament_index/resource_index/packages
+copying resource/anorosdt2 -> /home/jiaxintang/ros2/wheeltec_ros2/install/anorosdt2/share/ament_index/resource_index/packages
+copying package.xml -> /home/jiaxintang/ros2/wheeltec_ros2/install/anorosdt2/share/anorosdt2
+creating /home/jiaxintang/ros2/wheeltec_ros2/install/anorosdt2/share/anorosdt2/config
+copying config/anorosdt2.yaml -> /home/jiaxintang/ros2/wheeltec_ros2/install/anorosdt2/share/anorosdt2/config
+creating /home/jiaxintang/ros2/wheeltec_ros2/install/anorosdt2/share/anorosdt2/launch
+running install_egg_info
+Copying ../../build/anorosdt2/anorosdt2.egg-info to /home/jiaxintang/ros2/wheeltec_ros2/install/anorosdt2/lib/python3.10/site-packages/anorosdt2-1.0.0-py3.10.egg-info
+running install_scripts
+Installing anoros_dt script to /home/jiaxintang/ros2/wheeltec_ros2/install/anorosdt2/bin
+writing list of installed files to '/home/jiaxintang/ros2/wheeltec_ros2/build/anorosdt2/install.log'

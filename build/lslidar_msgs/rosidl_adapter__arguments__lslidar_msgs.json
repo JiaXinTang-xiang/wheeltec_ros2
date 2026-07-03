@@ -1,10 +1,10 @@
 {
   "package_name": "lslidar_msgs",
   "non_idl_tuples": [
-    "/home/jiaxintang/wheeltec_ros2/src/lslidar_msgs:msg/LslidarDifop.msg",
-    "/home/jiaxintang/wheeltec_ros2/src/lslidar_msgs:msg/LslidarPacket.msg",
-    "/home/jiaxintang/wheeltec_ros2/src/lslidar_msgs:msg/LslidarPoint.msg",
-    "/home/jiaxintang/wheeltec_ros2/src/lslidar_msgs:msg/LslidarScan.msg",
-    "/home/jiaxintang/wheeltec_ros2/src/lslidar_msgs:msg/LslidarSweep.msg"
+    "/home/jiaxintang/ros2/wheeltec_ros2/src/lslidar_msgs:msg/LslidarDifop.msg",
+    "/home/jiaxintang/ros2/wheeltec_ros2/src/lslidar_msgs:msg/LslidarPacket.msg",
+    "/home/jiaxintang/ros2/wheeltec_ros2/src/lslidar_msgs:msg/LslidarPoint.msg",
+    "/home/jiaxintang/ros2/wheeltec_ros2/src/lslidar_msgs:msg/LslidarScan.msg",
+    "/home/jiaxintang/ros2/wheeltec_ros2/src/lslidar_msgs:msg/LslidarSweep.msg"
   ]
 }

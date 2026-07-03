@@ -1,8 +1,8 @@
-# Install script for directory: /home/jiaxintang/wheeltec_ros2/build/lslidar_msgs/lslidar_msgs__rs
+# Install script for directory: /home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_msgs/lslidar_msgs__rs
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/jiaxintang/wheeltec_ros2/install/lslidar_msgs")
+  set(CMAKE_INSTALL_PREFIX "/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 

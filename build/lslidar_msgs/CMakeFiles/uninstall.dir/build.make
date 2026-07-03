@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/jiaxintang/wheeltec_ros2/src/lslidar_msgs
+CMAKE_SOURCE_DIR = /home/jiaxintang/ros2/wheeltec_ros2/src/lslidar_msgs
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/jiaxintang/wheeltec_ros2/build/lslidar_msgs
+CMAKE_BINARY_DIR = /home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_msgs
 
 # Utility rule file for uninstall.
 
@@ -78,6 +78,6 @@ CMakeFiles/uninstall.dir/clean:
 .PHONY : CMakeFiles/uninstall.dir/clean
 
 CMakeFiles/uninstall.dir/depend:
-	cd /home/jiaxintang/wheeltec_ros2/build/lslidar_msgs && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/jiaxintang/wheeltec_ros2/src/lslidar_msgs /home/jiaxintang/wheeltec_ros2/src/lslidar_msgs /home/jiaxintang/wheeltec_ros2/build/lslidar_msgs /home/jiaxintang/wheeltec_ros2/build/lslidar_msgs /home/jiaxintang/wheeltec_ros2/build/lslidar_msgs/CMakeFiles/uninstall.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_msgs && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/jiaxintang/ros2/wheeltec_ros2/src/lslidar_msgs /home/jiaxintang/ros2/wheeltec_ros2/src/lslidar_msgs /home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_msgs /home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_msgs /home/jiaxintang/ros2/wheeltec_ros2/build/lslidar_msgs/CMakeFiles/uninstall.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/uninstall.dir/depend
 
