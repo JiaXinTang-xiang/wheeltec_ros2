@@ -3,7 +3,6 @@
 差分驱动小车 ROS2 建图 + 导航完整工程。
 
 ## 目录
-
 ```
 ├── ros2_ws/src/           # ROS2 工作空间
 │   ├── anorosdt2/         # 飞控 IMU 桥接 (Python)
