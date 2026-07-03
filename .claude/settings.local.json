@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(ros2 run:*)",
-      "Bash(ros2 topic:*)"
-    ]
-  }
-}

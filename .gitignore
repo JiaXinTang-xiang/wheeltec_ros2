@@ -23,3 +23,21 @@ Thumbs.db
 *.swo
 *~
 \#*\#
+
+# Keil MDK 编译产物
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.dep
+*.lst
+*.uvguix.*
+*.scvd
+*.uvoptx
+
+# Keil 输出目录
+firmware_*/Objects/
+firmware_*/Listings/
+firmware_*/RTE/
+firmware_*/DebugConfig/
