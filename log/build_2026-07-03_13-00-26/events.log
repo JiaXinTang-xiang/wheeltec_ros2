@@ -1,7 +1,0 @@
-[0.000000] (-) TimerEvent: {}
-[0.000054] (-) JobUnselected: {'identifier': 'anorosdt2'}
-[0.000072] (-) JobUnselected: {'identifier': 'lslidar_msgs'}
-[0.000085] (lslidar_driver) JobQueued: {'identifier': 'lslidar_driver', 'dependencies': OrderedDict([('lslidar_msgs', '/home/jiaxintang/ros2/wheeltec_ros2/install/lslidar_msgs')])}
-[0.000103] (lslidar_driver) JobStarted: {'identifier': 'lslidar_driver'}
-[0.014534] (lslidar_driver) JobEnded: {'identifier': 'lslidar_driver', 'rc': 1}
-[0.025207] (-) EventReactorShutdown: {}
